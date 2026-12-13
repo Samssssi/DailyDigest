@@ -1,0 +1,227 @@
+{
+  "timezone": "Europe/Bucharest",
+  "max_age_hours": 48,
+  "weather": {
+    "name": "Iași",
+    "lat": 47.1585,
+    "lon": 27.6014
+  },
+  "events_url_template": "https://zilesinopti.ro/evenimente-iasi/?zi={date}",
+  "editions": {
+    "morning": {
+      "title": "Morning digest",
+      "categories": [
+        {
+          "id": "world",
+          "label": "World",
+          "lang": "EN",
+          "max": 3,
+          "feeds": [
+            {
+              "name": "BBC News",
+              "url": "http://feeds.bbci.co.uk/news/world/rss.xml"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/xml/rss/all.xml"
+            },
+            {
+              "name": "NYT World",
+              "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+            }
+          ]
+        },
+        {
+          "id": "romania",
+          "label": "Romania",
+          "lang": "RO",
+          "max": 2,
+          "feeds": [
+            {
+              "name": "Recorder",
+              "url": "https://recorder.ro/feed/"
+            },
+            {
+              "name": "HotNews",
+              "url": "https://hotnews.ro/feed"
+            },
+            {
+              "name": "Veridica",
+              "url": "https://www.veridica.ro/feed"
+            },
+            {
+              "name": "Factual",
+              "url": "https://www.factual.ro/feed/"
+            }
+          ]
+        },
+        {
+          "id": "tech",
+          "label": "Tech & AI",
+          "lang": "EN",
+          "max": 2,
+          "feeds": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://feeds.arstechnica.com/arstechnica/index"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "http://feeds.bbci.co.uk/news/technology/rss.xml"
+            }
+          ]
+        },
+        {
+          "id": "science",
+          "label": "Science & space",
+          "lang": "EN",
+          "max": 2,
+          "feeds": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/feed/"
+            },
+            {
+              "name": "ScienceAlert",
+              "url": "https://www.sciencealert.com/feed"
+            },
+            {
+              "name": "New Scientist",
+              "url": "https://www.newscientist.com/feed/home/"
+            }
+          ]
+        }
+      ],
+      "show_weather": true,
+      "show_events_link": false
+    },
+    "midday": {
+      "title": "Midday digest",
+      "categories": [
+        {
+          "id": "music",
+          "label": "Music",
+          "lang": "EN",
+          "max": 2,
+          "feeds": [
+            {
+              "name": "Billboard",
+              "url": "https://www.billboard.com/feed/"
+            },
+            {
+              "name": "Pitchfork",
+              "url": "https://pitchfork.com/feed/feed-news/rss"
+            },
+            {
+              "name": "NME",
+              "url": "https://www.nme.com/feed"
+            }
+          ]
+        },
+        {
+          "id": "creative",
+          "label": "Creative",
+          "lang": "EN",
+          "max": 1,
+          "feeds": [
+            {
+              "name": "Dazed",
+              "url": "https://www.dazeddigital.com/rss"
+            },
+            {
+              "name": "Colossal",
+              "url": "https://www.thisiscolossal.com/feed/"
+            },
+            {
+              "name": "It's Nice That",
+              "url": "https://www.itsnicethat.com/rss"
+            }
+          ]
+        },
+        {
+          "id": "life",
+          "label": "Sport, nutrition, psychology, feminism",
+          "lang": "EN",
+          "max": 2,
+          "rotate": true,
+          "groups": [
+            {
+              "label": "Sport & fitness",
+              "feeds": [
+                {
+                  "name": "Healthline Fitness",
+                  "url": "https://www.healthline.com/rss/fitness-exercise"
+                }
+              ]
+            },
+            {
+              "label": "Nutrition",
+              "feeds": [
+                {
+                  "name": "Harvard Health",
+                  "url": "https://www.health.harvard.edu/blog/feed"
+                }
+              ]
+            },
+            {
+              "label": "Psychology",
+              "feeds": [
+                {
+                  "name": "Psyche",
+                  "url": "https://psyche.co/feed"
+                }
+              ]
+            },
+            {
+              "label": "Feminism",
+              "feeds": [
+                {
+                  "name": "Ms. Magazine",
+                  "url": "https://msmagazine.com/feed/"
+                },
+                {
+                  "name": "The 19th",
+                  "url": "https://19thnews.org/feed/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "games",
+          "label": "Games",
+          "lang": "EN",
+          "max": 1,
+          "feeds": [
+            {
+              "name": "Rock Paper Shotgun",
+              "url": "https://www.rockpapershotgun.com/feed"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/rss/"
+            }
+          ],
+          "keywords": [
+            "minecraft",
+            "animal crossing",
+            "stardew",
+            "cozy",
+            "farming sim",
+            "life sim"
+          ]
+        }
+      ],
+      "show_weather": false,
+      "show_events_link": true
+    }
+  }
+}

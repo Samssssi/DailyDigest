@@ -1,0 +1,19 @@
+# Digest without AI
+
+A script that collects headlines from RSS feeds plus the weather in Iași (Open-Meteo) and builds
+card-style pages (`docs/morning.html`, `docs/midday.html`). It uses no AI and no tokens.
+Interface text is in English; each card's text stays in the language of its source.
+
+## Run locally
+    python3 digest.py --edition all --out docs      # then open docs/index.html
+    DIGEST_DEBUG=VERBOSE python3 digest.py ...       # VERBOSE | INFO | WARN | ERROR | OFF
+
+## Free and automatic on GitHub
+1. Create a new public repo and upload these files (never upload your Instagram export or other personal data).
+2. Settings > Pages > Source: "Deploy from a branch", branch `main`, folder `/docs`.
+3. Actions > Digest > Run workflow (once, manually), so the pages appear.
+4. Your page lives at `https://<username>.github.io/<repo>/`. Add it to your phone's home screen.
+
+## What you can edit
+`feeds.json`: sources, number of cards per category, maximum age of items, topic rotation.
+If a feed is broken, the other cards still appear and the missing source is listed on the last card.

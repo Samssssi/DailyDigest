@@ -1,0 +1,44 @@
+name: Digest
+on:
+  schedule:
+    - cron: "30 5 * * *"   # morning: ~7:30 winter / 8:30 summer (Romania time)
+    - cron: "30 10 * * *"  # midday: ~12:30 winter / 13:30 summer
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "morning, midday or all"
+        default: "all"
+permissions:
+  contents: write
+concurrency:
+  group: digest
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick edition
+        id: ed
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "name=${{ github.event.inputs.edition }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "30 5 * * *" ]; then
+            echo "name=morning" >> "$GITHUB_OUTPUT"
+          else
+            echo "name=midday" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build page
+        env:
+          DIGEST_DEBUG: INFO   # VERBOSE | INFO | WARN | ERROR | OFF
+        run: python3 digest.py --edition "${{ steps.ed.outputs.name }}" --out docs
+      - name: Publish to repo
+        run: |
+          git config user.name "digest-bot"
+          git config user.email "digest-bot@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Digest ${{ steps.ed.outputs.name }}"
+          git push
