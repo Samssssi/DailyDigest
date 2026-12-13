@@ -257,36 +257,6 @@
           ]
         },
         {
-          "id": "iasi_photo",
-          "label": "Iași photo & art events",
-          "lang": "RO",
-          "max": 2,
-          "max_age_hours": 336,
-          "keywords": [
-            "foto",
-            "photo",
-            "expoziț",
-            "expozit",
-            "vernisaj",
-            "galeri",
-            "salon"
-          ],
-          "prefer": [
-            "foto",
-            "photo"
-          ],
-          "feeds": [
-            {
-              "name": "Palatul Culturii (events)",
-              "url": "https://palatulculturii.ro/eveniment/feed/"
-            },
-            {
-              "name": "Zile și Nopți",
-              "url": "https://zilesinopti.ro/feed/"
-            }
-          ]
-        },
-        {
           "id": "life",
           "label": "Sport, nutrition, psychology, feminism",
           "lang": "EN",
@@ -363,5 +333,23 @@
       "show_weather": false,
       "show_events_link": true
     }
+  },
+  "calendar": {
+    "title": "Iași events",
+    "horizon_days": 120,
+    "photo_keywords": [
+      "foto",
+      "photo"
+    ],
+    "feeds": [
+      {
+        "name": "Palatul Culturii (events)",
+        "url": "https://palatulculturii.ro/eveniment/feed/"
+      },
+      {
+        "name": "Zile și Nopți",
+        "url": "https://zilesinopti.ro/feed/"
+      }
+    ]
   }
 }

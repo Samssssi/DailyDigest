@@ -83,7 +83,7 @@ def parse_feed(raw):
         t = local(el.tag)
         if t not in ("item", "entry"):
             continue
-        rec = {"title": "", "link": "", "desc": "", "date": None}
+        rec = {"title": "", "link": "", "desc": "", "body": "", "date": None}
         for ch in el:
             c = local(ch.tag)
             txt = (ch.text or "").strip()
@@ -93,10 +93,12 @@ def parse_feed(raw):
                 rec["link"] = safe_url(ch.get("href") or txt) or rec["link"]
             elif c in ("description", "summary") and not rec["desc"]:
                 rec["desc"] = strip_tags(txt)
-            elif c == "content" and not rec["desc"]:
-                rec["desc"] = strip_tags(txt)
+            elif c in ("encoded", "content") and len(txt) > len(rec["body"]):
+                rec["body"] = strip_tags(txt)
             elif c in ("pubDate", "published", "updated", "date") and rec["date"] is None:
                 rec["date"] = parse_date(txt)
+        if len(rec["desc"]) > len(rec["body"]):
+            rec["body"] = rec["desc"]
         if rec["title"] and rec["link"]:
             items.append(rec)
     return items
@@ -273,13 +275,227 @@ def page_html(title, date_txt, cards, notes):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>%(css)s</style></head><body>
-<header class="top"><a class="home" href="index.html">&larr; Home</a><h1>%(t)s</h1><p>%(d)s</p></header>
+<header class="top"><a class="home" href="index.html">&larr; Home</a> <a class="home" href="calendar.html">Calendar</a><h1>%(t)s</h1><p>%(d)s</p></header>
 <div class="bar"><span class="sec" id="sec">%(f)s</span><span class="count" id="count"></span></div>
 <div class="top hint" style="padding-top:0;padding-bottom:0">Swipe sideways for the next card</div>
 <main class="track" id="track" tabindex="0" aria-label="Digest cards">%(cards)s%(end)s</main>
 <nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button><a class="homebtn" href="index.html">Home</a></nav>
 <script>%(js)s</script></body></html>""" % {"t": esc(title), "css": CSS, "d": esc(date_txt), "f": first,
                                             "cards": cards_html, "end": end, "js": JS}
+
+
+# ---------------------------------------------------------------- calendar
+RO_MONTHS = {"ianuarie": 1, "februarie": 2, "martie": 3, "aprilie": 4, "mai": 5, "iunie": 6, "iulie": 7,
+             "august": 8, "septembrie": 9, "octombrie": 10, "noiembrie": 11, "decembrie": 12}
+_M = "(?:" + "|".join(RO_MONTHS) + ")"
+_SEP = r"(?:[-–—]|până la|pana la)"
+_DATE_RE = re.compile(
+    r"(?P<d1>\d{1,2})\s+(?P<m1>%(M)s)(?:\s+(?P<y1>\d{4}))?\s*%(S)s\s*(?P<d2>\d{1,2})\s+(?P<m2>%(M)s)(?:\s+(?P<y2>\d{4}))?"  # 3 dec 2026 - 10 ian 2027
+    r"|(?P<a>\d{1,2})\s*(?P<sep>%(S)s|și|si)\s*(?P<b>\d{1,2})\s+(?P<m3>%(M)s)(?:\s+(?P<y3>\d{4}))?"                  # 10 - 23 dec 2026, 10 si 12 dec
+    r"|(?P<d4>\d{1,2})\s+(?P<m4>%(M)s)(?:\s+(?P<y4>\d{4}))?" % {"M": _M, "S": _SEP})                                      # 14 dec 2026
+_TIME_RE = re.compile(r"\bora\s+(\d{1,2})(?:[.:](\d{2}))?")
+
+
+def _mk(day, month, year, ref):
+    """Build a date; with no year, pick the one nearest after the reference date (post date)."""
+    try:
+        if year:
+            return dt.date(int(year), month, int(day))
+        d = dt.date(ref.year, month, int(day))
+        return d if d >= ref - dt.timedelta(days=30) else dt.date(ref.year + 1, month, int(day))
+    except ValueError:
+        return None
+
+
+def extract_dates(text, ref):
+    """Find Romanian dates in free text. Returns sorted unique [(start, end, 'HH:MM' or '')]."""
+    text, found = (text or "").lower(), set()
+    for m in _DATE_RE.finditer(text):
+        g = m.groupdict()
+        spans = []
+        if g["d1"]:
+            y2 = g["y2"] or g["y1"]
+            a = _mk(g["d1"], RO_MONTHS[g["m1"]], g["y1"] or y2, ref)
+            b = _mk(g["d2"], RO_MONTHS[g["m2"]], y2, ref)
+            if a and b and a <= b:
+                spans.append((a, b))
+        elif g["a"]:
+            mo = RO_MONTHS[g["m3"]]
+            a, b = _mk(g["a"], mo, g["y3"], ref), _mk(g["b"], mo, g["y3"], ref)
+            if a and b:
+                if g["sep"] in ("și", "si"):
+                    spans += [(a, a), (b, b)]
+                elif a <= b:
+                    spans.append((a, b))
+        else:
+            d = _mk(g["d4"], RO_MONTHS[g["m4"]], g["y4"], ref)
+            if d:
+                spans.append((d, d))
+        tm = _TIME_RE.search(text[m.end():m.end() + 60])
+        hhmm = "%02d:%s" % (int(tm.group(1)), tm.group(2) or "00") if tm and int(tm.group(1)) < 24 else ""
+        for a, b in spans:
+            found.add((a, b, hhmm if a == b else ""))
+    return sorted(found)
+
+
+def collect_events(cal, now, today):
+    """Fetch the calendar feeds and turn posts into dated events."""
+    events, undated, failed = [], [], []
+    photo_kw = [k.lower() for k in cal.get("photo_keywords", ["foto", "photo"])]
+    horizon = today + dt.timedelta(days=cal.get("horizon_days", 120))
+    for f in cal["feeds"]:
+        try:
+            items = parse_feed(fetch(f["url"]))
+        except Exception as e:
+            log("WARN", "%s unavailable (%s: %s)" % (f["name"], type(e).__name__, e))
+            failed.append(f["name"])
+            continue
+        n = 0
+        for it in items:
+            ref = (it["date"] or now).astimezone(dt.timezone.utc).date()
+            allo = extract_dates(it["title"] + ". " + it["body"], ref)
+            occ = [o for o in allo if o[1] >= today and o[0] <= horizon]
+            if allo and not occ:  # every date found is in the past (or beyond the horizon)
+                log("VERBOSE", "skipped, nothing upcoming: %s" % it["title"])
+                continue
+            ev = {"title": it["title"], "url": it["link"], "source": f["name"], "desc": shorten(it["desc"], 160),
+                  "photo": any(k in (it["title"] + " " + it["desc"]).lower() for k in photo_kw), "occ": occ}
+            if occ:
+                events.append(ev); n += 1
+            else:
+                log("VERBOSE", "no usable date: %s" % it["title"])
+                undated.append(ev)
+        log("INFO", "%s: %d items, %d with upcoming dates" % (f["name"], len(items), n))
+    return events, undated, failed
+
+
+def _fmt_day(d):
+    return "%s %d %s" % (DAYS[d.weekday()][:3], d.day, MONTHS[d.month - 1][:3])
+
+
+def _ev_html(ev, label):
+    chips = ('<span class="chip">Photo</span>' if ev["photo"] else "") + '<span class="chip lang">%s</span>' % esc(ev["source"])
+    return ('<article class="ev" data-photo="%d"><div class="when">%s</div><h3><a href="%s">%s</a></h3>'
+            '<div class="tags">%s</div>%s</article>') % (
+        1 if ev["photo"] else 0, esc(label), esc(ev["url"]), esc(ev["title"]), chips,
+        "<p>%s</p>" % esc(ev["desc"]) if ev["desc"] else "")
+
+
+def calendar_html(cal, events, undated, failed, today):
+    # day -> events; ranges that already started go to "Ongoing"
+    by_day, ongoing = {}, []
+    for ev in events:
+        for a, b, hhmm in ev["occ"]:
+            if a < today <= b and a != b:
+                ongoing.append((b, ev, a))
+            elif a >= today:
+                by_day.setdefault(a, []).append((ev, b, hhmm))
+    ongoing.sort(key=lambda x: x[0])
+    sections = ""
+    if ongoing:
+        sections += '<section class="day" id="ongoing"><h2>Ongoing</h2><div class="evs">%s</div></section>' % "".join(
+            _ev_html(ev, "until %s (from %s)" % (_fmt_day(b), _fmt_day(a))) for b, ev, a in ongoing)
+    for d in sorted(by_day):
+        items = sorted(by_day[d], key=lambda x: x[2] or "99")
+        evs = "".join(_ev_html(ev, ("%s%s" % (hhmm + " " if hhmm else "", "" if b == d else "until " + _fmt_day(b))).strip() or "all day")
+                      for ev, b, hhmm in items)
+        title = "Today" if d == today else _fmt_day(d)
+        sections += '<section class="day" id="d-%s"><h2>%s <small>%s</small></h2><div class="evs">%s</div></section>' % (
+            d.isoformat(), esc(title), "" if d == today else esc(str(d.year)), evs)
+    if not sections:
+        sections = '<p class="empty">No upcoming events with a readable date.</p>'
+    if undated:
+        lis = "".join('<li><a href="%s">%s</a> <span>%s</span></li>' % (esc(e["url"]), esc(e["title"]), esc(e["source"]))
+                      for e in undated[:8])
+        sections += '<section class="day"><h2>Date not found</h2><p class="note">Recent posts where no date could be read. Open to check.</p><ul class="und">%s</ul></section>' % lis
+
+    # month grids: the current month plus the next months that hold events (max 3)
+    months = {(today.year, today.month)}
+    for d in by_day:
+        months.add((d.year, d.month))
+    months = sorted(months)[:3]
+    grids = ""
+    for (y, m) in months:
+        first = dt.date(y, m, 1)
+        nxt = dt.date(y + (m == 12), m % 12 + 1, 1)
+        cells = '<i></i>' * first.weekday()
+        for k in range((nxt - first).days):
+            d = first + dt.timedelta(days=k)
+            cls = "t" if d == today else ""
+            if d in by_day:
+                cells += '<a class="has %s" href="#d-%s" aria-label="%d events on %s">%d<b></b></a>' % (cls, d.isoformat(), len(by_day[d]), esc(_fmt_day(d)), d.day)
+            else:
+                cells += '<span class="%s">%d</span>' % (cls, d.day)
+        grids += '<div class="month"><h3>%s %d</h3><div class="grid"><em>M</em><em>T</em><em>W</em><em>T</em><em>F</em><em>S</em><em>S</em>%s</div></div>' % (MONTHS[m - 1], y, cells)
+
+    note = ("Sources unavailable today: " + ", ".join(sorted(set(failed)))) if failed else ""
+    return """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%(t)s</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>%(css)s%(ccss)s</style></head><body>
+<header class="top"><a class="home" href="index.html">&larr; Home</a><h1>%(t)s</h1><p>%(d)s &middot; dates are read from each event post, so check the link before you go</p></header>
+<div class="cal">
+<div class="months">%(grids)s</div>
+<div class="filters" role="group" aria-label="Filter"><button type="button" class="on" data-f="all">All</button><button type="button" data-f="photo">Photo only</button></div>
+%(sections)s
+<p class="note">%(note)s</p>
+</div>
+<script>(function(){var B=[].slice.call(document.querySelectorAll('.filters button')),E=[].slice.call(document.querySelectorAll('.ev')),D=[].slice.call(document.querySelectorAll('.day'));
+B.forEach(function(b){b.addEventListener('click',function(){var p=b.getAttribute('data-f')==='photo';B.forEach(function(x){x.className=x===b?'on':''});
+E.forEach(function(e){e.hidden=p&&e.getAttribute('data-photo')!=='1'});D.forEach(function(s){var n=s.querySelectorAll('.ev');if(n.length)s.hidden=![].some.call(n,function(e){return !e.hidden})})})})})();</script>
+</body></html>""" % {"t": esc(cal.get("title", "Iași events")), "css": CSS, "ccss": CAL_CSS,
+                      "d": esc("%s, %d %s %d" % (DAYS[today.weekday()], today.day, MONTHS[today.month - 1], today.year)),
+                      "grids": grids, "sections": sections, "note": esc(note)}
+
+
+CAL_CSS = """
+.cal{max-width:var(--wrap,980px);margin:0 auto;padding:8px var(--pad) 48px}
+.months{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+.month{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.month h3{font-family:var(--disp);font-weight:800;font-size:18px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.grid em{font-style:normal;font-size:12px;color:var(--mute)}
+.grid span,.grid a{position:relative;display:flex;align-items:center;justify-content:center;min-height:38px;border-radius:10px;font-size:15px;color:var(--mute);text-decoration:none;font-variant-numeric:tabular-nums}
+.grid a.has{color:var(--ink);font-weight:600;background:var(--chip)}
+.grid a.has b{position:absolute;bottom:5px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.grid .t{outline:2px solid var(--accent);outline-offset:-2px}
+.filters{display:flex;gap:8px;margin:18px 0 4px}
+.filters button{font:inherit;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.day{margin-top:22px;scroll-margin-top:12px}.day[hidden],.ev[hidden]{display:none}
+.day h2{font-family:var(--disp);font-weight:800;font-size:22px;margin:0 0 10px}.day h2 small{font-size:14px;color:var(--mute);font-weight:600}
+.evs{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.ev .when{font-size:14px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.ev h3{font-family:var(--disp);font-weight:800;font-size:18px;line-height:1.25;margin:0;overflow-wrap:anywhere}.ev h3 a{color:var(--ink);text-decoration:none}.ev h3 a:hover{text-decoration:underline}
+.ev p{margin:0;font-size:15px;color:var(--mute)}
+.und{padding-left:20px;margin:0}.und li{margin:4px 0;overflow-wrap:anywhere}.und span{color:var(--mute);font-size:14px}.und a{color:var(--ink)}
+.empty{color:var(--mute)}
+@media (min-width:700px){.months{grid-template-columns:repeat(2,1fr)}.evs{grid-template-columns:1fr 1fr}}
+@media (min-width:1024px){.months{grid-template-columns:repeat(3,1fr)}.evs{grid-template-columns:repeat(3,1fr)}}
+"""
+
+
+def build_calendar(cfg, out_dir, now=None):
+    cal = cfg.get("calendar")
+    if not cal:
+        return None
+    tz = ZoneInfo(cfg.get("timezone", "Europe/Bucharest"))
+    now = now or dt.datetime.now(dt.timezone.utc)
+    today = now.astimezone(tz).date()
+    events, undated, failed = collect_events(cal, now, today)
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "calendar.html"), "w", encoding="utf-8") as fh:
+        fh.write(calendar_html(cal, events, undated, failed, today))
+    upcoming = sorted((o[0] if o[0] >= today else today, e["title"]) for e in events for o in e["occ"])
+    meta = {"count": len(events), "failed": len(set(failed)), "next": [t for _, t in upcoming][:3],
+            "updated": now.astimezone(tz).strftime("%H:%M"), "date": today.isoformat()}
+    with open(os.path.join(out_dir, "calendar.json"), "w", encoding="utf-8") as fh:
+        json.dump(meta, fh, ensure_ascii=False)
+    log("INFO", "wrote calendar.html (%d events, %d undated, %d failed sources)" % (len(events), len(undated), len(set(failed))))
+    return meta
 
 
 # ---------------------------------------------------------------- program
@@ -357,6 +573,17 @@ def write_index(cfg, out_dir, now=None):
             cls += " off"
             body = '<div class="meta">Not generated yet.</div>'
         tiles += '<section class="%s"><div class="tags">%s</div><h2>%s</h2>%s</section>' % (cls, chip, esc(v["title"]), body)
+    if cfg.get("calendar"):
+        try:
+            with open(os.path.join(out_dir, "calendar.json"), encoding="utf-8") as fh:
+                m = json.load(fh)
+            nxt = "".join("<li>%s</li>" % esc(h) for h in m.get("next", []))
+            body = ('<div class="meta">%d upcoming events &middot; updated %s</div><ul>%s</ul>'
+                    '<a class="more" href="calendar.html">Open calendar</a>') % (m["count"], esc(m["updated"]), nxt)
+            cls = "tile"
+        except Exception:
+            body, cls = '<div class="meta">Not generated yet.</div>', "tile off"
+        tiles += '<section class="%s"><div class="tags"></div><h2>%s</h2>%s</section>' % (cls, esc(cfg["calendar"].get("title", "Events")), body)
     date_txt = "%s, %d %s %d" % (DAYS[now.weekday()], now.day, MONTHS[now.month - 1], now.year)
     page = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1"><title>Daily digest</title>'
@@ -381,6 +608,7 @@ def main():
     names = list(cfg["editions"]) if a.edition == "all" else [a.edition]
     for n in names:
         build(cfg, n, a.out)
+    build_calendar(cfg, a.out)
     write_index(cfg, a.out)
 
 
