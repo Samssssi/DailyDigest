@@ -211,6 +211,7 @@ a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(
 @media (orientation:landscape) and (max-height:520px){.card{min-height:0}}
 .home{display:inline-block;margin-bottom:8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none}
 .nav a.homebtn{font-weight:600;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
+.topnav{display:flex;gap:8px;margin-bottom:8px}.topnav .home{margin:0}.home[aria-current]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .lead{margin:6px 0 0;color:var(--mute);font-size:17px;max-width:46ch}
 .tiles{display:grid;grid-template-columns:1fr;gap:var(--gap);max-width:var(--wrap);margin:0 auto;padding:16px var(--pad) 40px}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
@@ -264,6 +265,14 @@ def card_html(c):
         sec, tags, body, src, more)
 
 
+def topnav(active=""):
+    """Home / Calendar pills, shown at the top of every page."""
+    def a(href, text, key):
+        cur = ' aria-current="page"' if key == active else ""
+        return '<a class="home" href="%s"%s>%s</a>' % (href, cur, text)
+    return '<nav class="topnav" aria-label="Site">%s%s</nav>' % (a("index.html", "Home", "home"), a("calendar.html", "Calendar", "cal"))
+
+
 def page_html(title, date_txt, cards, notes):
     cards_html = "".join(card_html(c) for c in cards)
     end = '<article class="card end" data-sec="Done"><h2>That&#39;s all for today.</h2><p>Nothing more to see here. You can close the app.</p>%s<a class="more" href="index.html">Back home</a></article>' % (
@@ -275,13 +284,13 @@ def page_html(title, date_txt, cards, notes):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>%(css)s</style></head><body>
-<header class="top"><a class="home" href="index.html">&larr; Home</a> <a class="home" href="calendar.html">Calendar</a><h1>%(t)s</h1><p>%(d)s</p></header>
+<header class="top">%(nav)s<h1>%(t)s</h1><p>%(d)s</p></header>
 <div class="bar"><span class="sec" id="sec">%(f)s</span><span class="count" id="count"></span></div>
 <div class="top hint" style="padding-top:0;padding-bottom:0">Swipe sideways for the next card</div>
 <main class="track" id="track" tabindex="0" aria-label="Digest cards">%(cards)s%(end)s</main>
 <nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button><a class="homebtn" href="index.html">Home</a></nav>
 <script>%(js)s</script></body></html>""" % {"t": esc(title), "css": CSS, "d": esc(date_txt), "f": first,
-                                            "cards": cards_html, "end": end, "js": JS}
+                                            "cards": cards_html, "end": end, "js": JS, "nav": topnav()}
 
 
 # ---------------------------------------------------------------- calendar
@@ -435,7 +444,7 @@ def calendar_html(cal, events, undated, failed, today):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>%(css)s%(ccss)s</style></head><body>
-<header class="top"><a class="home" href="index.html">&larr; Home</a><h1>%(t)s</h1><p>%(d)s &middot; dates are read from each event post, so check the link before you go</p></header>
+<header class="top">%(nav)s<h1>%(t)s</h1><p>%(d)s &middot; dates are read from each event post, so check the link before you go</p></header>
 <div class="cal">
 <div class="months">%(grids)s</div>
 <div class="filters" role="group" aria-label="Filter"><button type="button" class="on" data-f="all">All</button><button type="button" data-f="photo">Photo only</button></div>
@@ -447,7 +456,7 @@ B.forEach(function(b){b.addEventListener('click',function(){var p=b.getAttribute
 E.forEach(function(e){e.hidden=p&&e.getAttribute('data-photo')!=='1'});D.forEach(function(s){var n=s.querySelectorAll('.ev');if(n.length)s.hidden=![].some.call(n,function(e){return !e.hidden})})})})})();</script>
 </body></html>""" % {"t": esc(cal.get("title", "Iași events")), "css": CSS, "ccss": CAL_CSS,
                       "d": esc("%s, %d %s %d" % (DAYS[today.weekday()], today.day, MONTHS[today.month - 1], today.year)),
-                      "grids": grids, "sections": sections, "note": esc(note)}
+                      "grids": grids, "sections": sections, "note": esc(note), "nav": topnav("cal")}
 
 
 CAL_CSS = """
@@ -590,7 +599,7 @@ def write_index(cfg, out_dir, now=None):
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">'
             '<style>' + CSS + '</style></head><body>'
-            '<header class="top"><h1>Daily digest</h1><p>' + esc(date_txt) + '</p>'
+            '<header class="top">' + topnav('home') + '<h1>Daily digest</h1><p>' + esc(date_txt) + '</p>'
             '<p class="lead">Two short rounds a day. No feed, no infinite scroll. Swipe through the cards, then you are done.</p></header>'
             '<main class="tiles">' + tiles + '</main></body></html>')
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
