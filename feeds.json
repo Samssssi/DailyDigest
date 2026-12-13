@@ -80,22 +80,100 @@
           ]
         },
         {
-          "id": "science",
-          "label": "Science & space",
+          "id": "space",
+          "label": "Space",
           "lang": "EN",
-          "max": 2,
+          "max": 1,
           "feeds": [
             {
               "name": "NASA",
               "url": "https://www.nasa.gov/feed/"
             },
             {
-              "name": "ScienceAlert",
-              "url": "https://www.sciencealert.com/feed"
+              "name": "Universe Today",
+              "url": "https://www.universetoday.com/feed"
+            }
+          ]
+        },
+        {
+          "id": "physics",
+          "label": "Physics",
+          "lang": "EN",
+          "max": 1,
+          "feeds": [
+            {
+              "name": "Phys.org Physics",
+              "url": "https://phys.org/rss-feed/physics-news/"
+            },
+            {
+              "name": "Physics World",
+              "url": "https://physicsworld.com/feed/"
+            },
+            {
+              "name": "Quanta Magazine",
+              "url": "https://www.quantamagazine.org/feed/"
+            }
+          ]
+        },
+        {
+          "id": "biology",
+          "label": "Biology",
+          "lang": "EN",
+          "max": 1,
+          "exclude": [
+            "author correction",
+            "publisher correction",
+            "retraction note",
+            "correction:"
+          ],
+          "feeds": [
+            {
+              "name": "Phys.org Biology",
+              "url": "https://phys.org/rss-feed/biology-news/"
+            },
+            {
+              "name": "Nature",
+              "url": "https://www.nature.com/nature.rss"
             },
             {
               "name": "New Scientist",
               "url": "https://www.newscientist.com/feed/home/"
+            }
+          ]
+        },
+        {
+          "id": "computing",
+          "label": "Computing",
+          "lang": "EN",
+          "max": 1,
+          "feeds": [
+            {
+              "name": "IEEE Spectrum",
+              "url": "https://spectrum.ieee.org/feeds/feed.rss"
+            },
+            {
+              "name": "MIT Technology Review",
+              "url": "https://www.technologyreview.com/feed/"
+            }
+          ]
+        },
+        {
+          "id": "ideas",
+          "label": "Science ideas & opinion",
+          "lang": "EN",
+          "max": 1,
+          "feeds": [
+            {
+              "name": "Aeon",
+              "url": "https://aeon.co/feed.rss"
+            },
+            {
+              "name": "Nautilus",
+              "url": "https://nautil.us/feed/"
+            },
+            {
+              "name": "Undark",
+              "url": "https://undark.org/feed/"
             }
           ]
         }

@@ -122,7 +122,7 @@ def collect(feeds, max_age, now):
     return per_feed, failed
 
 
-def interleave(per_feed, n, keywords=None):
+def interleave(per_feed, n, keywords=None, exclude=None):
     """Pick n items alternating between sources, so no single outlet dominates."""
     out, seen = [], set()
     queues = [list(q) for q in per_feed]
@@ -132,6 +132,8 @@ def interleave(per_feed, n, keywords=None):
                 it = q.pop(0)
                 text = (it["title"] + " " + it["desc"]).lower()
                 if keywords and not any(k in text for k in keywords):
+                    continue
+                if exclude and any(x in it["title"].lower() for x in exclude):
                     continue
                 if it["link"] in seen:
                     continue
@@ -286,7 +288,7 @@ def build(cfg, name, out_dir, now=None):
             log("INFO", "rotation: %s" % label)
         per_feed, failed = collect(feeds, max_age, now)
         failed_all += failed
-        picked = interleave(per_feed, cat.get("max", 2), cat.get("keywords"))
+        picked = interleave(per_feed, cat.get("max", 2), cat.get("keywords"), cat.get("exclude"))
         if not picked:
             log("INFO", "category %s: nothing new" % label)
             continue
