@@ -76,6 +76,7 @@ def local(tag):
 
 def parse_feed(raw):
     """Return a list of dicts: title, link, desc, date. Supports RSS 2.0 and Atom."""
+    raw = raw.lstrip(b"\xef\xbb\xbf \t\r\n")  # some servers send whitespace before <?xml ...?>
     root = ET.fromstring(raw)
     items = []
     for el in root.iter():
@@ -122,10 +123,12 @@ def collect(feeds, max_age, now):
     return per_feed, failed
 
 
-def interleave(per_feed, n, keywords=None, exclude=None):
+def interleave(per_feed, n, keywords=None, exclude=None, prefer=None):
     """Pick n items alternating between sources, so no single outlet dominates."""
     out, seen = [], set()
     queues = [list(q) for q in per_feed]
+    if prefer:  # stable sort: preferred items first, original (newest-first) order otherwise
+        queues = [sorted(q, key=lambda it: not any(p in (it["title"] + " " + it["desc"]).lower() for p in prefer)) for q in queues]
     while len(out) < n and any(queues):
         for q in queues:
             while q:
@@ -300,9 +303,9 @@ def build(cfg, name, out_dir, now=None):
             g = groups[today.toordinal() % len(groups)]
             feeds, label = g["feeds"], g["label"]
             log("INFO", "rotation: %s" % label)
-        per_feed, failed = collect(feeds, max_age, now)
+        per_feed, failed = collect(feeds, cat.get("max_age_hours", max_age), now)
         failed_all += failed
-        picked = interleave(per_feed, cat.get("max", 2), cat.get("keywords"), cat.get("exclude"))
+        picked = interleave(per_feed, cat.get("max", 2), cat.get("keywords"), cat.get("exclude"), cat.get("prefer"))
         if not picked:
             log("INFO", "category %s: nothing new" % label)
             continue
