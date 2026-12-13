@@ -176,30 +176,38 @@ def weather_card(cfg, tz):
 
 
 # ---------------------------------------------------------------- HTML
-CSS = """:root{--bg:#EEF1F4;--card:#FFFFFF;--ink:#12171E;--mute:#5A6572;--line:#D8DEE5;--accent:#0B6E69;--accent-ink:#FFFFFF;--chip:#E3EFEE;--disp:'Bricolage Grotesque',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
+CSS = """:root{--bg:#EEF1F4;--card:#FFFFFF;--ink:#12171E;--mute:#5A6572;--line:#D8DEE5;--accent:#0B6E69;--accent-ink:#FFFFFF;--chip:#E3EFEE;--disp:'Bricolage Grotesque',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif;--gap:12px;--pad:16px;--cardw:calc(100% - 2 * var(--pad) - 12px);--wrap:760px;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1317;--card:#171E24;--ink:#E9EEF2;--mute:#9AA7B3;--line:#2A343D;--accent:#52CFC6;--accent-ink:#06211F;--chip:#1B2B2C;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0E1317;--card:#171E24;--ink:#E9EEF2;--mute:#9AA7B3;--line:#2A343D;--accent:#52CFC6;--accent-ink:#06211F;--chip:#1B2B2C;color-scheme:dark}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-text-size-adjust:100%}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.top{padding:20px 16px 8px;max-width:760px;margin:0 auto}.top h1{font-family:var(--disp);font-weight:800;font-size:30px;line-height:1.1;margin:0 0 4px}.top p{margin:0;color:var(--mute);font-size:15px}
-.bar{display:flex;justify-content:space-between;gap:12px;max-width:760px;margin:8px auto 0;padding:0 16px}.sec{font-family:var(--disp);font-weight:600;font-size:15px;color:var(--accent)}.count{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
-.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 16px 16px;scroll-padding:0 16px;max-width:760px;margin:0 auto}
-.card{flex:0 0 min(88%,420px);min-width:0;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.top,.bar,.nav{max-width:var(--wrap);margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+.top{padding-top:20px;padding-bottom:8px}.top h1{font-family:var(--disp);font-weight:800;font-size:30px;line-height:1.1;margin:0 0 4px}.top p{margin:0;color:var(--mute);font-size:15px}
+.bar{display:flex;justify-content:space-between;gap:12px;margin-top:8px}.sec{font-family:var(--disp);font-weight:600;font-size:15px;color:var(--accent)}.count{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.track{display:flex;gap:var(--gap);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:12px var(--pad) 16px;scroll-padding:0 var(--pad);max-width:var(--wrap);margin:0 auto;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 var(--cardw);min-width:0;scroll-snap-align:start;scroll-snap-stop:always;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;min-height:min(62vh,520px)}
 .tags{display:flex;gap:8px;flex-wrap:wrap}.chip{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--accent)}.chip.lang{background:transparent;border:1px solid var(--line);color:var(--mute)}
 .card h2{font-family:var(--disp);font-weight:800;font-size:22px;line-height:1.2;margin:0;overflow-wrap:anywhere}.card p{margin:0}.card ul{margin:0;padding-left:20px}
 .src{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}.src a{color:var(--ink)}
-.more{display:inline-block;align-self:flex-start;padding:9px 14px;border-radius:10px;background:var(--accent);color:var(--accent-ink);font-weight:600;text-decoration:none}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.end{justify-content:center;min-height:240px}.end h2{font-size:30px}.note{font-size:14px;color:var(--mute)}
-.nav{display:flex;align-items:center;justify-content:center;gap:12px;max-width:760px;margin:0 auto;padding:0 16px 32px}
+.more{display:inline-block;align-self:flex-start;padding:11px 16px;border-radius:10px;background:var(--accent);color:var(--accent-ink);font-weight:600;text-decoration:none}
+a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.end{justify-content:center}.end h2{font-size:30px}.note{font-size:14px;color:var(--mute)}
+.hint{display:none;font-size:14px;color:var(--mute)}
+.nav{display:flex;align-items:center;justify-content:center;gap:12px;padding-bottom:32px}
 .nav button{font:inherit;font-weight:600;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.nav button:disabled{opacity:.4;cursor:default}
-.dots{display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--accent)}"""
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:50vw}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--accent);width:20px;border-radius:4px}
+@media (pointer:coarse){.nav button{display:none}.hint{display:block;margin-top:2px}.nav{padding-bottom:calc(24px + env(safe-area-inset-bottom))}}
+@media (min-width:640px){:root{--pad:24px;--wrap:980px;--cardw:calc((100% - 2 * var(--pad) - var(--gap)) / 2)}.top h1{font-size:36px}.card h2{font-size:23px}}
+@media (min-width:1024px){:root{--pad:32px;--wrap:1320px;--cardw:calc((100% - 2 * var(--pad) - 2 * var(--gap)) / 3)}.top h1{font-size:40px}.card{min-height:380px;padding:22px}}
+@media (orientation:landscape) and (max-height:520px){.card{min-height:0}}"""
 
 JS = """(function(){var T=document.getElementById('track'),C=[].slice.call(T.children),D=document.getElementById('dots'),P=document.getElementById('prev'),N=document.getElementById('next'),S=document.getElementById('sec'),K=document.getElementById('count'),i0=0;
 C.forEach(function(){D.appendChild(document.createElement('i'))});
-function cur(){var b=0,bd=1e9;C.forEach(function(c,i){var d=Math.abs(c.offsetLeft-T.offsetLeft-T.scrollLeft-16);if(d<bd){bd=d;b=i}});return b}
+function cur(){if(T.scrollLeft+T.clientWidth>=T.scrollWidth-2)return C.length-1;var o=T.getBoundingClientRect().left+parseFloat(getComputedStyle(T).paddingLeft||0),b=0,bd=1e9;C.forEach(function(c,i){var d=Math.abs(c.getBoundingClientRect().left-o);if(d<bd){bd=d;b=i}});return b}
 function r(){i0=cur();[].forEach.call(D.children,function(d,i){d.className=i===i0?'on':''});S.textContent=C[i0].getAttribute('data-sec');K.textContent=(i0+1)+' / '+C.length;P.disabled=i0===0;N.disabled=i0===C.length-1}
-function go(i){i=Math.max(0,Math.min(C.length-1,i));try{C[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}catch(e){T.scrollLeft=C[i].offsetLeft-T.offsetLeft-16}}
+function go(i){i=Math.max(0,Math.min(C.length-1,i));try{C[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}catch(e){T.scrollLeft=C[i].offsetLeft-T.offsetLeft}}
 P.addEventListener('click',function(){go(i0-1)});N.addEventListener('click',function(){go(i0+1)});T.addEventListener('scroll',function(){requestAnimationFrame(r)},{passive:true});
 document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i0+1);if(e.key==='ArrowLeft')go(i0-1)});r()})();"""
 
@@ -248,6 +256,7 @@ def page_html(title, date_txt, cards, notes):
 <style>%(css)s</style></head><body>
 <header class="top"><h1>%(t)s</h1><p>%(d)s</p></header>
 <div class="bar"><span class="sec" id="sec">%(f)s</span><span class="count" id="count"></span></div>
+<div class="top hint" style="padding-top:0;padding-bottom:0">Swipe sideways for the next card</div>
 <main class="track" id="track" tabindex="0" aria-label="Digest cards">%(cards)s%(end)s</main>
 <nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button></nav>
 <script>%(js)s</script></body></html>""" % {"t": esc(title), "css": CSS, "d": esc(date_txt), "f": first,
