@@ -37,8 +37,8 @@ jobs:
         run: python3 digest.py --edition "${{ steps.ed.outputs.name }}" --out docs
       - name: Publish to repo
         run: |
-          git config user.name "digest-bot"
-          git config user.email "digest-bot@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
           git diff --cached --quiet || git commit -m "Digest ${{ steps.ed.outputs.name }}"
           git push
