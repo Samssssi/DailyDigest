@@ -325,6 +325,18 @@ a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(
 .card .src{border-top-color:var(--edge)}
 .card h2{letter-spacing:-.01em}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card .chip{background:rgba(255,255,255,.07)}:root:not([data-theme="light"]) .card .chip.new,:root:not([data-theme="light"]) .card .more{background:var(--tone);color:#0B1114}}
+
+.hint{display:block;font-size:14px;color:var(--mute)}
+.deck{position:relative;max-width:min(480px,calc(100% - 2 * var(--pad)));margin:10px auto 34px;height:clamp(400px,calc(100dvh - 360px),620px);touch-action:pan-y}
+.deck .card{position:absolute;inset:0;flex:none;width:auto;min-height:0;padding:20px;overflow:hidden auto;overscroll-behavior:contain;
+transition:transform .34s cubic-bezier(.2,.8,.2,1),opacity .28s ease;will-change:transform;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:grab;scroll-snap-align:none}
+.deck .card:active{cursor:grabbing}.deck .card a,.deck .card button{-webkit-user-drag:none}
+.deck .card h2{font-size:24px}
+.restart{font:inherit;font-weight:600;align-self:flex-start;padding:11px 16px;border-radius:10px;border:1px solid var(--edge);background:transparent;color:var(--tone);cursor:pointer}
+.nav button{display:inline-block}
+@media (pointer:coarse){.nav button{display:inline-block;padding:10px 16px}}
+@media (min-width:640px){.deck{max-width:480px}}
+@media (orientation:landscape) and (max-height:520px){.deck{height:calc(100dvh - 120px);min-height:300px}}
 .dots.prog{display:block;flex:0 0 auto;width:min(180px,34vw);height:4px;background:var(--line);border-radius:2px;overflow:hidden;max-width:none}.dots.prog b{display:block;height:100%;background:var(--on,var(--accent));border-radius:2px;transition:width .2s}
 .sec{color:var(--tone)}.dots i.on{background:var(--on,var(--accent))}
 .legend{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;max-width:var(--wrap);margin:8px auto 0;padding:4px var(--pad)}
@@ -339,34 +351,52 @@ a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(
 JS = """(function(){
 var T=document.getElementById('track'),D=document.getElementById('dots'),P=document.getElementById('prev'),N=document.getElementById('next'),
 S=document.getElementById('sec'),K=document.getElementById('count'),L=document.getElementById('legend'),
-C=[],i0=0,topic='',DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+C=[],i0=0,topic='',moved=false,DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 function two(n){return(n<10?'0':'')+n}
 function stamps(){[].forEach.call(document.querySelectorAll('time[data-ts]'),function(t){var d=new Date(t.getAttribute('data-ts'));if(isNaN(d))return;
 var n=new Date(),a=new Date(n.getFullYear(),n.getMonth(),n.getDate()),b=new Date(d.getFullYear(),d.getMonth(),d.getDate()),g=Math.round((a-b)/864e5);
 t.textContent=(g===0?'Today':g===1?'Yesterday':DAYS[d.getDay()])+' '+two(d.getHours())+':'+two(d.getMinutes())})}
 function tone(el){return getComputedStyle(el).getPropertyValue('--tone')||''}
-function cur(){if(!C.length)return 0;if(T.scrollLeft+T.clientWidth>=T.scrollWidth-2)return C.length-1;
-var o=T.getBoundingClientRect().left+parseFloat(getComputedStyle(T).paddingLeft||0),b=0,bd=1e9;
-C.forEach(function(c,i){var d=Math.abs(c.getBoundingClientRect().left-o);if(d<bd){bd=d;b=i}});return b}
-function r(){if(!C.length)return;i0=cur();if(D.className.indexOf('prog')>-1){D.firstChild.style.width=((i0+1)/C.length*100)+'%'}else{[].forEach.call(D.children,function(d,i){d.className=i===i0?'on':''})}
-var t=tone(C[i0]);S.textContent=C[i0].getAttribute('data-sec');S.style.color=t||'';D.style.setProperty('--on',t||'');
-K.textContent=(i0+1)+' / '+C.length;P.disabled=i0===0;N.disabled=i0===C.length-1}
-function go(i){i=Math.max(0,Math.min(C.length-1,i));var pad=parseFloat(getComputedStyle(T).paddingLeft||0),
-dx=C[i].getBoundingClientRect().left-(T.getBoundingClientRect().left+pad);
-try{T.scrollBy({left:dx,behavior:'smooth'})}catch(e){T.scrollLeft+=dx}}
-function build(){C=[].filter.call(T.children,function(c){return!c.hidden});D.innerHTML='';if(C.length>12){D.className='dots prog';D.appendChild(document.createElement('b'))}else{D.className='dots';C.forEach(function(){D.appendChild(document.createElement('i'))})}r()}
+/* place every card in the pile: 0 = top, 1-2 peek out below, negative = already swiped away */
+function layout(){C.forEach(function(c,i){var k=i-i0,d=c._d||-1,st=c.style;st.transition='';
+if(k<0){st.transform='translateX('+(d*135)+'%) rotate('+(d*16)+'deg)';st.opacity='0';st.zIndex='0'}
+else if(k<=2){st.transform='translateY('+(k*13)+'px) scale('+(1-k*0.05)+')';st.opacity='1';st.zIndex=String(20-k)}
+else{st.transform='translateY(30px) scale(.9)';st.opacity='0';st.zIndex='0'}
+st.pointerEvents=k===0?'auto':'none';c.inert=k!==0;c.setAttribute('aria-hidden',k===0?'false':'true')});r()}
+function r(){if(!C.length){K.textContent='';return}
+var c=C[Math.min(i0,C.length-1)],t=tone(c);S.textContent=c.getAttribute('data-sec');S.style.color=t||'';D.style.setProperty('--on',t||'');
+K.textContent=(i0+1)+' / '+C.length;P.disabled=i0===0;N.disabled=i0>=C.length-1;
+if(D.firstChild)D.firstChild.style.width=((i0+1)/C.length*100)+'%'}
+function next(d){if(i0>=C.length-1)return false;C[i0]._d=d||(i0%2?1:-1);i0++;layout();return true}
+function back(){if(i0>0){i0--;layout()}}
+function build(){C=[].filter.call(T.children,function(c){return!c.hidden});i0=0;D.innerHTML='<b></b>';D.className='dots prog';layout()}
 function apply(){[].forEach.call(T.children,function(c){var t=c.getAttribute('data-topic');c.hidden=!!topic&&t!==topic&&t!=='end'});
-[].forEach.call(L.querySelectorAll('.pill'),function(p){p.setAttribute('aria-pressed',String(p.getAttribute('data-t')===topic))});
-T.scrollLeft=0;build()}
-P.addEventListener('click',function(){go(i0-1)});N.addEventListener('click',function(){go(i0+1)});
-T.addEventListener('scroll',function(){requestAnimationFrame(r)},{passive:true});
+[].forEach.call(L.querySelectorAll('.pill'),function(p){p.setAttribute('aria-pressed',String(p.getAttribute('data-t')===topic))});build()}
+P.addEventListener('click',back);N.addEventListener('click',function(){next(-1)});
 L.addEventListener('click',function(e){var p=e.target.closest&&e.target.closest('.pill');if(!p)return;topic=p.getAttribute('data-t')||'';apply()});
-document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i0+1);if(e.key==='ArrowLeft')go(i0-1)});
+T.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;return}
+if(e.target.closest&&e.target.closest('.restart')){i0=0;C.forEach(function(c){c._d=0});layout()}},true);
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')next(1);else if(e.key==='ArrowLeft')back()});
+/* drag the top card; let go past a threshold (or flick) and it flies off */
+var g=null;
+T.addEventListener('pointerdown',function(e){var c=C[i0];if(!c||!c.contains(e.target)||(e.pointerType==='mouse'&&e.button!==0))return;
+g={c:c,x:e.clientX,y:e.clientY,dx:0,t:Date.now(),px:e.clientX,pt:Date.now(),v:0,on:false,id:e.pointerId}});
+T.addEventListener('pointermove',function(e){if(!g||e.pointerId!==g.id)return;var dx=e.clientX-g.x,dy=e.clientY-g.y;
+if(!g.on){if(Math.abs(dx)<8)return;if(Math.abs(dy)>Math.abs(dx)){g=null;return}g.on=true;moved=true;try{g.c.setPointerCapture(e.pointerId)}catch(x){}g.c.style.transition='none'}
+var n=Date.now();g.v=(e.clientX-g.px)/Math.max(1,n-g.pt);g.px=e.clientX;g.pt=n;g.dx=dx;
+g.c.style.transform='translateX('+dx+'px) translateY('+(dy*0.12)+'px) rotate('+(dx/22)+'deg)'});
+function end(e){if(!g||e.pointerId!==g.id)return;var x=g;g=null;if(!x.on)return;
+var w=x.c.getBoundingClientRect().width,fast=Math.abs(x.v)>0.45;
+if((Math.abs(x.dx)>Math.min(110,w*0.28)||(fast&&Math.abs(x.dx)>30))&&i0<C.length-1){next(x.dx<0?-1:1)}else{layout()}
+setTimeout(function(){moved=false},0)}
+T.addEventListener('pointerup',end);T.addEventListener('pointercancel',end);
 /* The host may serve an old copy of this page for a few minutes, so fetch a fresh one and swap the cards in. */
 var last=Date.now();
 function fresh(){if(!/^https?:/.test(location.protocol))return;last=Date.now();
 fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(h){if(!h)return;
-var d=new DOMParser().parseFromString(h,'text/html'),nt=d.getElementById('track');if(!nt||nt.innerHTML===T.innerHTML.replace(/ hidden=""/g,''))return;
+var d=new DOMParser().parseFromString(h,'text/html'),nt=d.getElementById('track');if(!nt)return;
+var sig=function(el){return[].map.call(el.children,function(c){return c.getAttribute('data-sec')+'|'+(c.querySelector('h2')||{}).textContent}).join('~')};
+if(sig(nt)===sig(T))return;
 T.innerHTML=nt.innerHTML;L.innerHTML=d.getElementById('legend').innerHTML;document.getElementById('stamp').innerHTML=d.getElementById('stamp').innerHTML;
 if(topic&&!L.querySelector('[data-t="'+topic+'"]'))topic='';stamps();apply()}).catch(function(){})}
 document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-last>3e5)fresh()});
@@ -443,7 +473,7 @@ def page_html(title, date_txt, cards, notes, tz, now, batch, updated_txt):
     cards_html = "".join(card_html(c, tz, now, batch) for c in cards)
     if cards:
         end = ('<article class="card end" data-sec="Done" data-topic="end"><h2>That&#39;s everything so far.</h2>'
-               '<p>New items are added on top at the next update.</p>%s<a class="more" href="calendar.html">Open calendar</a></article>') % (
+               '<p>New items are added on top at the next update.</p>%s<a class="more" href="calendar.html">Open calendar</a><button class="restart" type="button">Back to the first card</button></article>') % (
             '<p class="note">%s</p>' % esc(notes) if notes else "")
     else:
         end = ('<article class="card end" data-sec="Waiting" data-topic="end"><h2>Nothing here yet.</h2>'
@@ -465,9 +495,9 @@ def page_html(title, date_txt, cards, notes, tz, now, batch, updated_txt):
 <header class="top" id="head">%(nav)s<h1>%(t)s</h1><p id="stamp">%(d)s &middot; %(u)s</p></header>
 <div class="legend" id="legend" role="group" aria-label="Filter by topic">%(pills)s</div>
 <div class="bar"><span class="sec" id="sec">%(f)s</span><span class="count" id="count"></span></div>
-<div class="top hint" style="padding-top:0;padding-bottom:0">Swipe sideways for the next card</div>
-<main class="track" id="track" tabindex="0" aria-label="Digest cards">%(cards)s%(end)s</main>
-<nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button><a class="homebtn" href="calendar.html">Calendar</a></nav>
+<div class="top hint" style="padding-top:0;padding-bottom:0">Swipe a card away for the next one. Back brings it back.</div>
+<main class="deck" id="track" aria-label="Digest cards">%(cards)s%(end)s</main>
+<nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button></nav>
 <script>%(js)s</script></body></html>""" % {"t": esc(title), "css": CSS, "d": esc(date_txt), "f": first, "pills": pills,
                                             "cards": cards_html, "end": end, "js": JS, "nav": topnav("home"), "u": esc(updated_txt)}
 
