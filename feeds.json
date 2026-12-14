@@ -344,7 +344,7 @@
         }
       ],
       "show_weather": false,
-      "show_events_link": true
+      "show_events_link": false
     }
   },
   "calendar": {
