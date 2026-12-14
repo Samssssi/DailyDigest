@@ -294,15 +294,83 @@ a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(
 .tile .more{margin-top:auto}
 .tile.off{opacity:.65}
 .tile .tags{min-height:26px}
-@media (min-width:700px){.tiles{grid-template-columns:1fr 1fr}.top h1{font-size:40px}}"""
+@media (min-width:700px){.tiles{grid-template-columns:1fr 1fr}.top h1{font-size:40px}}
+:root{--bg:#F6F3EE;--line:#E4DED4;--mute:#68717A;--tone:#0B6E69;--tint:#FFFFFF;--edge:#E4DED4}
+[data-topic=world]{--tint:#DDE6F4;--edge:#C6D5EA;--tone:#34508C}
+[data-topic=romania]{--tint:#F6E0DD;--edge:#EAC8C3;--tone:#9A3F3A}
+[data-topic=tech]{--tint:#E5DFF4;--edge:#D3CAEB;--tone:#5B47A0}
+[data-topic=science]{--tint:#D9EEE4;--edge:#BEDECE;--tone:#2D7456}
+[data-topic=music]{--tint:#F8DEEA;--edge:#ECC4D7;--tone:#A03F6F}
+[data-topic=creative]{--tint:#FBE8D3;--edge:#F1D3B0;--tone:#97591A}
+[data-topic=local]{--tint:#E4EBCF;--edge:#CFD9AF;--tone:#5C6C1C}
+[data-topic=wellbeing]{--tint:#D8EEEF;--edge:#BADCDE;--tone:#1F6F73}
+[data-topic=games]{--tint:#F0E7D4;--edge:#E1D3B6;--tone:#76592A}
+[data-topic=end]{--tint:#FFFFFF;--edge:#E4DED4;--tone:#0B6E69}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101316;--line:#2A323A;--mute:#9AA5AF;--tone:#52CFC6;--tint:#171E24;--edge:#2A343D}
+:root:not([data-theme="light"]) [data-topic=world]{--tint:#1A2433;--edge:#2B3B54;--tone:#A9C4EE}
+:root:not([data-theme="light"]) [data-topic=romania]{--tint:#2C1F1E;--edge:#4A3230;--tone:#EBAAA5}
+:root:not([data-theme="light"]) [data-topic=tech]{--tint:#231F33;--edge:#383052;--tone:#C0B1EE}
+:root:not([data-theme="light"]) [data-topic=science]{--tint:#182A22;--edge:#27443A;--tone:#9DDBBD}
+:root:not([data-theme="light"]) [data-topic=music]{--tint:#2E1B26;--edge:#4B2D3D;--tone:#EFA9C9}
+:root:not([data-theme="light"]) [data-topic=creative]{--tint:#2D2318;--edge:#4A3A26;--tone:#EFC48F}
+:root:not([data-theme="light"]) [data-topic=local]{--tint:#232716;--edge:#3A4126;--tone:#C9D88F}
+:root:not([data-theme="light"]) [data-topic=wellbeing]{--tint:#162A2B;--edge:#264647;--tone:#8FD3D6}
+:root:not([data-theme="light"]) [data-topic=games]{--tint:#2A2519;--edge:#463E2A;--tone:#DCC590}
+:root:not([data-theme="light"]) [data-topic=end]{--tint:#171E24;--edge:#2A343D;--tone:#52CFC6}}
+.card{background:var(--tint);border-color:var(--edge);box-shadow:0 1px 2px rgba(60,45,20,.05),0 10px 28px -16px rgba(60,45,20,.18)}
+.card .chip{background:rgba(255,255,255,.62);color:var(--tone)}
+.card .chip.lang{background:transparent;border:1px solid var(--edge);color:var(--mute)}
+.card .chip.new{background:var(--tone);color:#fff}
+.card .more{background:var(--tone);color:#fff}
+.card .src{border-top-color:var(--edge)}
+.card h2{letter-spacing:-.01em}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card .chip{background:rgba(255,255,255,.07)}:root:not([data-theme="light"]) .card .chip.new,:root:not([data-theme="light"]) .card .more{background:var(--tone);color:#0B1114}}
+.dots.prog{display:block;flex:0 0 auto;width:min(180px,34vw);height:4px;background:var(--line);border-radius:2px;overflow:hidden;max-width:none}.dots.prog b{display:block;height:100%;background:var(--on,var(--accent));border-radius:2px;transition:width .2s}
+.sec{color:var(--tone)}.dots i.on{background:var(--on,var(--accent))}
+.legend{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;max-width:var(--wrap);margin:8px auto 0;padding:4px var(--pad)}
+.legend::-webkit-scrollbar{display:none}.legend:empty{display:none}
+.pill{flex:none;font:inherit;font-size:14px;font-weight:600;padding:6px 13px;border-radius:999px;border:1px solid var(--edge);background:var(--tint);color:var(--tone);cursor:pointer;white-space:nowrap}
+.pill i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--tone);margin-right:7px}
+.pill[aria-pressed=true]{background:var(--tone);color:#fff;border-color:var(--tone)}.pill[aria-pressed=true] i{background:#fff}
+.pill:not([data-topic]){--tone:var(--ink);--tint:var(--card)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill[aria-pressed=true]{color:#0B1114}:root:not([data-theme="light"]) .pill[aria-pressed=true] i{background:#0B1114}}
+"""
 
-JS = """(function(){var T=document.getElementById('track'),C=[].slice.call(T.children),D=document.getElementById('dots'),P=document.getElementById('prev'),N=document.getElementById('next'),S=document.getElementById('sec'),K=document.getElementById('count'),i0=0;
-C.forEach(function(){D.appendChild(document.createElement('i'))});
-function cur(){if(T.scrollLeft+T.clientWidth>=T.scrollWidth-2)return C.length-1;var o=T.getBoundingClientRect().left+parseFloat(getComputedStyle(T).paddingLeft||0),b=0,bd=1e9;C.forEach(function(c,i){var d=Math.abs(c.getBoundingClientRect().left-o);if(d<bd){bd=d;b=i}});return b}
-function r(){i0=cur();[].forEach.call(D.children,function(d,i){d.className=i===i0?'on':''});S.textContent=C[i0].getAttribute('data-sec');K.textContent=(i0+1)+' / '+C.length;P.disabled=i0===0;N.disabled=i0===C.length-1}
-function go(i){i=Math.max(0,Math.min(C.length-1,i));try{C[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}catch(e){T.scrollLeft=C[i].offsetLeft-T.offsetLeft}}
-P.addEventListener('click',function(){go(i0-1)});N.addEventListener('click',function(){go(i0+1)});T.addEventListener('scroll',function(){requestAnimationFrame(r)},{passive:true});
-document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i0+1);if(e.key==='ArrowLeft')go(i0-1)});r()})();"""
+JS = """(function(){
+var T=document.getElementById('track'),D=document.getElementById('dots'),P=document.getElementById('prev'),N=document.getElementById('next'),
+S=document.getElementById('sec'),K=document.getElementById('count'),L=document.getElementById('legend'),
+C=[],i0=0,topic='',DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function two(n){return(n<10?'0':'')+n}
+function stamps(){[].forEach.call(document.querySelectorAll('time[data-ts]'),function(t){var d=new Date(t.getAttribute('data-ts'));if(isNaN(d))return;
+var n=new Date(),a=new Date(n.getFullYear(),n.getMonth(),n.getDate()),b=new Date(d.getFullYear(),d.getMonth(),d.getDate()),g=Math.round((a-b)/864e5);
+t.textContent=(g===0?'Today':g===1?'Yesterday':DAYS[d.getDay()])+' '+two(d.getHours())+':'+two(d.getMinutes())})}
+function tone(el){return getComputedStyle(el).getPropertyValue('--tone')||''}
+function cur(){if(!C.length)return 0;if(T.scrollLeft+T.clientWidth>=T.scrollWidth-2)return C.length-1;
+var o=T.getBoundingClientRect().left+parseFloat(getComputedStyle(T).paddingLeft||0),b=0,bd=1e9;
+C.forEach(function(c,i){var d=Math.abs(c.getBoundingClientRect().left-o);if(d<bd){bd=d;b=i}});return b}
+function r(){if(!C.length)return;i0=cur();if(D.className.indexOf('prog')>-1){D.firstChild.style.width=((i0+1)/C.length*100)+'%'}else{[].forEach.call(D.children,function(d,i){d.className=i===i0?'on':''})}
+var t=tone(C[i0]);S.textContent=C[i0].getAttribute('data-sec');S.style.color=t||'';D.style.setProperty('--on',t||'');
+K.textContent=(i0+1)+' / '+C.length;P.disabled=i0===0;N.disabled=i0===C.length-1}
+function go(i){i=Math.max(0,Math.min(C.length-1,i));var pad=parseFloat(getComputedStyle(T).paddingLeft||0),
+dx=C[i].getBoundingClientRect().left-(T.getBoundingClientRect().left+pad);
+try{T.scrollBy({left:dx,behavior:'smooth'})}catch(e){T.scrollLeft+=dx}}
+function build(){C=[].filter.call(T.children,function(c){return!c.hidden});D.innerHTML='';if(C.length>12){D.className='dots prog';D.appendChild(document.createElement('b'))}else{D.className='dots';C.forEach(function(){D.appendChild(document.createElement('i'))})}r()}
+function apply(){[].forEach.call(T.children,function(c){var t=c.getAttribute('data-topic');c.hidden=!!topic&&t!==topic&&t!=='end'});
+[].forEach.call(L.querySelectorAll('.pill'),function(p){p.setAttribute('aria-pressed',String(p.getAttribute('data-t')===topic))});
+T.scrollLeft=0;build()}
+P.addEventListener('click',function(){go(i0-1)});N.addEventListener('click',function(){go(i0+1)});
+T.addEventListener('scroll',function(){requestAnimationFrame(r)},{passive:true});
+L.addEventListener('click',function(e){var p=e.target.closest&&e.target.closest('.pill');if(!p)return;topic=p.getAttribute('data-t')||'';apply()});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i0+1);if(e.key==='ArrowLeft')go(i0-1)});
+/* The host may serve an old copy of this page for a few minutes, so fetch a fresh one and swap the cards in. */
+var last=Date.now();
+function fresh(){if(!/^https?:/.test(location.protocol))return;last=Date.now();
+fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(h){if(!h)return;
+var d=new DOMParser().parseFromString(h,'text/html'),nt=d.getElementById('track');if(!nt||nt.innerHTML===T.innerHTML.replace(/ hidden=""/g,''))return;
+T.innerHTML=nt.innerHTML;L.innerHTML=d.getElementById('legend').innerHTML;document.getElementById('stamp').innerHTML=d.getElementById('stamp').innerHTML;
+if(topic&&!L.querySelector('[data-t="'+topic+'"]'))topic='';stamps();apply()}).catch(function(){})}
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-last>3e5)fresh()});
+stamps();build();fresh()})();"""
 
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
@@ -324,11 +392,25 @@ def when_label(iso, tz, now):
     return "%s %s" % (day, d.strftime("%H:%M"))
 
 
+TOPICS = [("world", "World"), ("romania", "Romania"), ("tech", "Tech"), ("science", "Science"), ("music", "Music"),
+          ("creative", "Creative"), ("local", "Iași"), ("wellbeing", "Wellbeing"), ("games", "Games")]
+# cards stored before topics existed are coloured by their label
+LABEL_TOPIC = {"Weather": "local", "Iași": "local", "World": "world", "Romania": "romania", "Tech & AI": "tech",
+               "Big Tech (company news)": "tech", "Computing": "tech", "Space": "science", "Physics": "science",
+               "Biology": "science", "Science ideas & opinion": "science", "Music": "music", "Creative": "creative",
+               "Sport & fitness": "wellbeing", "Nutrition": "wellbeing", "Psychology": "wellbeing", "Feminism": "wellbeing",
+               "Games": "games"}
+
+
+def topic_of(c):
+    return c.get("topic") or LABEL_TOPIC.get(c.get("label", ""), "")
+
+
 def card_html(c, tz, now, batch):
     sec = esc(c.get("label", ""))
     tags = ('<span class="chip">%s</span><span class="chip lang">%s</span>' % (sec, esc(c.get("lang", "")))
             + ('<span class="chip new">New</span>' if c.get("batch") == batch else "")
-            + '<span class="when">%s</span>' % esc(when_label(c.get("added", ""), tz, now)))
+            + '<time class="when" data-ts="%s">%s</time>' % (esc(c.get("added", "")), esc(when_label(c.get("added", ""), tz, now))))
     if c["kind"] == "news":
         body = '<h2>%s</h2>' % esc(c["title"])
         if c.get("desc"):
@@ -345,8 +427,8 @@ def card_html(c, tz, now, batch):
         more = '<a class="more" href="%s">Open</a>' % esc(c["url"])
     else:
         return ""
-    return '<article class="card" data-sec="%s"><div class="tags">%s</div>%s<div class="src">%s</div>%s</article>' % (
-        sec, tags, body, src, more)
+    return '<article class="card" data-sec="%s" data-topic="%s">%s%s<div class="src">%s</div>%s</article>' % (
+        sec, esc(topic_of(c)), '<div class="tags">%s</div>' % tags, body, src, more)
 
 
 def topnav(active=""):
@@ -359,21 +441,34 @@ def topnav(active=""):
 
 def page_html(title, date_txt, cards, notes, tz, now, batch, updated_txt):
     cards_html = "".join(card_html(c, tz, now, batch) for c in cards)
-    end = '<article class="card end" data-sec="Done"><h2>That&#39;s everything so far.</h2><p>New items are added on top at the next update.</p>%s<a class="more" href="calendar.html">Open calendar</a></article>' % (
-        '<p class="note">%s</p>' % esc(notes) if notes else "")
-    first = esc(cards[0]["label"]) if cards else "Done"
+    if cards:
+        end = ('<article class="card end" data-sec="Done" data-topic="end"><h2>That&#39;s everything so far.</h2>'
+               '<p>New items are added on top at the next update.</p>%s<a class="more" href="calendar.html">Open calendar</a></article>') % (
+            '<p class="note">%s</p>' % esc(notes) if notes else "")
+    else:
+        end = ('<article class="card end" data-sec="Waiting" data-topic="end"><h2>Nothing here yet.</h2>'
+               '<p>The first update is on its way. This page refreshes itself when you open it.</p>%s'
+               '<a class="more" href="calendar.html">Open calendar</a></article>') % ('<p class="note">%s</p>' % esc(notes) if notes else "")
+    present = {topic_of(c) for c in cards}
+    pills = ""
+    if len([t for t, _ in TOPICS if t in present]) > 1:
+        pills = '<button class="pill" type="button" data-t="" aria-pressed="true">All</button>' + "".join(
+            '<button class="pill" type="button" data-t="%s" data-topic="%s" aria-pressed="false"><i></i>%s</button>' % (t, t, n)
+            for t, n in TOPICS if t in present)
+    first = esc(cards[0]["label"]) if cards else "Waiting"
     return """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(t)s</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>%(css)s</style></head><body>
-<header class="top">%(nav)s<h1>%(t)s</h1><p>%(d)s &middot; %(u)s</p></header>
+<header class="top" id="head">%(nav)s<h1>%(t)s</h1><p id="stamp">%(d)s &middot; %(u)s</p></header>
+<div class="legend" id="legend" role="group" aria-label="Filter by topic">%(pills)s</div>
 <div class="bar"><span class="sec" id="sec">%(f)s</span><span class="count" id="count"></span></div>
 <div class="top hint" style="padding-top:0;padding-bottom:0">Swipe sideways for the next card</div>
 <main class="track" id="track" tabindex="0" aria-label="Digest cards">%(cards)s%(end)s</main>
 <nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button><a class="homebtn" href="calendar.html">Calendar</a></nav>
-<script>%(js)s</script></body></html>""" % {"t": esc(title), "css": CSS, "d": esc(date_txt), "f": first,
+<script>%(js)s</script></body></html>""" % {"t": esc(title), "css": CSS, "d": esc(date_txt), "f": first, "pills": pills,
                                             "cards": cards_html, "end": end, "js": JS, "nav": topnav("home"), "u": esc(updated_txt)}
 
 
@@ -605,7 +700,7 @@ def make_cards(cfg, name, now, tz, seen=frozenset(), since=None):
     if ed.get("show_weather"):
         wc = weather_card(cfg, tz)
         if wc:
-            wc["id"] = "weather"
+            wc["id"], wc["topic"] = "weather", "local"
             cards.append(wc)
 
     for cat in ed["categories"]:
@@ -625,12 +720,12 @@ def make_cards(cfg, name, now, tz, seen=frozenset(), since=None):
             log("INFO", "category %s: nothing new" % label)
             continue
         for it in picked:
-            cards.append({"id": it["link"], "kind": "news", "label": label, "lang": cat.get("lang", ""),
+            cards.append({"id": it["link"], "kind": "news", "topic": cat.get("topic", ""), "label": label, "lang": cat.get("lang", ""),
                           "title": it["title"], "desc": shorten(it["desc"]), "source": it["source"], "url": it["link"]})
 
     if ed.get("show_events_link") and cfg.get("events_url_template"):
         url = cfg["events_url_template"].format(date=today.isoformat())
-        cards.append({"id": "events-link", "kind": "link", "label": "Iași", "lang": "RO", "title": "Events in Iași today",
+        cards.append({"id": "events-link", "kind": "link", "topic": "local", "label": "Iași", "lang": "RO", "title": "Events in Iași today",
                       "desc": "Concerts, theatre, exhibitions and workshops from the city calendar (in Romanian).",
                       "source": "Zile și Nopți", "url": url})
     return cards, sorted(set(failed_all))

@@ -44,16 +44,85 @@ a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(
 .tile .more{margin-top:auto}
 .tile.off{opacity:.65}
 .tile .tags{min-height:26px}
-@media (min-width:700px){.tiles{grid-template-columns:1fr 1fr}.top h1{font-size:40px}}</style></head><body>
-<header class="top"><nav class="topnav" aria-label="Site"><a class="home" href="index.html" aria-current="page">Home</a><a class="home" href="calendar.html">Calendar</a></nav><h1>Daily digest</h1><p>Monday, 14 December 2026 &middot; last update Today 19:20</p></header>
+@media (min-width:700px){.tiles{grid-template-columns:1fr 1fr}.top h1{font-size:40px}}
+:root{--bg:#F6F3EE;--line:#E4DED4;--mute:#68717A;--tone:#0B6E69;--tint:#FFFFFF;--edge:#E4DED4}
+[data-topic=world]{--tint:#DDE6F4;--edge:#C6D5EA;--tone:#34508C}
+[data-topic=romania]{--tint:#F6E0DD;--edge:#EAC8C3;--tone:#9A3F3A}
+[data-topic=tech]{--tint:#E5DFF4;--edge:#D3CAEB;--tone:#5B47A0}
+[data-topic=science]{--tint:#D9EEE4;--edge:#BEDECE;--tone:#2D7456}
+[data-topic=music]{--tint:#F8DEEA;--edge:#ECC4D7;--tone:#A03F6F}
+[data-topic=creative]{--tint:#FBE8D3;--edge:#F1D3B0;--tone:#97591A}
+[data-topic=local]{--tint:#E4EBCF;--edge:#CFD9AF;--tone:#5C6C1C}
+[data-topic=wellbeing]{--tint:#D8EEEF;--edge:#BADCDE;--tone:#1F6F73}
+[data-topic=games]{--tint:#F0E7D4;--edge:#E1D3B6;--tone:#76592A}
+[data-topic=end]{--tint:#FFFFFF;--edge:#E4DED4;--tone:#0B6E69}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101316;--line:#2A323A;--mute:#9AA5AF;--tone:#52CFC6;--tint:#171E24;--edge:#2A343D}
+:root:not([data-theme="light"]) [data-topic=world]{--tint:#1A2433;--edge:#2B3B54;--tone:#A9C4EE}
+:root:not([data-theme="light"]) [data-topic=romania]{--tint:#2C1F1E;--edge:#4A3230;--tone:#EBAAA5}
+:root:not([data-theme="light"]) [data-topic=tech]{--tint:#231F33;--edge:#383052;--tone:#C0B1EE}
+:root:not([data-theme="light"]) [data-topic=science]{--tint:#182A22;--edge:#27443A;--tone:#9DDBBD}
+:root:not([data-theme="light"]) [data-topic=music]{--tint:#2E1B26;--edge:#4B2D3D;--tone:#EFA9C9}
+:root:not([data-theme="light"]) [data-topic=creative]{--tint:#2D2318;--edge:#4A3A26;--tone:#EFC48F}
+:root:not([data-theme="light"]) [data-topic=local]{--tint:#232716;--edge:#3A4126;--tone:#C9D88F}
+:root:not([data-theme="light"]) [data-topic=wellbeing]{--tint:#162A2B;--edge:#264647;--tone:#8FD3D6}
+:root:not([data-theme="light"]) [data-topic=games]{--tint:#2A2519;--edge:#463E2A;--tone:#DCC590}
+:root:not([data-theme="light"]) [data-topic=end]{--tint:#171E24;--edge:#2A343D;--tone:#52CFC6}}
+.card{background:var(--tint);border-color:var(--edge);box-shadow:0 1px 2px rgba(60,45,20,.05),0 10px 28px -16px rgba(60,45,20,.18)}
+.card .chip{background:rgba(255,255,255,.62);color:var(--tone)}
+.card .chip.lang{background:transparent;border:1px solid var(--edge);color:var(--mute)}
+.card .chip.new{background:var(--tone);color:#fff}
+.card .more{background:var(--tone);color:#fff}
+.card .src{border-top-color:var(--edge)}
+.card h2{letter-spacing:-.01em}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card .chip{background:rgba(255,255,255,.07)}:root:not([data-theme="light"]) .card .chip.new,:root:not([data-theme="light"]) .card .more{background:var(--tone);color:#0B1114}}
+.dots.prog{display:block;flex:0 0 auto;width:min(180px,34vw);height:4px;background:var(--line);border-radius:2px;overflow:hidden;max-width:none}.dots.prog b{display:block;height:100%;background:var(--on,var(--accent));border-radius:2px;transition:width .2s}
+.sec{color:var(--tone)}.dots i.on{background:var(--on,var(--accent))}
+.legend{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;max-width:var(--wrap);margin:8px auto 0;padding:4px var(--pad)}
+.legend::-webkit-scrollbar{display:none}.legend:empty{display:none}
+.pill{flex:none;font:inherit;font-size:14px;font-weight:600;padding:6px 13px;border-radius:999px;border:1px solid var(--edge);background:var(--tint);color:var(--tone);cursor:pointer;white-space:nowrap}
+.pill i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--tone);margin-right:7px}
+.pill[aria-pressed=true]{background:var(--tone);color:#fff;border-color:var(--tone)}.pill[aria-pressed=true] i{background:#fff}
+.pill:not([data-topic]){--tone:var(--ink);--tint:var(--card)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill[aria-pressed=true]{color:#0B1114}:root:not([data-theme="light"]) .pill[aria-pressed=true] i{background:#0B1114}}
+</style></head><body>
+<header class="top" id="head"><nav class="topnav" aria-label="Site"><a class="home" href="index.html" aria-current="page">Home</a><a class="home" href="calendar.html">Calendar</a></nav><h1>Daily digest</h1><p id="stamp">Monday, 14 December 2026 &middot; last update Today 19:20</p></header>
+<div class="legend" id="legend" role="group" aria-label="Filter by topic"><button class="pill" type="button" data-t="" aria-pressed="true">All</button><button class="pill" type="button" data-t="music" data-topic="music" aria-pressed="false"><i></i>Music</button><button class="pill" type="button" data-t="creative" data-topic="creative" aria-pressed="false"><i></i>Creative</button><button class="pill" type="button" data-t="local" data-topic="local" aria-pressed="false"><i></i>Iași</button></div>
 <div class="bar"><span class="sec" id="sec">Music</span><span class="count" id="count"></span></div>
 <div class="top hint" style="padding-top:0;padding-bottom:0">Swipe sideways for the next card</div>
-<main class="track" id="track" tabindex="0" aria-label="Digest cards"><article class="card" data-sec="Music"><div class="tags"><span class="chip">Music</span><span class="chip lang">EN</span><span class="chip new">New</span><span class="when">Today 19:20</span></div><h2>‘We Needed to Lift It Back Up’: How The Womack Sisters Went From Day Jobs to Rekindling the Family’s Musical Spark</h2><p>The trio is nominated for best new artist and best traditional R&amp;B performance at the upcoming Grammys.</p><div class="src">Source: <a href="https://www.billboard.com/music/rb-hip-hop/the-womack-sisters-if-i-let-you-december-2026-chartbreaker-1236401947/">Billboard</a></div><a class="more" href="https://www.billboard.com/music/rb-hip-hop/the-womack-sisters-if-i-let-you-december-2026-chartbreaker-1236401947/">Details</a></article><article class="card" data-sec="Music"><div class="tags"><span class="chip">Music</span><span class="chip lang">EN</span><span class="chip new">New</span><span class="when">Today 19:20</span></div><h2>Rosalía Announces Lux Concert Film</h2><p>Coming on Christmas Eve</p><div class="src">Source: <a href="https://pitchfork.com/story/rosalia-announces-lux-concert-film/">Pitchfork</a></div><a class="more" href="https://pitchfork.com/story/rosalia-announces-lux-concert-film/">Details</a></article><article class="card" data-sec="Creative"><div class="tags"><span class="chip">Creative</span><span class="chip lang">EN</span><span class="chip new">New</span><span class="when">Today 19:20</span></div><h2>The pop culture moments that defined 2026</h2><p>From Emerald Fennell’s Marmite adaptation of Wuthering Heights to the rise of AI fruit microdramas – here’s our round-up of the most-talked-about moments from the past year</p><div class="src">Source: <a href="https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx?utm_source=Link&amp;utm_medium=Link&amp;utm_campaign=RSSFeed&amp;utm_term=the-pop-culture-moments-that-defined-2026">Dazed</a></div><a class="more" href="https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx?utm_source=Link&amp;utm_medium=Link&amp;utm_campaign=RSSFeed&amp;utm_term=the-pop-culture-moments-that-defined-2026">Details</a></article><article class="card" data-sec="Iași"><div class="tags"><span class="chip">Iași</span><span class="chip lang">RO</span><span class="chip new">New</span><span class="when">Today 19:20</span></div><h2>Events in Iași today</h2><p>Concerts, theatre, exhibitions and workshops from the city calendar (in Romanian).</p><div class="src">Source: <a href="https://zilesinopti.ro/evenimente-iasi/?zi=2026-12-14">Zile și Nopți</a></div><a class="more" href="https://zilesinopti.ro/evenimente-iasi/?zi=2026-12-14">Open</a></article><article class="card end" data-sec="Done"><h2>That&#39;s everything so far.</h2><p>New items are added on top at the next update.</p><p class="note">Sources unavailable at the last update: Healthline Fitness, It&#x27;s Nice That</p><a class="more" href="calendar.html">Open calendar</a></article></main>
+<main class="track" id="track" tabindex="0" aria-label="Digest cards"><article class="card" data-sec="Music" data-topic="music"><div class="tags"><span class="chip">Music</span><span class="chip lang">EN</span><span class="chip new">New</span><time class="when" data-ts="2026-12-14T17:20:50.932409+00:00">Today 19:20</time></div><h2>‘We Needed to Lift It Back Up’: How The Womack Sisters Went From Day Jobs to Rekindling the Family’s Musical Spark</h2><p>The trio is nominated for best new artist and best traditional R&amp;B performance at the upcoming Grammys.</p><div class="src">Source: <a href="https://www.billboard.com/music/rb-hip-hop/the-womack-sisters-if-i-let-you-december-2026-chartbreaker-1236401947/">Billboard</a></div><a class="more" href="https://www.billboard.com/music/rb-hip-hop/the-womack-sisters-if-i-let-you-december-2026-chartbreaker-1236401947/">Details</a></article><article class="card" data-sec="Music" data-topic="music"><div class="tags"><span class="chip">Music</span><span class="chip lang">EN</span><span class="chip new">New</span><time class="when" data-ts="2026-12-14T17:20:50.932409+00:00">Today 19:20</time></div><h2>Rosalía Announces Lux Concert Film</h2><p>Coming on Christmas Eve</p><div class="src">Source: <a href="https://pitchfork.com/story/rosalia-announces-lux-concert-film/">Pitchfork</a></div><a class="more" href="https://pitchfork.com/story/rosalia-announces-lux-concert-film/">Details</a></article><article class="card" data-sec="Creative" data-topic="creative"><div class="tags"><span class="chip">Creative</span><span class="chip lang">EN</span><span class="chip new">New</span><time class="when" data-ts="2026-12-14T17:20:50.932409+00:00">Today 19:20</time></div><h2>The pop culture moments that defined 2026</h2><p>From Emerald Fennell’s Marmite adaptation of Wuthering Heights to the rise of AI fruit microdramas – here’s our round-up of the most-talked-about moments from the past year</p><div class="src">Source: <a href="https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx?utm_source=Link&amp;utm_medium=Link&amp;utm_campaign=RSSFeed&amp;utm_term=the-pop-culture-moments-that-defined-2026">Dazed</a></div><a class="more" href="https://www.dazeddigital.com/life-culture/article/71527/1/the-pop-culture-moments-that-defined-2026-wuthering-heights-charli-xcx?utm_source=Link&amp;utm_medium=Link&amp;utm_campaign=RSSFeed&amp;utm_term=the-pop-culture-moments-that-defined-2026">Details</a></article><article class="card" data-sec="Iași" data-topic="local"><div class="tags"><span class="chip">Iași</span><span class="chip lang">RO</span><span class="chip new">New</span><time class="when" data-ts="2026-12-14T17:20:50.932409+00:00">Today 19:20</time></div><h2>Events in Iași today</h2><p>Concerts, theatre, exhibitions and workshops from the city calendar (in Romanian).</p><div class="src">Source: <a href="https://zilesinopti.ro/evenimente-iasi/?zi=2026-12-14">Zile și Nopți</a></div><a class="more" href="https://zilesinopti.ro/evenimente-iasi/?zi=2026-12-14">Open</a></article><article class="card end" data-sec="Done" data-topic="end"><h2>That&#39;s everything so far.</h2><p>New items are added on top at the next update.</p><p class="note">Sources unavailable at the last update: Healthline Fitness, It&#x27;s Nice That</p><a class="more" href="calendar.html">Open calendar</a></article></main>
 <nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button><a class="homebtn" href="calendar.html">Calendar</a></nav>
-<script>(function(){var T=document.getElementById('track'),C=[].slice.call(T.children),D=document.getElementById('dots'),P=document.getElementById('prev'),N=document.getElementById('next'),S=document.getElementById('sec'),K=document.getElementById('count'),i0=0;
-C.forEach(function(){D.appendChild(document.createElement('i'))});
-function cur(){if(T.scrollLeft+T.clientWidth>=T.scrollWidth-2)return C.length-1;var o=T.getBoundingClientRect().left+parseFloat(getComputedStyle(T).paddingLeft||0),b=0,bd=1e9;C.forEach(function(c,i){var d=Math.abs(c.getBoundingClientRect().left-o);if(d<bd){bd=d;b=i}});return b}
-function r(){i0=cur();[].forEach.call(D.children,function(d,i){d.className=i===i0?'on':''});S.textContent=C[i0].getAttribute('data-sec');K.textContent=(i0+1)+' / '+C.length;P.disabled=i0===0;N.disabled=i0===C.length-1}
-function go(i){i=Math.max(0,Math.min(C.length-1,i));try{C[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}catch(e){T.scrollLeft=C[i].offsetLeft-T.offsetLeft}}
-P.addEventListener('click',function(){go(i0-1)});N.addEventListener('click',function(){go(i0+1)});T.addEventListener('scroll',function(){requestAnimationFrame(r)},{passive:true});
-document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i0+1);if(e.key==='ArrowLeft')go(i0-1)});r()})();</script></body></html>
+<script>(function(){
+var T=document.getElementById('track'),D=document.getElementById('dots'),P=document.getElementById('prev'),N=document.getElementById('next'),
+S=document.getElementById('sec'),K=document.getElementById('count'),L=document.getElementById('legend'),
+C=[],i0=0,topic='',DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function two(n){return(n<10?'0':'')+n}
+function stamps(){[].forEach.call(document.querySelectorAll('time[data-ts]'),function(t){var d=new Date(t.getAttribute('data-ts'));if(isNaN(d))return;
+var n=new Date(),a=new Date(n.getFullYear(),n.getMonth(),n.getDate()),b=new Date(d.getFullYear(),d.getMonth(),d.getDate()),g=Math.round((a-b)/864e5);
+t.textContent=(g===0?'Today':g===1?'Yesterday':DAYS[d.getDay()])+' '+two(d.getHours())+':'+two(d.getMinutes())})}
+function tone(el){return getComputedStyle(el).getPropertyValue('--tone')||''}
+function cur(){if(!C.length)return 0;if(T.scrollLeft+T.clientWidth>=T.scrollWidth-2)return C.length-1;
+var o=T.getBoundingClientRect().left+parseFloat(getComputedStyle(T).paddingLeft||0),b=0,bd=1e9;
+C.forEach(function(c,i){var d=Math.abs(c.getBoundingClientRect().left-o);if(d<bd){bd=d;b=i}});return b}
+function r(){if(!C.length)return;i0=cur();if(D.className.indexOf('prog')>-1){D.firstChild.style.width=((i0+1)/C.length*100)+'%'}else{[].forEach.call(D.children,function(d,i){d.className=i===i0?'on':''})}
+var t=tone(C[i0]);S.textContent=C[i0].getAttribute('data-sec');S.style.color=t||'';D.style.setProperty('--on',t||'');
+K.textContent=(i0+1)+' / '+C.length;P.disabled=i0===0;N.disabled=i0===C.length-1}
+function go(i){i=Math.max(0,Math.min(C.length-1,i));var pad=parseFloat(getComputedStyle(T).paddingLeft||0),
+dx=C[i].getBoundingClientRect().left-(T.getBoundingClientRect().left+pad);
+try{T.scrollBy({left:dx,behavior:'smooth'})}catch(e){T.scrollLeft+=dx}}
+function build(){C=[].filter.call(T.children,function(c){return!c.hidden});D.innerHTML='';if(C.length>12){D.className='dots prog';D.appendChild(document.createElement('b'))}else{D.className='dots';C.forEach(function(){D.appendChild(document.createElement('i'))})}r()}
+function apply(){[].forEach.call(T.children,function(c){var t=c.getAttribute('data-topic');c.hidden=!!topic&&t!==topic&&t!=='end'});
+[].forEach.call(L.querySelectorAll('.pill'),function(p){p.setAttribute('aria-pressed',String(p.getAttribute('data-t')===topic))});
+T.scrollLeft=0;build()}
+P.addEventListener('click',function(){go(i0-1)});N.addEventListener('click',function(){go(i0+1)});
+T.addEventListener('scroll',function(){requestAnimationFrame(r)},{passive:true});
+L.addEventListener('click',function(e){var p=e.target.closest&&e.target.closest('.pill');if(!p)return;topic=p.getAttribute('data-t')||'';apply()});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i0+1);if(e.key==='ArrowLeft')go(i0-1)});
+/* The host may serve an old copy of this page for a few minutes, so fetch a fresh one and swap the cards in. */
+var last=Date.now();
+function fresh(){if(!/^https?:/.test(location.protocol))return;last=Date.now();
+fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(h){if(!h)return;
+var d=new DOMParser().parseFromString(h,'text/html'),nt=d.getElementById('track');if(!nt||nt.innerHTML===T.innerHTML.replace(/ hidden=""/g,''))return;
+T.innerHTML=nt.innerHTML;L.innerHTML=d.getElementById('legend').innerHTML;document.getElementById('stamp').innerHTML=d.getElementById('stamp').innerHTML;
+if(topic&&!L.querySelector('[data-t="'+topic+'"]'))topic='';stamps();apply()}).catch(function(){})}
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-last>3e5)fresh()});
+stamps();build();fresh()})();</script></body></html>

@@ -15,7 +15,7 @@
           "id": "world",
           "label": "World",
           "lang": "EN",
-          "max": 3,
+          "max": 5,
           "feeds": [
             {
               "name": "BBC News",
@@ -33,13 +33,14 @@
               "name": "NYT World",
               "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
             }
-          ]
+          ],
+          "topic": "world"
         },
         {
           "id": "romania",
           "label": "Romania",
           "lang": "RO",
-          "max": 2,
+          "max": 4,
           "feeds": [
             {
               "name": "Recorder",
@@ -57,13 +58,14 @@
               "name": "Factual",
               "url": "https://www.factual.ro/feed/"
             }
-          ]
+          ],
+          "topic": "romania"
         },
         {
           "id": "tech",
           "label": "Tech & AI",
           "lang": "EN",
-          "max": 2,
+          "max": 3,
           "feeds": [
             {
               "name": "TechCrunch AI",
@@ -77,13 +79,14 @@
               "name": "BBC Technology",
               "url": "http://feeds.bbci.co.uk/news/technology/rss.xml"
             }
-          ]
+          ],
+          "topic": "tech"
         },
         {
           "id": "bigtech",
           "label": "Big Tech (company news)",
           "lang": "EN",
-          "max": 2,
+          "max": 3,
           "feeds": [
             {
               "name": "Apple Newsroom",
@@ -109,13 +112,14 @@
               "name": "Meta Newsroom",
               "url": "https://about.fb.com/news/feed/"
             }
-          ]
+          ],
+          "topic": "tech"
         },
         {
           "id": "space",
           "label": "Space",
           "lang": "EN",
-          "max": 1,
+          "max": 2,
           "feeds": [
             {
               "name": "NASA",
@@ -125,13 +129,14 @@
               "name": "Universe Today",
               "url": "https://www.universetoday.com/feed"
             }
-          ]
+          ],
+          "topic": "science"
         },
         {
           "id": "physics",
           "label": "Physics",
           "lang": "EN",
-          "max": 1,
+          "max": 2,
           "feeds": [
             {
               "name": "Phys.org Physics",
@@ -145,13 +150,14 @@
               "name": "Quanta Magazine",
               "url": "https://www.quantamagazine.org/feed/"
             }
-          ]
+          ],
+          "topic": "science"
         },
         {
           "id": "biology",
           "label": "Biology",
           "lang": "EN",
-          "max": 1,
+          "max": 2,
           "exclude": [
             "author correction",
             "publisher correction",
@@ -171,13 +177,14 @@
               "name": "New Scientist",
               "url": "https://www.newscientist.com/feed/home/"
             }
-          ]
+          ],
+          "topic": "science"
         },
         {
           "id": "computing",
           "label": "Computing",
           "lang": "EN",
-          "max": 1,
+          "max": 2,
           "feeds": [
             {
               "name": "IEEE Spectrum",
@@ -187,13 +194,14 @@
               "name": "MIT Technology Review",
               "url": "https://www.technologyreview.com/feed/"
             }
-          ]
+          ],
+          "topic": "tech"
         },
         {
           "id": "ideas",
           "label": "Science ideas & opinion",
           "lang": "EN",
-          "max": 1,
+          "max": 2,
           "feeds": [
             {
               "name": "Aeon",
@@ -207,7 +215,8 @@
               "name": "Undark",
               "url": "https://undark.org/feed/"
             }
-          ]
+          ],
+          "topic": "science"
         }
       ],
       "show_weather": true,
@@ -220,7 +229,7 @@
           "id": "music",
           "label": "Music",
           "lang": "EN",
-          "max": 2,
+          "max": 3,
           "feeds": [
             {
               "name": "Billboard",
@@ -234,13 +243,14 @@
               "name": "NME",
               "url": "https://www.nme.com/feed"
             }
-          ]
+          ],
+          "topic": "music"
         },
         {
           "id": "creative",
           "label": "Creative",
           "lang": "EN",
-          "max": 1,
+          "max": 2,
           "feeds": [
             {
               "name": "Dazed",
@@ -254,13 +264,14 @@
               "name": "It's Nice That",
               "url": "https://www.itsnicethat.com/rss"
             }
-          ]
+          ],
+          "topic": "creative"
         },
         {
           "id": "life",
           "label": "Sport, nutrition, psychology, feminism",
           "lang": "EN",
-          "max": 2,
+          "max": 3,
           "rotate": true,
           "groups": [
             {
@@ -303,13 +314,14 @@
                 }
               ]
             }
-          ]
+          ],
+          "topic": "wellbeing"
         },
         {
           "id": "games",
           "label": "Games",
           "lang": "EN",
-          "max": 1,
+          "max": 2,
           "feeds": [
             {
               "name": "Rock Paper Shotgun",
@@ -327,7 +339,8 @@
             "cozy",
             "farming sim",
             "life sim"
-          ]
+          ],
+          "topic": "games"
         }
       ],
       "show_weather": false,
