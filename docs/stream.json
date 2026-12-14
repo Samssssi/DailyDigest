@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/new-york-mayor-mamdani-2026-top-10-song-list-drake-petras-1236405886/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "New York Mayor Zohran Mamdani’s Year-End Top 10 Song List Is a Melting Pot of Drake, Kim Petras, French Rap and German House Tracks",
+   "desc": "The Mayor's eclectic 2026 best-of mixes genres and time zones while keeping a steady beat.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/new-york-mayor-mamdani-2026-top-10-song-list-drake-petras-1236405886/",
+   "added": "2026-12-14T17:33:38.843034+00:00",
+   "batch": "2026-12-14T17:33:38.843034+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+   "desc": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+   "added": "2026-12-14T17:33:38.843034+00:00",
+   "batch": "2026-12-14T17:33:38.843034+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/bring-me-the-horizon-oli-sykes-says-rock-music-more-exciting-than-ever-3978828",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Bring Me The Horizon’s Oli Sykes says rock music is “more exciting and more alive than ever”",
+   "desc": "He also said that his 2019 comments saying that the genre “hasn’t produced a legend in decades” came because he was feeling “disillusioned” The post Bring Me The Horizon’s Oli Sykes says rock music is “more exciting and…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/bring-me-the-horizon-oli-sykes-says-rock-music-more-exciting-than-ever-3978828",
+   "added": "2026-12-14T17:33:38.843034+00:00",
+   "batch": "2026-12-14T17:33:38.843034+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/fashion/article/71526/1/behind-the-scenes-of-the-reset-show-2026-c-s-m-central-saint-martins?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=csm-students-take-us-behind-the-scenes-of-the-reset-show-2026",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "CSM students take us behind the scenes of the Reset Show 2026",
+   "desc": "Four fashion communication students describe the run-up to the university’s annual Reset project – where they are tasked with staging a fashion show all by themselves",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/fashion/article/71526/1/behind-the-scenes-of-the-reset-show-2026-c-s-m-central-saint-martins?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=csm-students-take-us-behind-the-scenes-of-the-reset-show-2026",
+   "added": "2026-12-14T17:33:38.843034+00:00",
+   "batch": "2026-12-14T17:33:38.843034+00:00"
+  },
+  {
+   "id": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Visit the Planet’s Most Striking Terrain with the Landscape Photographer of the Year",
+   "desc": "From 3,700 entries, the winning images transport us around the globe. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month…",
+   "source": "Colossal",
+   "url": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
+   "added": "2026-12-14T17:33:38.843034+00:00",
+   "batch": "2026-12-14T17:33:38.843034+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/rb-hip-hop/the-womack-sisters-if-i-let-you-december-2026-chartbreaker-1236401947/",
    "kind": "news",
    "label": "Music",
@@ -37,8 +102,8 @@
    "batch": "2026-12-14T17:20:50.932409+00:00"
   }
  ],
- "batch": "2026-12-14T17:20:50.932409+00:00",
- "updated": "2026-12-14T17:20:50.932409+00:00",
+ "batch": "2026-12-14T17:33:38.843034+00:00",
+ "updated": "2026-12-14T17:33:38.843034+00:00",
  "failed": [
   "Healthline Fitness",
   "It's Nice That"
