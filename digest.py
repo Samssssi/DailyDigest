@@ -2,8 +2,8 @@
 """Card digest, no AI. Reads RSS/Atom feeds + the weather (Open-Meteo) and writes HTML pages.
 
 Usage:
-    python3 digest.py --edition morning --out site
-    python3 digest.py --edition midday  --out site
+    python3 digest.py --edition auto --out site      # morning batch before 11:00, midday batch after
+    python3 digest.py --edition all  --out site      # both batches
     python3 digest.py --config feeds.json --edition morning --out site
 
 Debug messages (stderr), level set with the DIGEST_DEBUG variable:
@@ -101,6 +101,76 @@ def parse_feed(raw):
             rec["body"] = rec["desc"]
         if rec["title"] and rec["link"]:
             items.append(rec)
+    return items
+
+
+from html.parser import HTMLParser
+from urllib.parse import quote, urljoin
+
+
+class _Sections(HTMLParser):
+    """Split a static page into sections at every element that carries an id/name anchor."""
+    BLOCK = {"p", "div", "li", "br", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "hr"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.secs, self.cur, self.skip = [], {"anchor": "", "text": []}, 0
+
+    def _flush(self):
+        text = re.sub(r"[ \t\r\f\v]+", " ", "".join(self.cur["text"]))
+        text = re.sub(r"\s*\n\s*", "\n", text).strip()
+        if text:
+            self.secs.append({"anchor": self.cur["anchor"], "text": text})
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "nav", "noscript"):
+            self.skip += 1
+            return
+        a = dict(attrs)
+        anchor = a.get("id") or (a.get("name") if tag == "a" else "")
+        if anchor:
+            self._flush()
+            self.cur = {"anchor": anchor, "text": []}
+        if tag in self.BLOCK:
+            self.cur["text"].append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "nav", "noscript"):
+            self.skip = max(0, self.skip - 1)
+        elif tag in self.BLOCK:
+            self.cur["text"].append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.cur["text"].append(data)
+
+
+def decode_page(raw):
+    for enc in ("utf-8", "windows-1250"):
+        try:
+            return raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return raw.decode("utf-8", "replace")
+
+
+def parse_page(raw, base_url):
+    """Return feed-like items from a static page: one per anchored section (title, link#anchor, body)."""
+    p = _Sections()
+    p.feed(decode_page(raw))
+    p._flush()
+    items = []
+    for sec in p.secs:
+        if not sec["anchor"]:
+            continue
+        lines = [l.strip() for l in sec["text"].split("\n") if l.strip()]
+        if not lines:
+            continue
+        title = shorten(lines[0], 110)
+        body = " ".join(lines)
+        items.append({"title": title, "link": safe_url(urljoin(base_url, "#" + quote(sec["anchor"]))),
+                      "desc": shorten(" ".join(lines[1:]) or title, 220), "body": body, "date": None})
+    log("VERBOSE", "page %s: %d anchored sections" % (base_url, len(items)))
     return items
 
 
@@ -209,6 +279,7 @@ a:focus-visible,button:focus-visible,.track:focus-visible{outline:3px solid var(
 @media (min-width:640px){:root{--pad:24px;--wrap:980px;--cardw:calc((100% - 2 * var(--pad) - var(--gap)) / 2)}.top h1{font-size:36px}.card h2{font-size:23px}}
 @media (min-width:1024px){:root{--pad:32px;--wrap:1320px;--cardw:calc((100% - 2 * var(--pad) - 2 * var(--gap)) / 3)}.top h1{font-size:40px}.card{min-height:380px;padding:22px}}
 @media (orientation:landscape) and (max-height:520px){.card{min-height:0}}
+.chip.new{background:var(--accent);color:var(--accent-ink)}.when{font-size:13px;color:var(--mute);align-self:center;font-variant-numeric:tabular-nums}
 .home{display:inline-block;margin-bottom:8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none}
 .nav a.homebtn{font-weight:600;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
 .topnav{display:flex;gap:8px;margin-bottom:8px}.topnav .home{margin:0}.home[aria-current]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -242,9 +313,22 @@ def esc(s):
     return html.escape(s or "", quote=True)
 
 
-def card_html(c):
+def when_label(iso, tz, now):
+    """'Today 12:31', 'Yesterday 07:30' or 'Sun 07:30' for the moment a card was added."""
+    try:
+        d = dt.datetime.fromisoformat(iso).astimezone(tz)
+    except Exception:
+        return ""
+    days = (now.astimezone(tz).date() - d.date()).days
+    day = "Today" if days == 0 else "Yesterday" if days == 1 else DAYS[d.weekday()][:3]
+    return "%s %s" % (day, d.strftime("%H:%M"))
+
+
+def card_html(c, tz, now, batch):
     sec = esc(c.get("label", ""))
-    tags = '<span class="chip">%s</span><span class="chip lang">%s</span>' % (sec, esc(c.get("lang", "")))
+    tags = ('<span class="chip">%s</span><span class="chip lang">%s</span>' % (sec, esc(c.get("lang", "")))
+            + ('<span class="chip new">New</span>' if c.get("batch") == batch else "")
+            + '<span class="when">%s</span>' % esc(when_label(c.get("added", ""), tz, now)))
     if c["kind"] == "news":
         body = '<h2>%s</h2>' % esc(c["title"])
         if c.get("desc"):
@@ -273,9 +357,9 @@ def topnav(active=""):
     return '<nav class="topnav" aria-label="Site">%s%s</nav>' % (a("index.html", "Home", "home"), a("calendar.html", "Calendar", "cal"))
 
 
-def page_html(title, date_txt, cards, notes):
-    cards_html = "".join(card_html(c) for c in cards)
-    end = '<article class="card end" data-sec="Done"><h2>That&#39;s all for today.</h2><p>Nothing more to see here. You can close the app.</p>%s<a class="more" href="index.html">Back home</a></article>' % (
+def page_html(title, date_txt, cards, notes, tz, now, batch, updated_txt):
+    cards_html = "".join(card_html(c, tz, now, batch) for c in cards)
+    end = '<article class="card end" data-sec="Done"><h2>That&#39;s everything so far.</h2><p>New items are added on top at the next update.</p>%s<a class="more" href="calendar.html">Open calendar</a></article>' % (
         '<p class="note">%s</p>' % esc(notes) if notes else "")
     first = esc(cards[0]["label"]) if cards else "Done"
     return """<!DOCTYPE html>
@@ -284,13 +368,13 @@ def page_html(title, date_txt, cards, notes):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>%(css)s</style></head><body>
-<header class="top">%(nav)s<h1>%(t)s</h1><p>%(d)s</p></header>
+<header class="top">%(nav)s<h1>%(t)s</h1><p>%(d)s &middot; %(u)s</p></header>
 <div class="bar"><span class="sec" id="sec">%(f)s</span><span class="count" id="count"></span></div>
 <div class="top hint" style="padding-top:0;padding-bottom:0">Swipe sideways for the next card</div>
 <main class="track" id="track" tabindex="0" aria-label="Digest cards">%(cards)s%(end)s</main>
-<nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button><a class="homebtn" href="index.html">Home</a></nav>
+<nav class="nav" aria-label="Card navigation"><button id="prev" type="button">Back</button><div class="dots" id="dots" aria-hidden="true"></div><button id="next" type="button">Next</button><a class="homebtn" href="calendar.html">Calendar</a></nav>
 <script>%(js)s</script></body></html>""" % {"t": esc(title), "css": CSS, "d": esc(date_txt), "f": first,
-                                            "cards": cards_html, "end": end, "js": JS, "nav": topnav()}
+                                            "cards": cards_html, "end": end, "js": JS, "nav": topnav("home"), "u": esc(updated_txt)}
 
 
 # ---------------------------------------------------------------- calendar
@@ -354,7 +438,10 @@ def collect_events(cal, now, today):
     horizon = today + dt.timedelta(days=cal.get("horizon_days", 120))
     for f in cal["feeds"]:
         try:
-            items = parse_feed(fetch(f["url"]))
+            raw = fetch(f["url"])
+            items = parse_page(raw, f["url"]) if f.get("type") == "html" else parse_feed(raw)
+            if not items:
+                raise ValueError("no items found")
         except Exception as e:
             log("WARN", "%s unavailable (%s: %s)" % (f["name"], type(e).__name__, e))
             failed.append(f["name"])
@@ -508,9 +595,8 @@ def build_calendar(cfg, out_dir, now=None):
 
 
 # ---------------------------------------------------------------- program
-def build(cfg, name, out_dir, now=None):
-    tz = ZoneInfo(cfg.get("timezone", "Europe/Bucharest"))
-    now = now or dt.datetime.now(dt.timezone.utc)
+def make_cards(cfg, name, now, tz, seen=frozenset(), since=None):
+    """Collect the cards of one batch (edition). Returns (cards, failed source names)."""
     today = now.astimezone(tz).date()
     ed = cfg["editions"][name]
     max_age = cfg.get("max_age_hours", 48)
@@ -519,6 +605,7 @@ def build(cfg, name, out_dir, now=None):
     if ed.get("show_weather"):
         wc = weather_card(cfg, tz)
         if wc:
+            wc["id"] = "weather"
             cards.append(wc)
 
     for cat in ed["categories"]:
@@ -530,95 +617,144 @@ def build(cfg, name, out_dir, now=None):
             log("INFO", "rotation: %s" % label)
         per_feed, failed = collect(feeds, cat.get("max_age_hours", max_age), now)
         failed_all += failed
+        # only what is new: not in the stack yet, and published after this batch last ran
+        per_feed = [[it for it in q if it["link"] not in seen and (since is None or it["date"] is None or it["date"] > since)]
+                    for q in per_feed]
         picked = interleave(per_feed, cat.get("max", 2), cat.get("keywords"), cat.get("exclude"), cat.get("prefer"))
         if not picked:
             log("INFO", "category %s: nothing new" % label)
             continue
         for it in picked:
-            cards.append({"kind": "news", "label": label, "lang": cat.get("lang", ""), "title": it["title"],
-                          "desc": shorten(it["desc"]), "source": it["source"], "url": it["link"]})
+            cards.append({"id": it["link"], "kind": "news", "label": label, "lang": cat.get("lang", ""),
+                          "title": it["title"], "desc": shorten(it["desc"]), "source": it["source"], "url": it["link"]})
 
     if ed.get("show_events_link") and cfg.get("events_url_template"):
         url = cfg["events_url_template"].format(date=today.isoformat())
-        cards.append({"kind": "link", "label": "Iași", "lang": "RO", "title": "Events in Iași today",
+        cards.append({"id": "events-link", "kind": "link", "label": "Iași", "lang": "RO", "title": "Events in Iași today",
                       "desc": "Concerts, theatre, exhibitions and workshops from the city calendar (in Romanian).",
                       "source": "Zile și Nopți", "url": url})
-
-    date_txt = "%s, %d %s %d" % (DAYS[today.weekday()], today.day, MONTHS[today.month - 1], today.year)
-    notes = ("Sources unavailable today: " + ", ".join(sorted(set(failed_all)))) if failed_all else ""
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "%s.html" % name)
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(page_html(ed["title"], date_txt, cards, notes))
-    heads = [c["title"] for c in cards if c["kind"] == "news"][:3]
-    meta = {"title": ed["title"], "count": len(cards), "failed": len(set(failed_all)), "headlines": heads,
-            "updated": now.astimezone(tz).strftime("%H:%M"), "date": today.isoformat()}
-    with open(os.path.join(out_dir, "%s.json" % name), "w", encoding="utf-8") as fh:
-        json.dump(meta, fh, ensure_ascii=False)
-    log("INFO", "wrote %s (%d cards, %d failed sources)" % (path, len(cards), len(set(failed_all))))
-    return path, len(cards), sorted(set(failed_all))
+    return cards, sorted(set(failed_all))
 
 
-def write_index(cfg, out_dir, now=None):
+def load_stream(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            st = json.load(fh)
+        if isinstance(st.get("cards"), list):
+            return st
+    except Exception as e:
+        log("INFO", "no usable stream state (%s), starting fresh" % type(e).__name__)
+    return {"cards": [], "batch": "", "updated": "", "failed": [], "last": {}}
+
+
+def merge_stream(st, new_cards, now, batch, touch=True, keep_hours=72, max_cards=80):
+    """Put new cards on top. A card with the same id replaces the older one. Old cards expire."""
+    stamp = now.isoformat()
+    uniq, got = [], set()
+    for c in new_cards:  # the same link can come from two categories
+        if c["id"] not in got:
+            got.add(c["id"]); uniq.append(c)
+    new_cards = uniq
+    for c in new_cards:
+        c["added"], c["batch"] = stamp, batch
+    ids = got
+    old = [c for c in st["cards"] if c.get("id") not in ids]
+    merged = new_cards + old
+
+    def age_h(c):
+        try:
+            return (now - dt.datetime.fromisoformat(c["added"])).total_seconds() / 3600
+        except Exception:
+            return 1e9
+    # weather and the events shortcut go stale quickly; news lasts keep_hours
+    merged = [c for c in merged if age_h(c) <= (20 if c["kind"] in ("weather", "link") else keep_hours)]
+    st["cards"] = merged[:max_cards]
+    if touch and new_cards:
+        st["batch"], st["updated"] = batch, stamp
+    return st
+
+
+def render_stream(cfg, st, out_dir, now):
     tz = ZoneInfo(cfg.get("timezone", "Europe/Bucharest"))
-    now = (now or dt.datetime.now(dt.timezone.utc)).astimezone(tz)
-    names = list(cfg["editions"])
-    suggested = names[0] if (now.hour < 11 or len(names) < 2) else names[1]
-    tiles = ""
-    for k, v in cfg["editions"].items():
-        try:
-            with open(os.path.join(out_dir, "%s.json" % k), encoding="utf-8") as fh:
-                m = json.load(fh)
-        except Exception:
-            m = None
-        cls = "tile now" if k == suggested else "tile"
-        chip = '<span class="chip">Up next</span>' if k == suggested else ""
-        if m and os.path.exists(os.path.join(out_dir, "%s.html" % k)):
-            heads = "".join("<li>%s</li>" % esc(h) for h in m.get("headlines", []))
-            when = "today" if m.get("date") == now.date().isoformat() else m.get("date", "")
-            body = ('<div class="meta">%d cards &middot; updated %s %s</div><ul>%s</ul>'
-                    '<a class="more" href="%s.html">Open</a>') % (m["count"], esc(when), esc(m["updated"]), heads, esc(k))
-        else:
-            cls += " off"
-            body = '<div class="meta">Not generated yet.</div>'
-        tiles += '<section class="%s"><div class="tags">%s</div><h2>%s</h2>%s</section>' % (cls, chip, esc(v["title"]), body)
-    if cfg.get("calendar"):
-        try:
-            with open(os.path.join(out_dir, "calendar.json"), encoding="utf-8") as fh:
-                m = json.load(fh)
-            nxt = "".join("<li>%s</li>" % esc(h) for h in m.get("next", []))
-            body = ('<div class="meta">%d upcoming events &middot; updated %s</div><ul>%s</ul>'
-                    '<a class="more" href="calendar.html">Open calendar</a>') % (m["count"], esc(m["updated"]), nxt)
-            cls = "tile"
-        except Exception:
-            body, cls = '<div class="meta">Not generated yet.</div>', "tile off"
-        tiles += '<section class="%s"><div class="tags"></div><h2>%s</h2>%s</section>' % (cls, esc(cfg["calendar"].get("title", "Events")), body)
-    date_txt = "%s, %d %s %d" % (DAYS[now.weekday()], now.day, MONTHS[now.month - 1], now.year)
-    page = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width, initial-scale=1"><title>Daily digest</title>'
-            '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-            '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">'
-            '<style>' + CSS + '</style></head><body>'
-            '<header class="top">' + topnav('home') + '<h1>Daily digest</h1><p>' + esc(date_txt) + '</p>'
-            '<p class="lead">Two short rounds a day. No feed, no infinite scroll. Swipe through the cards, then you are done.</p></header>'
-            '<main class="tiles">' + tiles + '</main></body></html>')
+    today = now.astimezone(tz).date()
+    date_txt = "%s, %d %s %d" % (DAYS[today.weekday()], today.day, MONTHS[today.month - 1], today.year)
+    upd = when_label(st["updated"], tz, now) if st.get("updated") else "no update yet"
+    notes = ("Sources unavailable at the last update: " + ", ".join(st["failed"])) if st.get("failed") else ""
+    os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(page)
+        fh.write(page_html(cfg.get("title", "Daily digest"), date_txt, st["cards"], notes, tz, now, st.get("batch", ""),
+                           "last update " + upd))
+
+
+def pick_edition(cfg, now):
+    """Before 11:00 local time the morning batch runs, later the midday batch."""
+    tz = ZoneInfo(cfg.get("timezone", "Europe/Bucharest"))
+    names = list(cfg["editions"])
+    return names[0] if (now.astimezone(tz).hour < 11 or len(names) < 2) else names[1]
+
+
+def build_stream(cfg, names, out_dir, now=None):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    tz = ZoneInfo(cfg.get("timezone", "Europe/Bucharest"))
+    path = os.path.join(out_dir, "stream.json")
+    st = load_stream(path)
+    batch, failed, changed = now.isoformat(), [], False
+    for n in names:
+        seen = {c.get("id") for c in st["cards"]}
+        try:
+            since = dt.datetime.fromisoformat(st.get("last", {}).get(n, ""))
+        except ValueError:
+            since = None
+        cards, f = make_cards(cfg, n, now, tz, seen, since)
+        failed += f
+        if not f:  # a batch with broken sources keeps its old cutoff, so nothing is skipped next time
+            st.setdefault("last", {})[n] = now.isoformat()
+        has_news = any(c["kind"] == "news" for c in cards)
+        if not has_news:
+            # nothing new: refresh weather / events shortcut only when the old one is missing or stale
+            def stale(c):
+                old = [x for x in st["cards"] if x.get("id") == c["id"]]
+                try:
+                    return not old or (now - dt.datetime.fromisoformat(old[0]["added"])).total_seconds() > 8 * 3600
+                except Exception:
+                    return True
+            cards = [c for c in cards if stale(c)]
+        if cards:
+            st = merge_stream(st, cards, now, batch if has_news else (st.get("batch") or batch), has_news,
+                              cfg.get("keep_hours", 72), cfg.get("max_cards", 80))
+            changed = True
+        log("INFO", "batch %s: %d new cards (%s), stack now %d" % (n, len(cards), "news" if has_news else "no news", len(st["cards"])))
+    if failed:
+        st["failed"] = sorted(set(failed))
+    elif changed:
+        st["failed"] = []
+    os.makedirs(out_dir, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(st, fh, ensure_ascii=False, indent=1)
+    render_stream(cfg, st, out_dir, now)
+    return st
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "feeds.json"))
-    ap.add_argument("--edition", choices=["morning", "midday", "all"], default="all")
+    ap.add_argument("--edition", default="auto", help="auto (by time of day), all, or an edition name from feeds.json")
     ap.add_argument("--out", default="site")
     a = ap.parse_args()
     with open(a.config, encoding="utf-8") as fh:
         cfg = json.load(fh)
-    names = list(cfg["editions"]) if a.edition == "all" else [a.edition]
-    for n in names:
-        build(cfg, n, a.out)
-    build_calendar(cfg, a.out)
-    write_index(cfg, a.out)
+    now = dt.datetime.now(dt.timezone.utc)
+    if a.edition == "auto":
+        names = [pick_edition(cfg, now)]
+    elif a.edition == "all":
+        names = list(cfg["editions"])
+    elif a.edition in cfg["editions"]:
+        names = [a.edition]
+    else:
+        ap.error("unknown edition %r (use auto, all, %s)" % (a.edition, ", ".join(cfg["editions"])))
+    log("INFO", "batches this run: %s" % ", ".join(names))
+    build_stream(cfg, names, a.out, now)
+    build_calendar(cfg, a.out, now)
 
 
 if __name__ == "__main__":

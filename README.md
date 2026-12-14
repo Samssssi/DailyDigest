@@ -1,11 +1,13 @@
 # Digest without AI
 
 A script that collects headlines from RSS feeds plus the weather in Iași (Open-Meteo) and builds
-card-style pages (`docs/morning.html`, `docs/midday.html`). It uses no AI and no tokens.
+one swipeable stack of cards (`docs/index.html`) and an events calendar (`docs/calendar.html`). It uses no AI and no tokens.
+Each run adds its new cards on top of the stack; older cards stay for 72 hours (`keep_hours`), then drop off. The state lives in `docs/stream.json`.
+The morning batch runs before 11:00 Romania time, the midday batch after.
 Interface text is in English; each card's text stays in the language of its source.
 
 ## Run locally
-    python3 digest.py --edition all --out docs      # then open docs/index.html
+    python3 digest.py --edition auto --out docs     # or: morning | midday | all; then open docs/index.html
     DIGEST_DEBUG=VERBOSE python3 digest.py ...       # VERBOSE | INFO | WARN | ERROR | OFF
 
 ## Free and automatic on GitHub

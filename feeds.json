@@ -349,7 +349,15 @@
       {
         "name": "Zile și Nopți",
         "url": "https://zilesinopti.ro/feed/"
+      },
+      {
+        "name": "Grădina Botanică Iași",
+        "url": "https://botanica.uaic.ro/anunturi.html",
+        "type": "html"
       }
     ]
-  }
+  },
+  "title": "Daily digest",
+  "keep_hours": 72,
+  "max_cards": 80
 }

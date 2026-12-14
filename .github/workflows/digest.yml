@@ -1,13 +1,17 @@
 name: Digest
 on:
   schedule:
-    - cron: "30 5 * * *"   # morning: ~7:30 winter / 8:30 summer (Romania time)
-    - cron: "30 10 * * *"  # midday: ~12:30 winter / 13:30 summer
+    # Two attempts per window, at odd minutes: GitHub drops or delays scheduled runs at :00 and :30.
+    # A repeat run only adds items that are new, so the second attempt is harmless.
+    - cron: "11 4 * * *"   # morning batch, ~6:11 winter / 7:11 summer (Romania time)
+    - cron: "11 5 * * *"   # morning batch, retry
+    - cron: "47 9 * * *"   # midday batch, ~11:47 winter / 12:47 summer
+    - cron: "47 10 * * *"  # midday batch, retry
   workflow_dispatch:
     inputs:
       edition:
-        description: "morning, midday or all"
-        default: "all"
+        description: "auto (by time of day), morning, midday or all"
+        default: "auto"
 permissions:
   contents: write
 concurrency:
@@ -21,27 +25,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pick edition
-        id: ed
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "name=${{ github.event.inputs.edition }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "30 5 * * *" ]; then
-            echo "name=morning" >> "$GITHUB_OUTPUT"
-          else
-            echo "name=midday" >> "$GITHUB_OUTPUT"
-          fi
       - name: Build page
         env:
           DIGEST_DEBUG: INFO   # VERBOSE | INFO | WARN | ERROR | OFF
-        run: python3 digest.py --edition "${{ steps.ed.outputs.name }}" --out docs
+        run: python3 digest.py --edition "${{ github.event.inputs.edition || 'auto' }}" --out docs
       - name: Publish to repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
           if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
-          git commit -m "Digest ${{ steps.ed.outputs.name }}"
+          git commit -m "Digest update"
           # main may have moved while this run was building: rebase and retry
           for i in 1 2 3 4; do
             if git pull --rebase --autostash origin main && git push; then exit 0; fi
