@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/awards/lou-reed-songwriters-hall-of-fame-posthumous-induction-1236410086/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Lou Reed to Be Inducted Posthumously Into Songwriters Hall of Fame",
+   "desc": "The SHOF is going to take a \"Walk on the Wild Side.\"",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/awards/lou-reed-songwriters-hall-of-fame-posthumous-induction-1236410086/",
+   "added": "2026-12-18T16:30:33.082291+00:00",
+   "batch": "2026-12-18T16:30:33.082291+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+   "desc": "“It took me a long time to sort of come to terms with what it actually was because you‘re a kid,” the singer shared in a new episode of his Apple TV docuseries Timberlake",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+   "added": "2026-12-18T16:30:33.082291+00:00",
+   "batch": "2026-12-18T16:30:33.082291+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/chris-martin-debuts-unreleased-coldplay-song-every-day-i-fall-in-love-with-you-teases-new-albums-3979309",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Coldplay’s Chris Martin debuts unreleased song ‘Every Day I Fall In Love With You’ and teases final albums at tiny London show",
+   "desc": "The track has been described as a \"piano ballad\" with \"heartfelt lyrics\" The post Coldplay’s Chris Martin debuts unreleased song ‘Every Day I Fall In Love With You’ and teases final albums at tiny London show appeared…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/chris-martin-debuts-unreleased-coldplay-song-every-day-i-fall-in-love-with-you-teases-new-albums-3979309",
+   "added": "2026-12-18T16:30:33.082291+00:00",
+   "batch": "2026-12-18T16:30:33.082291+00:00"
+  },
+  {
    "id": "https://www.billboard.com/pro/universal-music-korea-develop-new-k-pop-group-jellyfish-ent/",
    "kind": "news",
    "topic": "music",
@@ -1000,49 +1039,10 @@
    "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
    "added": "2026-12-16T04:52:40.470248+00:00",
    "batch": "2026-12-16T04:52:40.470248+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-   "kind": "news",
-   "topic": "world",
-   "label": "World",
-   "lang": "EN",
-   "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-   "desc": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-   "added": "2026-12-16T04:52:40.470248+00:00",
-   "batch": "2026-12-16T04:52:40.470248+00:00"
-  },
-  {
-   "id": "https://hotnews.ro/ministrul-apararii-despre-alertele-aeriene-din-aceasta-seara-doua-baloane-au-intrat-in-tara-zboara-cu-viteza-vantului-nu-e-niciun-pericol-2433454",
-   "kind": "news",
-   "topic": "romania",
-   "label": "Romania",
-   "lang": "RO",
-   "title": "Ministrul Apărării, despre alertele aeriene de marți seară: Două baloane au intrat în ţară, zboară cu viteza vântului. Nu e niciun pericol",
-   "desc": "Ministrul Apărării, Radu Oprea, spune că zgomotul puternic auzit marți seară în Ploiești a fost cauzat de avioanele care au fost ridicate în condițiile în care un balon ce zbura la 8.000 m altitudine a intrat în țară…",
-   "source": "HotNews",
-   "url": "https://hotnews.ro/ministrul-apararii-despre-alertele-aeriene-din-aceasta-seara-doua-baloane-au-intrat-in-tara-zboara-cu-viteza-vantului-nu-e-niciun-pericol-2433454",
-   "added": "2026-12-16T04:52:40.470248+00:00",
-   "batch": "2026-12-16T04:52:40.470248+00:00"
-  },
-  {
-   "id": "https://www.factual.ro/declaratii/trunchiat-florin-barbu-despre-reducerea-inflatiei-alimentare-prin-plafonarea-adaosului-comercial/",
-   "kind": "news",
-   "topic": "romania",
-   "label": "Romania",
-   "lang": "RO",
-   "title": "TRUNCHIAT | Florin Barbu, despre reducerea inflației alimentare prin plafonarea adaosului comercial",
-   "desc": "",
-   "source": "Factual",
-   "url": "https://www.factual.ro/declaratii/trunchiat-florin-barbu-despre-reducerea-inflatiei-alimentare-prin-plafonarea-adaosului-comercial/",
-   "added": "2026-12-16T04:52:40.470248+00:00",
-   "batch": "2026-12-16T04:52:40.470248+00:00"
   }
  ],
- "batch": "2026-12-18T15:57:40.217657+00:00",
- "updated": "2026-12-18T15:57:40.217657+00:00",
+ "batch": "2026-12-18T16:30:33.082291+00:00",
+ "updated": "2026-12-18T16:30:33.082291+00:00",
  "failed": [
   "Healthline Fitness",
   "It's Nice That"
