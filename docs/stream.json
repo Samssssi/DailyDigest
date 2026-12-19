@@ -1,6 +1,58 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Niall Horan Cancels Five Dates on 2027 ‘Dinner Party’ North American Tour",
+   "desc": "The Irish singer's shows in Hartford, New Orleans, Houston, Denver and Phoenix have been called off, with no reason given.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
+   "added": "2026-12-19T09:57:59.875119+00:00",
+   "batch": "2026-12-19T09:57:59.875119+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+   "desc": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+   "added": "2026-12-19T09:57:59.875119+00:00",
+   "batch": "2026-12-19T09:57:59.875119+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/man-pleads-guilty-to-peeing-on-family-at-morgan-wallen-concert-3979386",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Man pleads guilty to peeing on family at Morgan Wallen concert",
+   "desc": "The incident took place at the country singer's Baltimore show in July The post Man pleads guilty to peeing on family at Morgan Wallen concert appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/man-pleads-guilty-to-peeing-on-family-at-morgan-wallen-concert-3979386",
+   "added": "2026-12-19T09:57:59.875119+00:00",
+   "batch": "2026-12-19T09:57:59.875119+00:00"
+  },
+  {
+   "id": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+   "desc": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as…",
+   "source": "Colossal",
+   "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+   "added": "2026-12-19T09:57:59.875119+00:00",
+   "batch": "2026-12-19T09:57:59.875119+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/awards/lou-reed-songwriters-hall-of-fame-posthumous-induction-1236410086/",
    "kind": "news",
    "topic": "music",
@@ -987,64 +1039,12 @@
    "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
    "added": "2026-12-16T15:17:12.120254+00:00",
    "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "kind": "news",
-   "topic": "world",
-   "label": "World",
-   "lang": "EN",
-   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "desc": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "added": "2026-12-16T04:52:40.470248+00:00",
-   "batch": "2026-12-16T04:52:40.470248+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-   "kind": "news",
-   "topic": "world",
-   "label": "World",
-   "lang": "EN",
-   "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-   "desc": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and…",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-   "added": "2026-12-16T04:52:40.470248+00:00",
-   "batch": "2026-12-16T04:52:40.470248+00:00"
-  },
-  {
-   "id": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-   "kind": "news",
-   "topic": "world",
-   "label": "World",
-   "lang": "EN",
-   "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
-   "desc": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-   "added": "2026-12-16T04:52:40.470248+00:00",
-   "batch": "2026-12-16T04:52:40.470248+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
-   "kind": "news",
-   "topic": "world",
-   "label": "World",
-   "lang": "EN",
-   "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
-   "desc": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
-   "source": "NYT World",
-   "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
-   "added": "2026-12-16T04:52:40.470248+00:00",
-   "batch": "2026-12-16T04:52:40.470248+00:00"
   }
  ],
- "batch": "2026-12-18T16:30:33.082291+00:00",
- "updated": "2026-12-18T16:30:33.082291+00:00",
+ "batch": "2026-12-19T09:57:59.875119+00:00",
+ "updated": "2026-12-19T09:57:59.875119+00:00",
  "failed": [
-  "Healthline Fitness",
+  "Harvard Health",
   "It's Nice That"
  ],
  "last": {}
