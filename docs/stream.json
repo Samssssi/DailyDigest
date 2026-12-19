@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
+   "desc": "A representative for the Guns N' Roses frontman says the fan crossed \"a physical boundary\" before Rose's heated reaction outside a Sydney hotel.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
+   "added": "2026-12-19T10:40:09.992832+00:00",
+   "batch": "2026-12-19T10:40:09.992832+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
+   "desc": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
+   "added": "2026-12-19T10:40:09.992832+00:00",
+   "batch": "2026-12-19T10:40:09.992832+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/niall-horan-cancels-five-dates-on-2027-us-tour-3979391",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Niall Horan cancels five dates on 2027 US tour",
+   "desc": "Shows in Denver, Houston, Phoenix, Hartford and New Orleans have been axed without explanation The post Niall Horan cancels five dates on 2027 US tour appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/niall-horan-cancels-five-dates-on-2027-us-tour-3979391",
+   "added": "2026-12-19T10:40:09.992832+00:00",
+   "batch": "2026-12-19T10:40:09.992832+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
    "kind": "news",
    "topic": "music",
@@ -1000,49 +1039,10 @@
    "url": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
    "added": "2026-12-16T15:17:12.120254+00:00",
    "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-   "kind": "news",
-   "topic": "wellbeing",
-   "label": "Psychology",
-   "lang": "EN",
-   "title": "How to become dirtbag rich",
-   "desc": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
-   "source": "Psyche",
-   "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-   "kind": "news",
-   "topic": "wellbeing",
-   "label": "Psychology",
-   "lang": "EN",
-   "title": "Why catharsis isn’t the answer to anger",
-   "desc": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
-   "source": "Psyche",
-   "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
-   "kind": "news",
-   "topic": "wellbeing",
-   "label": "Psychology",
-   "lang": "EN",
-   "title": "I think about birds",
-   "desc": "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche",
-   "source": "Psyche",
-   "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
   }
  ],
- "batch": "2026-12-19T09:57:59.875119+00:00",
- "updated": "2026-12-19T09:57:59.875119+00:00",
+ "batch": "2026-12-19T10:40:09.992832+00:00",
+ "updated": "2026-12-19T10:40:09.992832+00:00",
  "failed": [
   "Harvard Health",
   "It's Nice That"
