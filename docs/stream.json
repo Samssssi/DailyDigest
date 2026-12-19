@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
+   "desc": "Also this week: an Avril Lavigne \"I'm With You\" trend and brisk sales for Angine de Poitrine's Vol. II .",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
+   "added": "2026-12-19T15:37:18.007343+00:00",
+   "batch": "2026-12-19T15:37:18.007343+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+   "desc": "The festive classic has broken Kate Bush’s record for the longest time taken for a song to reach the top of the UK singles chart The post Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+   "added": "2026-12-19T15:37:18.007343+00:00",
+   "batch": "2026-12-19T15:37:18.007343+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
+   "desc": "The pop singer/songwriter gifted Ori Jean-Charles $100,000, five seasons after retiring her regular Sia Prize.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
+   "added": "2026-12-19T15:37:18.007343+00:00",
+   "batch": "2026-12-19T15:37:18.007343+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
    "kind": "news",
    "topic": "music",
@@ -1000,49 +1039,10 @@
    "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
    "added": "2026-12-16T15:55:09.617212+00:00",
    "batch": "2026-12-16T15:55:09.617212+00:00"
-  },
-  {
-   "id": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
-   "kind": "news",
-   "topic": "wellbeing",
-   "label": "Psychology",
-   "lang": "EN",
-   "title": "Horseback spirituality",
-   "desc": "What Jazz, my sweet English cob, taught me about the joy of devotion - by Mariam Ansar Read on Psyche",
-   "source": "Psyche",
-   "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
-   "added": "2026-12-16T15:55:09.617212+00:00",
-   "batch": "2026-12-16T15:55:09.617212+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/pro/music-industry-ai-asking-right-questions/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
-   "desc": "Recent moves by YouTube, TIDAL, Spotify and, yes, Suno suggest the industry is making a meaningful distinction between AI-assisted and AI-generated music.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/pro/music-industry-ai-asking-right-questions/",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
-   "desc": "The band canceled UK shows in Portsmouth and Bristol citing a “health issue”",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
   }
  ],
- "batch": "2026-12-19T15:12:58.448254+00:00",
- "updated": "2026-12-19T15:12:58.448254+00:00",
+ "batch": "2026-12-19T15:37:18.007343+00:00",
+ "updated": "2026-12-19T15:37:18.007343+00:00",
  "failed": [
   "Harvard Health",
   "It's Nice That"
