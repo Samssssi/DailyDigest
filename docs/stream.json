@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
+   "desc": "Plus, Ricardo Arjona honors his late father with a mariachi serenade and Shakira dances cumbia with Barranquilla’s young Carnival queen.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+   "added": "2026-12-19T15:12:58.448254+00:00",
+   "batch": "2026-12-19T15:12:58.448254+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water",
+   "desc": "The event producer has teased the return of artists from the original line-up – and the infamous cheese sandwich The post Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water appeared…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+   "added": "2026-12-19T15:12:58.448254+00:00",
+   "batch": "2026-12-19T15:12:58.448254+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
+   "desc": "The limited-edition boxes included exclusive vinyl pressings & autographed records.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
+   "added": "2026-12-19T15:12:58.448254+00:00",
+   "batch": "2026-12-19T15:12:58.448254+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
    "kind": "news",
    "topic": "music",
@@ -1000,49 +1039,10 @@
    "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
    "added": "2026-12-16T15:17:12.120254+00:00",
    "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://www.nme.com/news/music/milton-keynes-national-bowl-sold-to-football-club-3979100",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Milton Keynes National Bowl sold to football club",
-   "desc": "The chairman of MK Dons FC said he was \"committed to building on its legacy” and will “create something special for future generations to enjoy” The post Milton Keynes National Bowl sold to football club appeared first…",
-   "source": "NME",
-   "url": "https://www.nme.com/news/music/milton-keynes-national-bowl-sold-to-football-club-3979100",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://www.dazeddigital.com/beauty/article/71545/1/sisters-war-crime-dupes-favourite-beauty-products-palestine-brands-to-boycott?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-palestinian-sisters-finding-ethical-dupes-for-your-fave-beauty-products",
-   "kind": "news",
-   "topic": "creative",
-   "label": "Creative",
-   "lang": "EN",
-   "title": "The Palestinian sisters finding ethical dupes for your fave beauty products",
-   "desc": "Through their viral Brands to Boycott series, Dania and Aya Alshafei are encouraging us to scrutinise the brands we buy from",
-   "source": "Dazed",
-   "url": "https://www.dazeddigital.com/beauty/article/71545/1/sisters-war-crime-dupes-favourite-beauty-products-palestine-brands-to-boycott?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-palestinian-sisters-finding-ethical-dupes-for-your-fave-beauty-products",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
-  },
-  {
-   "id": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
-   "kind": "news",
-   "topic": "creative",
-   "label": "Creative",
-   "lang": "EN",
-   "title": "Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card",
-   "desc": "It only takes one to two minutes to complete. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Take the…",
-   "source": "Colossal",
-   "url": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
-   "added": "2026-12-16T15:17:12.120254+00:00",
-   "batch": "2026-12-16T15:17:12.120254+00:00"
   }
  ],
- "batch": "2026-12-19T10:40:09.992832+00:00",
- "updated": "2026-12-19T10:40:09.992832+00:00",
+ "batch": "2026-12-19T15:12:58.448254+00:00",
+ "updated": "2026-12-19T15:12:58.448254+00:00",
  "failed": [
   "Harvard Health",
   "It's Nice That"
