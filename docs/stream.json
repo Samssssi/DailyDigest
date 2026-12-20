@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Today’s Wordle answer and hints for #2010 on December 20",
+   "desc": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2010 on December 20 appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+   "added": "2026-12-20T15:53:04.636413+00:00",
+   "batch": "2026-12-20T15:53:04.636413+00:00"
+  },
+  {
+   "id": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "‘Connections’ answers and hints for today, December 20",
+   "desc": "Here are hints, groups and answers for 'Connections' #1288 The post ‘Connections’ answers and hints for today, December 20 appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+   "added": "2026-12-20T15:53:04.636413+00:00",
+   "batch": "2026-12-20T15:53:04.636413+00:00"
+  },
+  {
+   "id": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Globle answer today – here’s the answer and hints for December 20",
+   "desc": "Where in the world? The post Globle answer today – here’s the answer and hints for December 20 appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+   "added": "2026-12-20T15:53:04.636413+00:00",
+   "batch": "2026-12-20T15:53:04.636413+00:00"
+  },
+  {
    "id": "https://www.billboard.com/pro/grand-ole-opry-not-for-sale/",
    "kind": "news",
    "topic": "music",
@@ -794,8 +833,8 @@
    "batch": "2026-12-17T16:05:58.295610+00:00"
   }
  ],
- "batch": "2026-12-20T15:27:32.252867+00:00",
- "updated": "2026-12-20T15:27:32.252867+00:00",
+ "batch": "2026-12-20T15:53:04.636413+00:00",
+ "updated": "2026-12-20T15:53:04.636413+00:00",
  "failed": [
   "It's Nice That"
  ],
