@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free",
+   "desc": "Livestream the Dune 3 actor host & English singer-songwriter perform on Dec. 19 — watch live online for free.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+   "added": "2026-12-20T10:44:18.385504+00:00",
+   "batch": "2026-12-20T10:44:18.385504+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’",
+   "desc": "The singer showcased both of her 2026 Number One albums on the Timothée Chalamet-hosted episode The post Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’ appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
+   "added": "2026-12-20T10:44:18.385504+00:00",
+   "batch": "2026-12-20T10:44:18.385504+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
+   "desc": "The singer-songwriter scored her first solo Grammy nod for best R&B album for When the City Sleeps .",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
+   "added": "2026-12-20T10:44:18.385504+00:00",
+   "batch": "2026-12-20T10:44:18.385504+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
    "kind": "news",
    "topic": "music",
@@ -924,8 +963,8 @@
    "batch": "2026-12-17T10:54:12.421001+00:00"
   }
  ],
- "batch": "2026-12-20T10:01:43.645578+00:00",
- "updated": "2026-12-20T10:01:43.645578+00:00",
+ "batch": "2026-12-20T10:44:18.385504+00:00",
+ "updated": "2026-12-20T10:44:18.385504+00:00",
  "failed": [
   "It's Nice That"
  ],
