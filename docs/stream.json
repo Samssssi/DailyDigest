@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "12 Celeb-Loved Last-Minute Gifts That Will Deliver Instantly – No Shipping Deadlines Required",
+   "desc": "It's not too late to make a great impression.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
+   "added": "2026-12-21T19:58:00.695748+00:00",
+   "batch": "2026-12-21T19:58:00.695748+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Fievel Is Glauque Break Up",
+   "desc": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
+   "added": "2026-12-21T19:58:00.695748+00:00",
+   "batch": "2026-12-21T19:58:00.695748+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/film/kendrick-lamars-movie-with-south-park-creators-no-longer-going-ahead-3979520",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Kendrick Lamar’s movie with ‘South Park’ creators no longer going ahead",
+   "desc": "The long-delayed film is still moving forward at Paramount, but without the rapper's involvement as a producer The post Kendrick Lamar’s movie with ‘South Park’ creators no longer going ahead appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/film/kendrick-lamars-movie-with-south-park-creators-no-longer-going-ahead-3979520",
+   "added": "2026-12-21T19:58:00.695748+00:00",
+   "batch": "2026-12-21T19:58:00.695748+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/life-culture/article/71552/1/the-lesbian-arm-wrestling-boom-gouine-de-fer-paris-lesben-wrestlen-arm-vienna?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=they-say-we-re-brawlers-inside-the-lesbian-arm-wrestling-boom",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "‘They say we’re brawlers’: Inside the lesbian arm-wrestling boom",
+   "desc": "From Philadelphia to Paris, queer women are coming together for competitive arm-wrestling matches",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/life-culture/article/71552/1/the-lesbian-arm-wrestling-boom-gouine-de-fer-paris-lesben-wrestlen-arm-vienna?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=they-say-we-re-brawlers-inside-the-lesbian-arm-wrestling-boom",
+   "added": "2026-12-21T19:58:00.695748+00:00",
+   "batch": "2026-12-21T19:58:00.695748+00:00"
+  },
+  {
+   "id": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Systems Entwine in Raija Jokinen’s Poetic Flax Figures",
+   "desc": "At once solid and mesh-like, figurative and abstract, floral and bodily, the poetic works entwine systems of life. Do stories and artists like this matter to you? Become a Colossal Member today and support independent…",
+   "source": "Colossal",
+   "url": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
+   "added": "2026-12-21T19:58:00.695748+00:00",
+   "batch": "2026-12-21T19:58:00.695748+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/latin/ricardo-arjona-mexico-city-performances-2026-recap-1236411396/",
    "kind": "news",
    "topic": "music",
@@ -599,8 +664,8 @@
    "batch": "2026-12-19T09:57:59.875119+00:00"
   }
  ],
- "batch": "2026-12-21T19:30:08.497676+00:00",
- "updated": "2026-12-21T19:30:08.497676+00:00",
+ "batch": "2026-12-21T19:58:00.695748+00:00",
+ "updated": "2026-12-21T19:58:00.695748+00:00",
  "failed": [
   "It's Nice That"
  ],
