@@ -1,6 +1,84 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/culture/product-recommendations/hbcu-honors-2026-december-how-to-watch-live-online-free-1236410060/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "HBCU Honors 2026: Here’s Where to Watch the Awards Celebration Online Free",
+   "desc": "Hosted by Roy Wood Jr., stream the 4th annual HBCU Honors on Sunday, Dec. 20.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/product-recommendations/hbcu-honors-2026-december-how-to-watch-live-online-free-1236410060/",
+   "added": "2026-12-21T12:52:25.167005+00:00",
+   "batch": "2026-12-21T12:52:25.167005+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/gaming-news/robert-pattinson-patrick-gibson-james-bond-007-first-light-sequel-3979506",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Robert Pattinson won’t replace Patrick Gibson as James Bond in ‘007 First Light’ sequel",
+   "desc": "“There is a lot of journey ahead of him” The post Robert Pattinson won’t replace Patrick Gibson as James Bond in ‘007 First Light’ sequel appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/gaming-news/robert-pattinson-patrick-gibson-james-bond-007-first-light-sequel-3979506",
+   "added": "2026-12-21T12:52:25.167005+00:00",
+   "batch": "2026-12-21T12:52:25.167005+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
+   "desc": "The group's new single brought in more than 92% of the vote.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864/",
+   "added": "2026-12-21T12:52:25.167005+00:00",
+   "batch": "2026-12-21T12:52:25.167005+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/beauty/article/71531/1/blue-velvet-a-polaroid-diary-make-up-artist-jeff-goodwin-david-lynch?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=behind-the-scenes-polaroids-from-blue-velvet-s-make-up-artist",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Behind-the-scenes Polaroids from Blue Velvet’s make-up artist",
+   "desc": "Ahead of the publication of Blue Velvet: A Polaroid Diary, make-up artist Jeff Goodwin discusses the film’s iconic looks and collaborating with David Lynch",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/beauty/article/71531/1/blue-velvet-a-polaroid-diary-make-up-artist-jeff-goodwin-david-lynch?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=behind-the-scenes-polaroids-from-blue-velvet-s-make-up-artist",
+   "added": "2026-12-21T12:52:25.167005+00:00",
+   "batch": "2026-12-21T12:52:25.167005+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-photo-stories-that-took-us-around-the-world-in-2026",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "10 photo stories that took us around the world in 2026",
+   "desc": "From the streets of Bangkok to the deserts of America, these ten global photography projects transport us around the planet and offer intimate perspectives on places and people",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-photo-stories-that-took-us-around-the-world-in-2026",
+   "added": "2026-12-21T12:52:25.167005+00:00",
+   "batch": "2026-12-21T12:52:25.167005+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2026/12/21/2026-books-of-the-year/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "The 2026 ‘Best of the Rest’: Our Favorite Books of the Year",
+   "desc": "You’ve read the other “Best of” lists—now read this one. You know, the one for the rest of us. Here are Ms. magazine’s top feminist books of 2026. The post The 2026 ‘Best of the Rest’: Our Favorite Books of the Year…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2026/12/21/2026-books-of-the-year/",
+   "added": "2026-12-21T12:52:25.167005+00:00",
+   "batch": "2026-12-21T12:52:25.167005+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/",
    "kind": "news",
    "topic": "music",
@@ -547,8 +625,8 @@
    "batch": "2026-12-18T15:57:40.217657+00:00"
   }
  ],
- "batch": "2026-12-21T11:41:35.019014+00:00",
- "updated": "2026-12-21T11:41:35.019014+00:00",
+ "batch": "2026-12-21T12:52:25.167005+00:00",
+ "updated": "2026-12-21T12:52:25.167005+00:00",
  "failed": [
   "It's Nice That"
  ],
