@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/mariah-carey-reacts-all-i-want-for-christmas-hot-100-diamond-1236411946/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’",
+   "desc": "The song has sold 20 million certified units, according to the RIAA.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/mariah-carey-reacts-all-i-want-for-christmas-hot-100-diamond-1236411946/",
+   "added": "2026-12-22T17:43:49.917736+00:00",
+   "batch": "2026-12-22T17:43:49.917736+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Frost Children and Kim Petras Link Up for New EP",
+   "desc": "The three-track FC vs. KP is out now",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
+   "added": "2026-12-22T17:43:49.917736+00:00",
+   "batch": "2026-12-22T17:43:49.917736+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Jay-Z’s daughter Rumi Carter narrates rapper’s journey to Super Bowl Halftime Show in new trailer: “He made every stop count”",
+   "desc": "The short film was shot in the Brooklyn housing project where the rapper grew up The post Jay-Z’s daughter Rumi Carter narrates rapper’s journey to Super Bowl Halftime Show in new trailer: “He made every stop count”…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
+   "added": "2026-12-22T17:43:49.917736+00:00",
+   "batch": "2026-12-22T17:43:49.917736+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/beauty/article/71581/1/so-you-want-to-smell-like-arsenal-midfielder-eberechi-eze-maison-crivelli?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=arsenal-midfielder-eberechi-eze-shares-his-fragrance-secrets",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Arsenal midfielder Eberechi Eze shares his fragrance secrets",
+   "desc": "The top footballer shares his wellness rituals, nostalgic notes and the secret to discovering your own scent style",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/beauty/article/71581/1/so-you-want-to-smell-like-arsenal-midfielder-eberechi-eze-maison-crivelli?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=arsenal-midfielder-eberechi-eze-shares-his-fragrance-secrets",
+   "added": "2026-12-22T17:43:49.917736+00:00",
+   "batch": "2026-12-22T17:43:49.917736+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Can Aaron Esh make AllSaints the uniform of British youth culture?",
+   "desc": "His namesake brand caught the hard-partying mood of the recent indie revival. Now, as AllSaints’ freshly installed chief creative officer, Aaron Esh brings his love of lived-in fashion into a bold new future",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture",
+   "added": "2026-12-22T17:43:49.917736+00:00",
+   "batch": "2026-12-22T17:43:49.917736+00:00"
+  },
+  {
    "id": "https://www.billboard.com/video/chxrrys-look-maybe-were-next/",
    "kind": "news",
    "topic": "music",
@@ -690,8 +755,8 @@
    "batch": "2026-12-20T10:01:43.645578+00:00"
   }
  ],
- "batch": "2026-12-22T17:16:36.794323+00:00",
- "updated": "2026-12-22T17:16:36.794323+00:00",
+ "batch": "2026-12-22T17:43:49.917736+00:00",
+ "updated": "2026-12-22T17:43:49.917736+00:00",
  "failed": [
   "Healthline Fitness",
   "It's Nice That"
