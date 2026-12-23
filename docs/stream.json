@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/culture/brand-studio/chxrry-maybe-were-next-makeup-essentials-1236412517/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility",
+   "desc": "The emerging artist shares her story with fans in collaboration with Maybelline New York and Billboard",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/brand-studio/chxrry-maybe-were-next-makeup-essentials-1236412517/",
+   "added": "2026-12-23T17:37:32.925456+00:00",
+   "batch": "2026-12-23T17:37:32.925456+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/justin-timberlake-says-he-felt-like-a-piece-of-shit-after-dwi-arrest-3979822",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Justin Timberlake says he “felt like a piece of shit” after DWI arrest",
+   "desc": "He likened his decision to stop drinking to a \"breakup\", saying: \"I think this is a good one\" The post Justin Timberlake says he “felt like a piece of shit” after DWI arrest appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/justin-timberlake-says-he-felt-like-a-piece-of-shit-after-dwi-arrest-3979822",
+   "added": "2026-12-23T17:37:32.925456+00:00",
+   "batch": "2026-12-23T17:37:32.925456+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Bobby Helms’ ‘Jingle Bell Rock’ Tops Streaming Songs Chart for the First Time",
+   "desc": "His holiday classic becomes the third such song to hit No. 1 since the chart began in 2013.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/",
+   "added": "2026-12-23T17:37:32.925456+00:00",
+   "batch": "2026-12-23T17:37:32.925456+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=pigs-in-blankets-matieres-fecales-holiday-campaign-has-some-porky-guests",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Pigs in blankets? Matières Fécales’ holiday campaign has some porky guests",
+   "desc": "Exclusive: Just in time for Christmas, the Parisian label has dropped a new campaign starring power-hungry elites alongside real life pigs",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=pigs-in-blankets-matieres-fecales-holiday-campaign-has-some-porky-guests",
+   "added": "2026-12-23T17:37:32.925456+00:00",
+   "batch": "2026-12-23T17:37:32.925456+00:00"
+  },
+  {
+   "id": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
+   "desc": "A row of seven synchronized automata installations swing long, bi-color sheets of silk through the air. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts…",
+   "source": "Colossal",
+   "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+   "added": "2026-12-23T17:37:32.925456+00:00",
+   "batch": "2026-12-23T17:37:32.925456+00:00"
+  },
+  {
    "id": "https://www.billboard.com/video/chxrry-u-me-and-my-ego-billboard-maybelline-performance/",
    "kind": "news",
    "topic": "music",
@@ -755,8 +820,8 @@
    "batch": "2026-12-21T11:41:35.019014+00:00"
   }
  ],
- "batch": "2026-12-23T16:53:06.777497+00:00",
- "updated": "2026-12-23T16:53:06.777497+00:00",
+ "batch": "2026-12-23T17:37:32.925456+00:00",
+ "updated": "2026-12-23T17:37:32.925456+00:00",
  "failed": [
   "Harvard Health",
   "It's Nice That"
