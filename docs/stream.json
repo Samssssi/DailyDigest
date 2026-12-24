@@ -1,6 +1,110 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/chart-beat/quevedo-elvis-crespo-la-graciosa-no-1-tropical-airplay-1236413184/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
+   "desc": "It’s Quevedo’s first trip to the summit; Crespo returns to the top after over a decade.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/chart-beat/quevedo-elvis-crespo-la-graciosa-no-1-tropical-airplay-1236413184/",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
+   "desc": "Featuring 14 previously-unreleased tracks",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Spain confirms Eurovision 2027 boycott over Israel’s participation",
+   "desc": "Ireland and the Netherlands have also confirmed they will not be returning to the competition next year The post Spain confirms Eurovision 2027 boycott over Israel’s participation appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-10-most-read-fashion-stories-of-2026",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "The 10 most-read fashion stories of 2026",
+   "desc": "Featuring Björk’s solar eclipse rave, penis dresses and anti-MAGA interns",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-10-most-read-fashion-stories-of-2026",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Sofia Castellon is the designer behind Charli xcx’s viral SNL look",
+   "desc": "We chat to the CSM grad about making her Saturday Night Live debut, contributing to Charli’s Oscar campaign and working as a knitwear designer at Alaïa",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
+   "id": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Psychology",
+   "lang": "EN",
+   "title": "What does it take to see the world with a skater’s eye?",
+   "desc": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
+   "source": "Psyche",
+   "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
+   "id": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Psychology",
+   "lang": "EN",
+   "title": "Understanding seasonal affective disorder",
+   "desc": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche",
+   "source": "Psyche",
+   "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
+   "id": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Psychology",
+   "lang": "EN",
+   "title": "The last heresy",
+   "desc": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem - by Olivia Richter Read on Psyche",
+   "source": "Psyche",
+   "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+   "added": "2026-12-24T11:22:17.605617+00:00",
+   "batch": "2026-12-24T11:22:17.605617+00:00"
+  },
+  {
    "id": "https://www.billboard.com/culture/brand-studio/chxrry-maybe-were-next-makeup-essentials-1236412517/",
    "kind": "news",
    "topic": "music",
@@ -820,10 +924,9 @@
    "batch": "2026-12-21T11:41:35.019014+00:00"
   }
  ],
- "batch": "2026-12-23T17:37:32.925456+00:00",
- "updated": "2026-12-23T17:37:32.925456+00:00",
+ "batch": "2026-12-24T11:22:17.605617+00:00",
+ "updated": "2026-12-24T11:22:17.605617+00:00",
  "failed": [
-  "Harvard Health",
   "It's Nice That"
  ],
  "last": {}
