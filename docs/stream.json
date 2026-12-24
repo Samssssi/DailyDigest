@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/culture/product-recommendations/paul-vs-doumbe-how-to-watch-dazn-live-boxing-ppv-online-1236411129/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Jake Paul vs. Cedric Doumbe Livestream: How to Watch the Pay-Per-View Boxing Event Online",
+   "desc": "Livestream the PPV cruiserweight bout streaming live from Dubai on Thursday, Dec. 24.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/product-recommendations/paul-vs-doumbe-how-to-watch-dazn-live-boxing-ppv-online-1236411129/",
+   "added": "2026-12-24T17:28:00.098794+00:00",
+   "batch": "2026-12-24T17:28:00.098794+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
+   "desc": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
+   "added": "2026-12-24T17:28:00.098794+00:00",
+   "batch": "2026-12-24T17:28:00.098794+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/film/clint-eastwoods-cause-of-death-confirmed-3979889",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Clint Eastwood’s cause of death confirmed",
+   "desc": "The Oscar-winning actor and director's daughter Alison has also paid tribute to his “tender heart” The post Clint Eastwood’s cause of death confirmed appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/film/clint-eastwoods-cause-of-death-confirmed-3979889",
+   "added": "2026-12-24T17:28:00.098794+00:00",
+   "batch": "2026-12-24T17:28:00.098794+00:00"
+  },
+  {
    "id": "https://www.billboard.com/pro/mariah-carey-all-i-want-for-christmas-is-you-hit-songs-deconstructed-analysis/",
    "kind": "news",
    "topic": "music",
@@ -885,8 +924,8 @@
    "batch": "2026-12-21T19:30:08.497676+00:00"
   }
  ],
- "batch": "2026-12-24T16:52:17.853792+00:00",
- "updated": "2026-12-24T16:52:17.853792+00:00",
+ "batch": "2026-12-24T17:28:00.098794+00:00",
+ "updated": "2026-12-24T17:28:00.098794+00:00",
  "failed": [
   "It's Nice That"
  ],
