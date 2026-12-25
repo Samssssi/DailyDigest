@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Forever No. 1: Frankie Valli, ‘Grease’",
+   "desc": "For Valli's final Hot 100 No. 1, he linked up with a fellow pop great with a generational falsetto for one of the most iconic movie songs of its era.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+   "added": "2026-12-25T16:52:42.166090+00:00",
+   "batch": "2026-12-25T16:52:42.166090+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
+   "desc": "The festive classic returns to the top spot on the 10th anniversary of George Michael’s death The post Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+   "added": "2026-12-25T16:52:42.166090+00:00",
+   "batch": "2026-12-25T16:52:42.166090+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+   "desc": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+   "added": "2026-12-25T16:52:42.166090+00:00",
+   "batch": "2026-12-25T16:52:42.166090+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
    "kind": "news",
    "topic": "music",
@@ -792,75 +831,10 @@
    "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
    "added": "2026-12-22T17:16:36.794323+00:00",
    "batch": "2026-12-22T17:16:36.794323+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-trailer-rumi-carter-1236411773/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Jay-Z’s Super Bowl Halftime Trailer Stars Daughter Rumi Carter",
-   "desc": "The black-and-white clip, titled \"The Distance,\" was filmed at Brooklyn's Marcy Projects.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-trailer-rumi-carter-1236411773/",
-   "added": "2026-12-22T12:35:42.656732+00:00",
-   "batch": "2026-12-22T12:35:42.656732+00:00"
-  },
-  {
-   "id": "https://pitchfork.com/story/frankie-valli-dies-at-92/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Frankie Valli Dies at 92",
-   "desc": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/frankie-valli-dies-at-92/",
-   "added": "2026-12-22T12:35:42.656732+00:00",
-   "batch": "2026-12-22T12:35:42.656732+00:00"
-  },
-  {
-   "id": "https://www.nme.com/news/gaming-news/lucia-grand-theft-auto-6-manni-perez-actor-gta6-breakout-year-interview-3979640",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "‘GTA 6’s Lucia actor reflects on her breakout year: “Exhausted, burnt out but overwhelmingly grateful”",
-   "desc": "Manni L Perez says she still hasn’t had “a moment to process how life has changed” The post ‘GTA 6’s Lucia actor reflects on her breakout year: “Exhausted, burnt out but overwhelmingly grateful” appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/news/gaming-news/lucia-grand-theft-auto-6-manni-perez-actor-gta6-breakout-year-interview-3979640",
-   "added": "2026-12-22T12:35:42.656732+00:00",
-   "batch": "2026-12-22T12:35:42.656732+00:00"
-  },
-  {
-   "id": "https://www.dazeddigital.com/art-photography/article/71558/1/10-coming-of-age-photo-stories-2026-photography-teen-portraits?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-of-our-favourite-coming-of-age-photo-stories-of-2026",
-   "kind": "news",
-   "topic": "creative",
-   "label": "Creative",
-   "lang": "EN",
-   "title": "10 of our favourite coming-of-age photo stories of 2026",
-   "desc": "From the unruly pleasures of post-teenagehood to the peculiarities of young life in Las Vegas, these photo projects encapsulate the exhilarating, bewildering business of growing up",
-   "source": "Dazed",
-   "url": "https://www.dazeddigital.com/art-photography/article/71558/1/10-coming-of-age-photo-stories-2026-photography-teen-portraits?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-of-our-favourite-coming-of-age-photo-stories-of-2026",
-   "added": "2026-12-22T12:35:42.656732+00:00",
-   "batch": "2026-12-22T12:35:42.656732+00:00"
-  },
-  {
-   "id": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=effort-signalling-in-the-age-of-ai-craft-is-the-new-clout",
-   "kind": "news",
-   "topic": "creative",
-   "label": "Creative",
-   "lang": "EN",
-   "title": "‘Effort signalling’: In the age of AI, craft is the new clout",
-   "desc": "As Loewe, Chanel and Prada and more tapped talented craftspeople for marketing in 2026, it seemed like fashion’s tide was turning against AI – but does that really reflect what’s going on behind the scenes?",
-   "source": "Dazed",
-   "url": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=effort-signalling-in-the-age-of-ai-craft-is-the-new-clout",
-   "added": "2026-12-22T12:35:42.656732+00:00",
-   "batch": "2026-12-22T12:35:42.656732+00:00"
   }
  ],
- "batch": "2026-12-25T12:05:03.230867+00:00",
- "updated": "2026-12-25T12:05:03.230867+00:00",
+ "batch": "2026-12-25T16:52:42.166090+00:00",
+ "updated": "2026-12-25T16:52:42.166090+00:00",
  "failed": [
   "It's Nice That"
  ],
