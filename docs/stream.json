@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
+   "desc": "He played on recordings by Elvis Presley and produced albums for Joan Baez, Jimmy Buffett, Dan Fogelberg and many others.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
+   "added": "2026-12-25T12:05:03.230867+00:00",
+   "batch": "2026-12-25T12:05:03.230867+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+   "desc": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+   "added": "2026-12-25T12:05:03.230867+00:00",
+   "batch": "2026-12-25T12:05:03.230867+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances",
+   "desc": "The film, which also features David Letterman and Imelda May, is raising funds for homelessness charity Dublin Simon Community The post U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
+   "added": "2026-12-25T12:05:03.230867+00:00",
+   "batch": "2026-12-25T12:05:03.230867+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2026/12/23/abortion-provider-tammi-krokenaker-red-river-womens-clinic-roe-dobbs/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "‘I Didn’t Want to Abandon Them’: Red River Women’s Clinic is Keeping Their Doors Open—Despite Protests, Bans and the Fall of Roe",
+   "desc": "For more than three decades, Tammi Kromenaker has worked in abortion care. She is the owner of Red River Women’s Clinic, which was the only abortion provider in North Dakota for more than 20 years. She moved the clinic…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2026/12/23/abortion-provider-tammi-krokenaker-red-river-womens-clinic-roe-dobbs/",
+   "added": "2026-12-25T12:05:03.230867+00:00",
+   "batch": "2026-12-25T12:05:03.230867+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2026/12/23/iran-parastoo-ahmadi-livestream-shab-response/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "Iranian Artist Parastoo Ahmadi Received 74 Lashes for Performing Without a Veil on a Livestream",
+   "desc": "When I close my eyes and remember my childhood in post-revolutionary Tehran, I hear music. Outside our home, the world felt frightening and uncertain. Inside, my sisters and I created a little universe of our own. We…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2026/12/23/iran-parastoo-ahmadi-livestream-shab-response/",
+   "added": "2026-12-25T12:05:03.230867+00:00",
+   "batch": "2026-12-25T12:05:03.230867+00:00"
+  },
+  {
    "id": "https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/",
    "kind": "news",
    "topic": "music",
@@ -794,8 +859,8 @@
    "batch": "2026-12-22T12:35:42.656732+00:00"
   }
  ],
- "batch": "2026-12-25T11:27:34.983949+00:00",
- "updated": "2026-12-25T11:27:34.983949+00:00",
+ "batch": "2026-12-25T12:05:03.230867+00:00",
+ "updated": "2026-12-25T12:05:03.230867+00:00",
  "failed": [
   "It's Nice That"
  ],
