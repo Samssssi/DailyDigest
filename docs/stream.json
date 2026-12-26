@@ -1,6 +1,19 @@
 {
  "cards": [
   {
+   "id": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+   "kind": "news",
+   "topic": "games",
+   "label": "Games",
+   "lang": "EN",
+   "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+   "desc": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+   "added": "2026-12-26T16:40:52.077748+00:00",
+   "batch": "2026-12-26T16:40:52.077748+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
    "kind": "news",
    "topic": "music",
@@ -755,8 +768,8 @@
    "batch": "2026-12-23T16:53:06.777497+00:00"
   }
  ],
- "batch": "2026-12-26T15:55:40.538266+00:00",
- "updated": "2026-12-26T15:55:40.538266+00:00",
+ "batch": "2026-12-26T16:40:52.077748+00:00",
+ "updated": "2026-12-26T16:40:52.077748+00:00",
  "failed": [
   "Healthline Fitness",
   "It's Nice That"
