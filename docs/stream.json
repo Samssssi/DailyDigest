@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+   "desc": "\"#1!! My favorite Christmas song of mine is…,\" she captioned a video of herself lip-syncing the 1994 classic.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
+   "added": "2026-12-27T17:08:20.838939+00:00",
+   "batch": "2026-12-27T17:08:20.838939+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Frank Ocean Debuts New Song",
+   "desc": "The sparse, currently untitled track features actress Taylor Russell",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+   "added": "2026-12-27T17:08:20.838939+00:00",
+   "batch": "2026-12-27T17:08:20.838939+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+   "desc": "The mixtape features material from her last three album eras, with Mac DeMarco among the songwriting credits The post Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’ appeared first…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+   "added": "2026-12-27T17:08:20.838939+00:00",
+   "batch": "2026-12-27T17:08:20.838939+00:00"
+  },
+  {
    "id": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
    "kind": "news",
    "topic": "music",
@@ -532,62 +571,10 @@
    "url": "https://www.nme.com/news/film/clint-eastwoods-cause-of-death-confirmed-3979889",
    "added": "2026-12-24T17:28:00.098794+00:00",
    "batch": "2026-12-24T17:28:00.098794+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/pro/mariah-carey-all-i-want-for-christmas-is-you-hit-songs-deconstructed-analysis/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
-   "desc": "Hit Songs Deconstructed analyzes the compositional traits of the Billboard GOAT holiday hit.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/pro/mariah-carey-all-i-want-for-christmas-is-you-hit-songs-deconstructed-analysis/",
-   "added": "2026-12-24T16:52:17.853792+00:00",
-   "batch": "2026-12-24T16:52:17.853792+00:00"
-  },
-  {
-   "id": "https://www.nme.com/news/film/michael-jacksons-nephew-hits-back-at-reports-of-ai-dubbing-in-michael-biopic-3979893",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Michael Jackson’s nephew hits back at reports of AI dubbing in ‘Michael’ biopic",
-   "desc": "The film reportedly used the technology to alter dialogue following extensive rewrites and reshoots The post Michael Jackson’s nephew hits back at reports of AI dubbing in ‘Michael’ biopic appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/news/film/michael-jacksons-nephew-hits-back-at-reports-of-ai-dubbing-in-michael-biopic-3979893",
-   "added": "2026-12-24T16:52:17.853792+00:00",
-   "batch": "2026-12-24T16:52:17.853792+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/rock/powderfinger-first-rehearsal-photo-2027-reunion-tour-1236413307/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour",
-   "desc": "“It’s all feeling pretty real now,” the Australian rock band remarks ahead of a massive run of reunion concerts.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/rock/powderfinger-first-rehearsal-photo-2027-reunion-tour-1236413307/",
-   "added": "2026-12-24T16:52:17.853792+00:00",
-   "batch": "2026-12-24T16:52:17.853792+00:00"
-  },
-  {
-   "id": "https://www.dazeddigital.com/art-photography/article/71582/1/serendipity-arts-festival-india-goa-science-museum-gaming-warfare-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=serendipity-highlights-from-india-s-monumental-arts-festival",
-   "kind": "news",
-   "topic": "creative",
-   "label": "Creative",
-   "lang": "EN",
-   "title": "Serendipity: Highlights from India’s monumental arts festival",
-   "desc": "In the wake of Goa’s epic arts festival, we take a look at a few of our favourite moments from the vast programme of visual arts, performance, music, theatre and much more...",
-   "source": "Dazed",
-   "url": "https://www.dazeddigital.com/art-photography/article/71582/1/serendipity-arts-festival-india-goa-science-museum-gaming-warfare-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=serendipity-highlights-from-india-s-monumental-arts-festival",
-   "added": "2026-12-24T16:52:17.853792+00:00",
-   "batch": "2026-12-24T16:52:17.853792+00:00"
   }
  ],
- "batch": "2026-12-27T16:39:58.584345+00:00",
- "updated": "2026-12-27T16:39:58.584345+00:00",
+ "batch": "2026-12-27T17:08:20.838939+00:00",
+ "updated": "2026-12-27T17:08:20.838939+00:00",
  "failed": [
   "Harvard Health",
   "It's Nice That"
