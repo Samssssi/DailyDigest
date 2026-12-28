@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time",
+   "desc": "“What Christmas Means to Me,” “Christmas Eve (Sarajevo 12/24)” and the original “Step Into Christmas” all debut.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/",
+   "added": "2026-12-28T20:22:35.674926+00:00",
+   "batch": "2026-12-28T20:22:35.674926+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
+   "desc": "Brittni Mealy, Future’s former longtime partner and the mother of his son, filed the lawsuit on Christmas Eve",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+   "added": "2026-12-28T20:22:35.674926+00:00",
+   "batch": "2026-12-28T20:22:35.674926+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon",
+   "desc": "The French-Congolese rapper has cancelled the remainder of his African tour, while the concert’s organisers have been detained The post At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978",
+   "added": "2026-12-28T20:22:35.674926+00:00",
+   "batch": "2026-12-28T20:22:35.674926+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
    "kind": "news",
    "topic": "music",
@@ -428,88 +467,10 @@
    "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
    "added": "2026-12-26T10:54:31.036066+00:00",
    "batch": "2026-12-26T10:54:31.036066+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
-   "desc": "Livestream Mickey Mouse, Minnie Mouse, Goofy, Donald Duck and other play basketball with San Antonio Spurs and New York Knicks on Friday, Dec. 25.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
-   "added": "2026-12-25T17:24:46.789797+00:00",
-   "batch": "2026-12-25T17:24:46.789797+00:00"
-  },
-  {
-   "id": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Today’s Wordle answer and hints for #2015 on December 25",
-   "desc": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2015 on December 25 appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-   "added": "2026-12-25T17:24:46.789797+00:00",
-   "batch": "2026-12-25T17:24:46.789797+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)",
-   "desc": "This 'Vintage Pop Stardom' episode of the 'Greatest Pop Stars' podcast looks at Mariah in the second half of her 'Daydream' era, making chart history and getting snubbed at award shows.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
-   "added": "2026-12-25T17:24:46.789797+00:00",
-   "batch": "2026-12-25T17:24:46.789797+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Forever No. 1: Frankie Valli, ‘Grease’",
-   "desc": "For Valli's final Hot 100 No. 1, he linked up with a fellow pop great with a generational falsetto for one of the most iconic movie songs of its era.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
-   "added": "2026-12-25T16:52:42.166090+00:00",
-   "batch": "2026-12-25T16:52:42.166090+00:00"
-  },
-  {
-   "id": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
-   "desc": "The festive classic returns to the top spot on the 10th anniversary of George Michael’s death The post Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
-   "added": "2026-12-25T16:52:42.166090+00:00",
-   "batch": "2026-12-25T16:52:42.166090+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
-   "desc": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
-   "added": "2026-12-25T16:52:42.166090+00:00",
-   "batch": "2026-12-25T16:52:42.166090+00:00"
   }
  ],
- "batch": "2026-12-28T14:06:06.414578+00:00",
- "updated": "2026-12-28T14:06:06.414578+00:00",
+ "batch": "2026-12-28T20:22:35.674926+00:00",
+ "updated": "2026-12-28T20:22:35.674926+00:00",
  "failed": [
   "It's Nice That"
  ],
