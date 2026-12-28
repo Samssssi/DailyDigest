@@ -1,6 +1,58 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
+   "desc": "Seven songwriters will have to share one Oscar if \"Runway\" wins. Maybe they can ask the \"Golden\" crew how that's working out.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
+   "added": "2026-12-28T14:06:06.414578+00:00",
+   "batch": "2026-12-28T14:06:06.414578+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/blackpinks-jisoo-announces-debut-solo-album-blur-3979962",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "BLACKPINK’s Jisoo announces debut solo album ‘Blur’",
+   "desc": "The record will arrive a week before the K-pop star makes her solo debut at Coachella The post BLACKPINK’s Jisoo announces debut solo album ‘Blur’ appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/blackpinks-jisoo-announces-debut-solo-album-blur-3979962",
+   "added": "2026-12-28T14:06:06.414578+00:00",
+   "batch": "2026-12-28T14:06:06.414578+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Denosh Bennett, Who Appeared in ‘Making the Band 3’ and ‘Hairspray Live!’ Dies at 50",
+   "desc": "The performer's husband announced that she died on Saturday (Dec. 26) six years after getting diagnosed with cancer.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/",
+   "added": "2026-12-28T14:06:06.414578+00:00",
+   "batch": "2026-12-28T14:06:06.414578+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/life-culture/article/71548/1/roleplay-was-the-biggest-kink-of-2026-according-to-feeld-sex-dating-intimacy?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=roleplay-was-the-biggest-kink-of-2026-according-to-feeld",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Roleplay was the biggest kink of 2026, according to Feeld",
+   "desc": "Feeld’s 2026 report offers a rare insight into the state of modern intimacy – here, we unpack the dating app’s key findings",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/life-culture/article/71548/1/roleplay-was-the-biggest-kink-of-2026-according-to-feeld-sex-dating-intimacy?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=roleplay-was-the-biggest-kink-of-2026-according-to-feeld",
+   "added": "2026-12-28T14:06:06.414578+00:00",
+   "batch": "2026-12-28T14:06:06.414578+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/rock/killers-guitarist-dave-keuning-heart-surgery-stroke-1236413720/",
    "kind": "news",
    "topic": "music",
@@ -456,8 +508,8 @@
    "batch": "2026-12-25T16:52:42.166090+00:00"
   }
  ],
- "batch": "2026-12-28T12:57:18.998251+00:00",
- "updated": "2026-12-28T12:57:18.998251+00:00",
+ "batch": "2026-12-28T14:06:06.414578+00:00",
+ "updated": "2026-12-28T14:06:06.414578+00:00",
  "failed": [
   "It's Nice That"
  ],
