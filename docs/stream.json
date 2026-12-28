@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News",
+   "desc": "Even though Christmas has passed, Queen of Christmas Mariah Carey continues to rule the charts, along with all the holiday classics we love from Wham!, Ariana Grande, Kelly Clarkson and more. Tetris Kelly: As the…",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/",
+   "added": "2026-12-28T21:11:45.925490+00:00",
+   "batch": "2026-12-28T21:11:45.925490+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/tv/netflix-announce-bridgerton-season-five-release-date-share-first-teaser-3979975",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Netflix announce ‘Bridgerton’ season five release date and share first teaser",
+   "desc": "The new season will feature the period drama’s first same-sex central romance The post Netflix announce ‘Bridgerton’ season five release date and share first teaser appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/tv/netflix-announce-bridgerton-season-five-release-date-share-first-teaser-3979975",
+   "added": "2026-12-28T21:11:45.925490+00:00",
+   "batch": "2026-12-28T21:11:45.925490+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
+   "desc": "It's a holly jolly Christmas indeed.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/",
+   "added": "2026-12-28T21:11:45.925490+00:00",
+   "batch": "2026-12-28T21:11:45.925490+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/",
    "kind": "news",
    "topic": "music",
@@ -469,8 +508,8 @@
    "batch": "2026-12-26T10:54:31.036066+00:00"
   }
  ],
- "batch": "2026-12-28T20:22:35.674926+00:00",
- "updated": "2026-12-28T20:22:35.674926+00:00",
+ "batch": "2026-12-28T21:11:45.925490+00:00",
+ "updated": "2026-12-28T21:11:45.925490+00:00",
  "failed": [
   "It's Nice That"
  ],
