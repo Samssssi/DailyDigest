@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66",
+   "desc": "The group said the multi-instrumentalist died on Sunday (Dec. 27).",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/",
+   "added": "2026-12-29T17:34:48.307828+00:00",
+   "batch": "2026-12-29T17:34:48.307828+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/film/billie-lourd-remembers-carrie-fisher-10-years-after-death-no-time-limit-on-grief-3980014",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Billie Lourd remembers Carrie Fisher 10 years after her death: “There is no time limit on grief”",
+   "desc": "The actor reflected on how the loss of her mother has shaped her relationship with her own children The post Billie Lourd remembers Carrie Fisher 10 years after her death: “There is no time limit on grief” appeared…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/film/billie-lourd-remembers-carrie-fisher-10-years-after-death-no-time-limit-on-grief-3980014",
+   "added": "2026-12-29T17:34:48.307828+00:00",
+   "batch": "2026-12-29T17:34:48.307828+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial",
+   "desc": "A judge formalized the jury verdict that held Ye liable for using an uncleared sample on an early demo version of the Grammy-winning 2021 track.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/",
+   "added": "2026-12-29T17:34:48.307828+00:00",
+   "batch": "2026-12-29T17:34:48.307828+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2026/12/29/dorothy-arzner-director-last-movie-strictly-personal/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "For Women’s Eyes Only: What Dorothy Arzner’s Last Movie Can Tell Us About the Only Woman Director in Golden Age Hollywood",
+   "desc": "There’s no talk of testosterone—or testing for it—in the 1945 Women’s Army Corps training film Strictly Personal . It’s just thirty-ish minutes of guidance about health, appearance, and fitness dispensed with the aim of…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2026/12/29/dorothy-arzner-director-last-movie-strictly-personal/",
+   "added": "2026-12-29T17:34:48.307828+00:00",
+   "batch": "2026-12-29T17:34:48.307828+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2026/12/29/dorothy-kenyon-was-a-legal-pioneer-a-lover-of-democracy-and-a-political-target/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "Dorothy Kenyon Was a Legal Pioneer, a “Lover of Democracy”—and a Political Target",
+   "desc": "Dorothy Kenyon is a woman forgotten. Her legacy has been reduced to footnotes, short paragraphs, and occasional articles. In Justice Was Her Calling, I scoured twenty-four different manuscript collections across the…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2026/12/29/dorothy-kenyon-was-a-legal-pioneer-a-lover-of-democracy-and-a-political-target/",
+   "added": "2026-12-29T17:34:48.307828+00:00",
+   "batch": "2026-12-29T17:34:48.307828+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/",
    "kind": "news",
    "topic": "music",
@@ -493,62 +558,10 @@
    "url": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
    "added": "2026-12-27T11:04:38.530719+00:00",
    "batch": "2026-12-27T11:04:38.530719+00:00"
-  },
-  {
-   "id": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-   "kind": "news",
-   "topic": "games",
-   "label": "Games",
-   "lang": "EN",
-   "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-   "desc": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-   "added": "2026-12-26T16:40:52.077748+00:00",
-   "batch": "2026-12-26T16:40:52.077748+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
-   "desc": "The song has spent 14 non-consecutive weeks at the summit over the years.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
-   "added": "2026-12-26T15:55:40.538266+00:00",
-   "batch": "2026-12-26T15:55:40.538266+00:00"
-  },
-  {
-   "id": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Globle answer today – here’s the answer and hints for December 26",
-   "desc": "Where in the world? The post Globle answer today – here’s the answer and hints for December 26 appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-   "added": "2026-12-26T15:55:40.538266+00:00",
-   "batch": "2026-12-26T15:55:40.538266+00:00"
-  },
-  {
-   "id": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Framed answer today – here’s the solution for December 26",
-   "desc": "You’ve been framed The post Framed answer today – here’s the solution for December 26 appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-   "added": "2026-12-26T15:55:40.538266+00:00",
-   "batch": "2026-12-26T15:55:40.538266+00:00"
   }
  ],
- "batch": "2026-12-29T13:27:05.100458+00:00",
- "updated": "2026-12-29T13:27:05.100458+00:00",
+ "batch": "2026-12-29T17:34:48.307828+00:00",
+ "updated": "2026-12-29T17:34:48.307828+00:00",
  "failed": [
   "It's Nice That"
  ],
