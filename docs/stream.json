@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Hilary Duff on Why Returning to Music In 2026 Was ‘So Sweet, Full Circle’",
+   "desc": "Hilary Duff reflects on stepping back into music, touring again after a long break, and what it felt like to have fans celebrate the old era while fully embracing the new, while also opening up about balancing home life…",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/",
+   "added": "2026-12-29T18:19:50.142164+00:00",
+   "batch": "2026-12-29T18:19:50.142164+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Watch SZA Drag Race Through a New “Low” Video",
+   "desc": "The Travis Scott-featuring SOS track has a new visual to close out 2026",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+   "added": "2026-12-29T18:19:50.142164+00:00",
+   "batch": "2026-12-29T18:19:50.142164+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit",
+   "desc": "Brittni Mealy, who shares a son with the rapper, is seeking damages and a jury trial The post Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
+   "added": "2026-12-29T18:19:50.142164+00:00",
+   "batch": "2026-12-29T18:19:50.142164+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/",
    "kind": "news",
    "topic": "music",
@@ -560,8 +599,8 @@
    "batch": "2026-12-27T11:04:38.530719+00:00"
   }
  ],
- "batch": "2026-12-29T17:34:48.307828+00:00",
- "updated": "2026-12-29T17:34:48.307828+00:00",
+ "batch": "2026-12-29T18:19:50.142164+00:00",
+ "updated": "2026-12-29T18:19:50.142164+00:00",
  "failed": [
   "It's Nice That"
  ],
