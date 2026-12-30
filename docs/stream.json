@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1",
+   "desc": "Rodrigo takes out top spot on the final ARIA Albums Chart for 2026 with \"You Seem Pretty Sad For A Girl So In Love,\" and brings some festive cheer to the singles frame with “take me home (4 christmas).”",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/",
+   "added": "2026-12-30T12:44:37.469385+00:00",
+   "batch": "2026-12-30T12:44:37.469385+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Northern Soul legend and Wigan Casino DJ Russ Winstanley dies aged 74: “The heart of the casino”",
+   "desc": "The DJ and promoter helped transform the Lancashire nightclub into an internationally renowned music venue in the ’70s The post Northern Soul legend and Wigan Casino DJ Russ Winstanley dies aged 74: “The heart of the…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038",
+   "added": "2026-12-30T12:44:37.469385+00:00",
+   "batch": "2026-12-30T12:44:37.469385+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online",
+   "desc": "The \"Let's Get Loud\" singer gave fans a glimpse of her Christmas celebrations on TikTok, sharing festive dinner moments and gifts, including one particularly cheeky pair of socks.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/",
+   "added": "2026-12-30T12:44:37.469385+00:00",
+   "batch": "2026-12-30T12:44:37.469385+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/art-photography/article/71540/1/photos-audrey-ryland-strangers-bedrooms-american-south-georgia-virginia?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=intimate-photos-of-strangers-bedrooms-in-the-american-south",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Intimate photos of strangers’ bedrooms in the American South",
+   "desc": "Photographer Audrey Ryland visits bedrooms across Georgia and Virginia, exploring the relationship between our inner lives and the spaces we inhabit",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/art-photography/article/71540/1/photos-audrey-ryland-strangers-bedrooms-american-south-georgia-virginia?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=intimate-photos-of-strangers-bedrooms-in-the-american-south",
+   "added": "2026-12-30T12:44:37.469385+00:00",
+   "batch": "2026-12-30T12:44:37.469385+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/fashion/article/71575/1/a-look-back-on-2026-in-dazed-fashion-editorials-olivia-rodrigo-fakemink?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=a-look-back-on-2026-in-dazed-fashion-editorials",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "A look back on 2026 in Dazed fashion editorials",
+   "desc": "From fetish to fakemink, ice skaters to alt-pop trios, this was the year in Dazed photo shoots",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/fashion/article/71575/1/a-look-back-on-2026-in-dazed-fashion-editorials-olivia-rodrigo-fakemink?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=a-look-back-on-2026-in-dazed-fashion-editorials",
+   "added": "2026-12-30T12:44:37.469385+00:00",
+   "batch": "2026-12-30T12:44:37.469385+00:00"
+  },
+  {
    "id": "https://www.billboard.com/pro/baekhyun-chen-xiumin-split-exo-early-2027/",
    "kind": "news",
    "topic": "music",
@@ -586,8 +651,8 @@
    "batch": "2026-12-27T16:39:58.584345+00:00"
   }
  ],
- "batch": "2026-12-30T11:45:55.229207+00:00",
- "updated": "2026-12-30T11:45:55.229207+00:00",
+ "batch": "2026-12-30T12:44:37.469385+00:00",
+ "updated": "2026-12-30T12:44:37.469385+00:00",
  "failed": [
   "Healthline Fitness",
   "It's Nice That"
