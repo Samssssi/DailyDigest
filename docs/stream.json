@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
+   "desc": "\"Papa Swift got me a good one,\" the tight end shared.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
+   "added": "2026-12-30T18:07:48.433175+00:00",
+   "batch": "2026-12-30T18:07:48.433175+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/sza-shares-long-awaited-low-video-with-travis-scott-as-she-closes-sos-era-3980045",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "SZA shares long-awaited ‘Low’ video with Travis Scott as she closes ‘SOS’ era",
+   "desc": "“Let’s see what else we got on the hard drive” The post SZA shares long-awaited ‘Low’ video with Travis Scott as she closes ‘SOS’ era appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/sza-shares-long-awaited-low-video-with-travis-scott-as-she-closes-sos-era-3980045",
+   "added": "2026-12-30T18:07:48.433175+00:00",
+   "batch": "2026-12-30T18:07:48.433175+00:00"
+  },
+  {
+   "id": "https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "The Red Clay Strays Face Copyright Lawsuit Claiming ‘Moments’ Took Melody From 2008 Song",
+   "desc": "The rising country-rock ensemble is accused of copying a track by Nashville singer-songwriters Tony Lucca and Joe Firstman.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/",
+   "added": "2026-12-30T18:07:48.433175+00:00",
+   "batch": "2026-12-30T18:07:48.433175+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/",
    "kind": "news",
    "topic": "music",
@@ -651,8 +690,8 @@
    "batch": "2026-12-28T12:57:18.998251+00:00"
   }
  ],
- "batch": "2026-12-30T17:19:40.910417+00:00",
- "updated": "2026-12-30T17:19:40.910417+00:00",
+ "batch": "2026-12-30T18:07:48.433175+00:00",
+ "updated": "2026-12-30T18:07:48.433175+00:00",
  "failed": [
   "Healthline Fitness",
   "It's Nice That"
