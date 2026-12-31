@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’",
+   "desc": "The news comes months after Chrissy Teigen’s father died in June.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/",
+   "added": "2026-12-31T17:32:10.202086+00:00",
+   "batch": "2026-12-31T17:32:10.202086+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Grouper’s Liz Harris Surprise Releases New Album Engine",
+   "desc": "Operating as Nivhek, the ambient musician puts on an auto mechanic’s jumpsuit for a collection of revs, vrooms, and clangs",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
+   "added": "2026-12-31T17:32:10.202086+00:00",
+   "batch": "2026-12-31T17:32:10.202086+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/nirvana-krist-novoselic-speaks-out-against-socialism-they-dont-remember-soviet-3980104",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union”",
+   "desc": "The bassist recalled travelling through East Germany with the band days after the fall of the Berlin Wall The post Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union”…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/nirvana-krist-novoselic-speaks-out-against-socialism-they-dont-remember-soviet-3980104",
+   "added": "2026-12-31T17:32:10.202086+00:00",
+   "batch": "2026-12-31T17:32:10.202086+00:00"
+  },
+  {
    "id": "https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/",
    "kind": "news",
    "topic": "music",
@@ -701,62 +740,10 @@
    "url": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978",
    "added": "2026-12-28T20:22:35.674926+00:00",
    "batch": "2026-12-28T20:22:35.674926+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
-   "desc": "Seven songwriters will have to share one Oscar if \"Runway\" wins. Maybe they can ask the \"Golden\" crew how that's working out.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
-   "added": "2026-12-28T14:06:06.414578+00:00",
-   "batch": "2026-12-28T14:06:06.414578+00:00"
-  },
-  {
-   "id": "https://www.nme.com/news/music/blackpinks-jisoo-announces-debut-solo-album-blur-3979962",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "BLACKPINK’s Jisoo announces debut solo album ‘Blur’",
-   "desc": "The record will arrive a week before the K-pop star makes her solo debut at Coachella The post BLACKPINK’s Jisoo announces debut solo album ‘Blur’ appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/news/music/blackpinks-jisoo-announces-debut-solo-album-blur-3979962",
-   "added": "2026-12-28T14:06:06.414578+00:00",
-   "batch": "2026-12-28T14:06:06.414578+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Denosh Bennett, Who Appeared in ‘Making the Band 3’ and ‘Hairspray Live!’ Dies at 50",
-   "desc": "The performer's husband announced that she died on Saturday (Dec. 26) six years after getting diagnosed with cancer.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/culture/tv-film/denosh-bennett-death-making-the-band-3-dies-obituary-1236413723/",
-   "added": "2026-12-28T14:06:06.414578+00:00",
-   "batch": "2026-12-28T14:06:06.414578+00:00"
-  },
-  {
-   "id": "https://www.dazeddigital.com/life-culture/article/71548/1/roleplay-was-the-biggest-kink-of-2026-according-to-feeld-sex-dating-intimacy?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=roleplay-was-the-biggest-kink-of-2026-according-to-feeld",
-   "kind": "news",
-   "topic": "creative",
-   "label": "Creative",
-   "lang": "EN",
-   "title": "Roleplay was the biggest kink of 2026, according to Feeld",
-   "desc": "Feeld’s 2026 report offers a rare insight into the state of modern intimacy – here, we unpack the dating app’s key findings",
-   "source": "Dazed",
-   "url": "https://www.dazeddigital.com/life-culture/article/71548/1/roleplay-was-the-biggest-kink-of-2026-according-to-feeld-sex-dating-intimacy?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=roleplay-was-the-biggest-kink-of-2026-according-to-feeld",
-   "added": "2026-12-28T14:06:06.414578+00:00",
-   "batch": "2026-12-28T14:06:06.414578+00:00"
   }
  ],
- "batch": "2026-12-31T12:59:16.478491+00:00",
- "updated": "2026-12-31T12:59:16.478491+00:00",
+ "batch": "2026-12-31T17:32:10.202086+00:00",
+ "updated": "2026-12-31T17:32:10.202086+00:00",
  "failed": [
   "Harvard Health",
   "It's Nice That"
