@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Shihad Saluted With New Zealand’s Order of Merit",
+   "desc": "“To be recognized by our own country, and to receive it together, means more than we can easily put into words,\" reads a statement from the band.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/",
+   "added": "2026-12-31T12:09:21.251819+00:00",
+   "batch": "2026-12-31T12:09:21.251819+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
+   "desc": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
+   "added": "2026-12-31T12:09:21.251819+00:00",
+   "batch": "2026-12-31T12:09:21.251819+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "ADÉLA hits out at invasive fan behaviour after strangers turn up at her family home",
+   "desc": "The Slovakian singer has reflected on the pressures of fame following her breakthrough year The post ADÉLA hits out at invasive fan behaviour after strangers turn up at her family home appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088",
+   "added": "2026-12-31T12:09:21.251819+00:00",
+   "batch": "2026-12-31T12:09:21.251819+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/film-tv/article/71590/1/tech-bro-cinema-film-tv-technocrat-social-reckoning-nathan-fielder-artificial?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-hollywood-mythologised-the-tech-bro",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "How Hollywood mythologised the tech bro",
+   "desc": "From The Social Reckoning to You Can See Everything, from Artificial to The Altruists, 2026 has been a landmark year for Big Tech on the big screen",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/film-tv/article/71590/1/tech-bro-cinema-film-tv-technocrat-social-reckoning-nathan-fielder-artificial?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-hollywood-mythologised-the-tech-bro",
+   "added": "2026-12-31T12:09:21.251819+00:00",
+   "batch": "2026-12-31T12:09:21.251819+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "Nights at the museum: When did galleries become the new clubs?",
+   "desc": "From the Tate and VA’s late-night sessions to club nights at the Barbican and the new London Museum, we explore how gallery lates are filling a growing hole in UK nightlife",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs",
+   "added": "2026-12-31T12:09:21.251819+00:00",
+   "batch": "2026-12-31T12:09:21.251819+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
    "kind": "news",
    "topic": "music",
@@ -690,10 +755,10 @@
    "batch": "2026-12-28T12:57:18.998251+00:00"
   }
  ],
- "batch": "2026-12-30T18:07:48.433175+00:00",
- "updated": "2026-12-30T18:07:48.433175+00:00",
+ "batch": "2026-12-31T12:09:21.251819+00:00",
+ "updated": "2026-12-31T12:09:21.251819+00:00",
  "failed": [
-  "Healthline Fitness",
+  "Harvard Health",
   "It's Nice That"
  ],
  "last": {}
