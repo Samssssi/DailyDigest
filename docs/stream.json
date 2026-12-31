@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Zara Larsson Addresses Street Fight Rumors After Video Goes Viral: ‘I Can’t Help Myself’",
+   "desc": "The star also shouted out her boyfriend, Lamin, for keeping her grounded.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/",
+   "added": "2026-12-31T18:16:01.061292+00:00",
+   "batch": "2026-12-31T18:16:01.061292+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
+   "desc": "Police have linked the rapper to a 2025 shooting in his hometown",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
+   "added": "2026-12-31T18:16:01.061292+00:00",
+   "batch": "2026-12-31T18:16:01.061292+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/neil-young-eyes-return-to-touring-in-2027-with-canada-united-tour-3980100",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Neil Young eyes return to touring in 2027 with ‘Canada United Tour’",
+   "desc": "The singer-songwriter cancelled his entire UK and European tour earlier this year to take a break from the road The post Neil Young eyes return to touring in 2027 with ‘Canada United Tour’ appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/neil-young-eyes-return-to-touring-in-2027-with-canada-united-tour-3980100",
+   "added": "2026-12-31T18:16:01.061292+00:00",
+   "batch": "2026-12-31T18:16:01.061292+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/",
    "kind": "news",
    "topic": "music",
@@ -742,8 +781,8 @@
    "batch": "2026-12-28T20:22:35.674926+00:00"
   }
  ],
- "batch": "2026-12-31T17:32:10.202086+00:00",
- "updated": "2026-12-31T17:32:10.202086+00:00",
+ "batch": "2026-12-31T18:16:01.061292+00:00",
+ "updated": "2026-12-31T18:16:01.061292+00:00",
  "failed": [
   "Harvard Health",
   "It's Nice That"
