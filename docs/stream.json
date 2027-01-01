@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
+   "desc": "The singer shared the exciting news on New Year’s Eve.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/",
+   "added": "2027-01-01T18:34:56.802971+00:00",
+   "batch": "2027-01-01T18:34:56.802971+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/otto-benson-drops-new-batch-of-pocket-loops/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Otto Benson Drops New Batch of Pocket Loops",
+   "desc": "An ambient downtempo record is 2027’s new-year release from the NYC producer",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/otto-benson-drops-new-batch-of-pocket-loops/",
+   "added": "2027-01-01T18:34:56.802971+00:00",
+   "batch": "2027-01-01T18:34:56.802971+00:00"
+  },
+  {
+   "id": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "‘Connections’ answers and hints for today, January 01",
+   "desc": "Here are hints, groups and answers for 'Connections' #1300 The post ‘Connections’ answers and hints for today, January 01 appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+   "added": "2027-01-01T18:34:56.802971+00:00",
+   "batch": "2027-01-01T18:34:56.802971+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/",
    "kind": "news",
    "topic": "music",
@@ -662,49 +701,10 @@
    "url": "https://www.dazeddigital.com/beauty/article/71473/1/10-most-read-beauty-articles-2026-pubic-hair-pubes-nudism-death-tattoo?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nudism-and-fascism-bangs-the-10-most-read-beauty-articles-of-2026",
    "added": "2026-12-30T11:45:55.229207+00:00",
    "batch": "2026-12-30T11:45:55.229207+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Hilary Duff on Why Returning to Music In 2026 Was ‘So Sweet, Full Circle’",
-   "desc": "Hilary Duff reflects on stepping back into music, touring again after a long break, and what it felt like to have fans celebrate the old era while fully embracing the new, while also opening up about balancing home life…",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/",
-   "added": "2026-12-29T18:19:50.142164+00:00",
-   "batch": "2026-12-29T18:19:50.142164+00:00"
-  },
-  {
-   "id": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Watch SZA Drag Race Through a New “Low” Video",
-   "desc": "The Travis Scott-featuring SOS track has a new visual to close out 2026",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
-   "added": "2026-12-29T18:19:50.142164+00:00",
-   "batch": "2026-12-29T18:19:50.142164+00:00"
-  },
-  {
-   "id": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit",
-   "desc": "Brittni Mealy, who shares a son with the rapper, is seeking damages and a jury trial The post Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit appeared first on NME .",
-   "source": "NME",
-   "url": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
-   "added": "2026-12-29T18:19:50.142164+00:00",
-   "batch": "2026-12-29T18:19:50.142164+00:00"
   }
  ],
- "batch": "2027-01-01T17:46:08.724878+00:00",
- "updated": "2027-01-01T17:46:08.724878+00:00",
+ "batch": "2027-01-01T18:34:56.802971+00:00",
+ "updated": "2027-01-01T18:34:56.802971+00:00",
  "failed": [
   "It's Nice That"
  ],
