@@ -1,6 +1,71 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+   "desc": "\"There are no words to express the depth of our loss,\" Los Lobos wrote in a statement on New Year's Eve.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+   "added": "2027-01-01T13:33:06.893815+00:00",
+   "batch": "2027-01-01T13:33:06.893815+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
+   "desc": "New year, more U",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video/",
+   "added": "2027-01-01T13:33:06.893815+00:00",
+   "batch": "2027-01-01T13:33:06.893815+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’",
+   "desc": "Both records will arrive on the same day in April, bringing an end to her four-year wait between albums The post Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’ appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+   "added": "2027-01-01T13:33:06.893815+00:00",
+   "batch": "2027-01-01T13:33:06.893815+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/music/article/71536/1/10-musicians-to-watch-in-2027-music-trends-viral-gen-z-artists?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-musicians-to-watch-in-2027",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "10 musicians to watch in 2027",
+   "desc": "From UK Ug flag-bearers @WAR, to Spanish ‘laptop twee’ trailblazer Duna, to K-pop rulebreaker Kirin and beyond, we’ve got your 2027 listening sorted",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/music/article/71536/1/10-musicians-to-watch-in-2027-music-trends-viral-gen-z-artists?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-musicians-to-watch-in-2027",
+   "added": "2027-01-01T13:33:06.893815+00:00",
+   "batch": "2027-01-01T13:33:06.893815+00:00"
+  },
+  {
+   "id": "https://www.dazeddigital.com/life-culture/article/71489/1/11-novels-that-everyone-will-be-reading-in-2027-books-new-literary-fiction?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=11-novels-that-everyone-will-be-reading-in-2027",
+   "kind": "news",
+   "topic": "creative",
+   "label": "Creative",
+   "lang": "EN",
+   "title": "11 novels that everyone will be reading in 2027",
+   "desc": "From Ottessa Moshfegh’s hotly anticipated fifth book to Abaka Debrah’s Merky Prize-winning debut, here’s our round-up of the best new literary fiction to read next year",
+   "source": "Dazed",
+   "url": "https://www.dazeddigital.com/life-culture/article/71489/1/11-novels-that-everyone-will-be-reading-in-2027-books-new-literary-fiction?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=11-novels-that-everyone-will-be-reading-in-2027",
+   "added": "2027-01-01T13:33:06.893815+00:00",
+   "batch": "2027-01-01T13:33:06.893815+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
    "kind": "news",
    "topic": "music",
@@ -623,62 +688,10 @@
    "url": "https://msmagazine.com/2026/12/29/dorothy-kenyon-was-a-legal-pioneer-a-lover-of-democracy-and-a-political-target/",
    "added": "2026-12-29T17:34:48.307828+00:00",
    "batch": "2026-12-29T17:34:48.307828+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
-   "desc": "The singer ran down his epic 2026, which included a Rolling Stone cover story, a Hunger Games soundtrack song and performing on SNL .",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/",
-   "added": "2026-12-29T13:27:05.100458+00:00",
-   "batch": "2026-12-29T13:27:05.100458+00:00"
-  },
-  {
-   "id": "https://www.nme.com/news/tv/harry-potter-biggest-series-premiere-hbo-history-46-8million-viewers-three-days-3980003",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "‘Harry Potter’ becomes biggest series premiere in HBO history with 46.8million viewers in three days",
-   "desc": "The new adaptation attracted 18million more viewers than previous record holder ‘House Of The Dragon’ The post ‘Harry Potter’ becomes biggest series premiere in HBO history with 46.8million viewers in three days…",
-   "source": "NME",
-   "url": "https://www.nme.com/news/tv/harry-potter-biggest-series-premiere-hbo-history-46-8million-viewers-three-days-3980003",
-   "added": "2026-12-29T13:27:05.100458+00:00",
-   "batch": "2026-12-29T13:27:05.100458+00:00"
-  },
-  {
-   "id": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
-   "kind": "news",
-   "topic": "music",
-   "label": "Music",
-   "lang": "EN",
-   "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
-   "desc": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
-   "source": "Billboard",
-   "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
-   "added": "2026-12-29T13:27:05.100458+00:00",
-   "batch": "2026-12-29T13:27:05.100458+00:00"
-  },
-  {
-   "id": "https://www.dazeddigital.com/life-culture/article/71488/1/a-list-of-very-serious-pop-culture-predictions-for-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=a-list-of-very-serious-pop-culture-predictions-for-2027",
-   "kind": "news",
-   "topic": "creative",
-   "label": "Creative",
-   "lang": "EN",
-   "title": "A list of very serious pop culture predictions for 2027",
-   "desc": "From an unexpected throuple to the new Bond girl: here are our wildcard predictions for the year ahead",
-   "source": "Dazed",
-   "url": "https://www.dazeddigital.com/life-culture/article/71488/1/a-list-of-very-serious-pop-culture-predictions-for-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=a-list-of-very-serious-pop-culture-predictions-for-2027",
-   "added": "2026-12-29T13:27:05.100458+00:00",
-   "batch": "2026-12-29T13:27:05.100458+00:00"
   }
  ],
- "batch": "2027-01-01T12:38:39.521516+00:00",
- "updated": "2027-01-01T12:38:39.521516+00:00",
+ "batch": "2027-01-01T13:33:06.893815+00:00",
+ "updated": "2027-01-01T13:33:06.893815+00:00",
  "failed": [
   "It's Nice That"
  ],
