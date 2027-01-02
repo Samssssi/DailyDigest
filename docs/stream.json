@@ -1,6 +1,84 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+   "desc": "We'll be updating this list as music acts announce their new projects, so keep checking back for the latest release dates!",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+   "added": "2027-01-02T11:19:31.827857+00:00",
+   "batch": "2027-01-02T11:19:31.827857+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+   "desc": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+   "added": "2027-01-02T11:19:31.827857+00:00",
+   "batch": "2027-01-02T11:19:31.827857+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/jonny-greenwood-the-smile-working-on-new-album-something-pure-playing-trio-3980138",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Jonny Greenwood reveals The Smile are working on a new album: “There’s something pure about playing as a trio”",
+   "desc": "The news comes ahead of Radiohead's run of residency shows in Australia and Japan this year The post Jonny Greenwood reveals The Smile are working on a new album: “There’s something pure about playing as a trio”…",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/jonny-greenwood-the-smile-working-on-new-album-something-pure-playing-trio-3980138",
+   "added": "2027-01-02T11:19:31.827857+00:00",
+   "batch": "2027-01-02T11:19:31.827857+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2027/01/02/black-women-democracy-economic-justice-nigeria-united-states/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "Black Women Across the Atlantic Need to Invest in Themselves Before Investing in Democracy",
+   "desc": "Nigeria, the world’s largest Black nation, is gearing up for its general elections on Jan. 16. Gender equity activists warn that this election will further entrench the country’s already low levels of female political…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2027/01/02/black-women-democracy-economic-justice-nigeria-united-states/",
+   "added": "2027-01-02T11:19:31.827857+00:00",
+   "batch": "2027-01-02T11:19:31.827857+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2027/01/01/nancy-pelosi-looks-ahead-the-ms-qa/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "Nancy Pelosi Looks Ahead: The Ms. Q&A",
+   "desc": "When Nancy Pelosi first ran for Congress in 1987, only 23 of the U.S. House of Representatives’ 435 members were women. Pelosi was entering a world where men made the rules, controlled the committees and decided what…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2027/01/01/nancy-pelosi-looks-ahead-the-ms-qa/",
+   "added": "2027-01-02T11:19:31.827857+00:00",
+   "batch": "2027-01-02T11:19:31.827857+00:00"
+  },
+  {
+   "id": "https://msmagazine.com/2027/01/01/winter-2027-cover-reveal-sneak-peek-women-politics/",
+   "kind": "news",
+   "topic": "wellbeing",
+   "label": "Feminism",
+   "lang": "EN",
+   "title": "The New Political Landscape, Through a Feminist Lens: A Sneak Peek at the Winter 2027 Issue of Ms.",
+   "desc": "The midterm elections have delivered a powerful reminder: in race after race, it was women's votes that made the decisive difference. Democrats are riding a blue wave, in fact it was a pink tsunami, thanks to the gender…",
+   "source": "Ms. Magazine",
+   "url": "https://msmagazine.com/2027/01/01/winter-2027-cover-reveal-sneak-peek-women-politics/",
+   "added": "2027-01-02T11:19:31.827857+00:00",
+   "batch": "2027-01-02T11:19:31.827857+00:00"
+  },
+  {
    "id": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/",
    "kind": "news",
    "topic": "music",
@@ -703,8 +781,8 @@
    "batch": "2026-12-30T11:45:55.229207+00:00"
   }
  ],
- "batch": "2027-01-01T18:34:56.802971+00:00",
- "updated": "2027-01-01T18:34:56.802971+00:00",
+ "batch": "2027-01-02T11:19:31.827857+00:00",
+ "updated": "2027-01-02T11:19:31.827857+00:00",
  "failed": [
   "It's Nice That"
  ],
