@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://www.billboard.com/music/rb-hip-hop/jamie-miller-first-2027-uk-chart-number-one-babydoll-1236415972/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Jamie Miller Earns First No. 1 of 2027 on U.K. Singles Chart With ‘Babydoll’",
+   "desc": "Olivia Rodrigo is back at the top spot on the Official Albums Chart.",
+   "source": "Billboard",
+   "url": "https://www.billboard.com/music/rb-hip-hop/jamie-miller-first-2027-uk-chart-number-one-babydoll-1236415972/",
+   "added": "2027-01-02T17:08:45.766044+00:00",
+   "batch": "2027-01-02T17:08:45.766044+00:00"
+  },
+  {
+   "id": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
+   "desc": "Ring in the new year by marking your calendars for April 16",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+   "added": "2027-01-02T17:08:45.766044+00:00",
+   "batch": "2027-01-02T17:08:45.766044+00:00"
+  },
+  {
+   "id": "https://www.nme.com/news/music/los-lobos-co-founder-louie-perez-dies-aged-73-3980130",
+   "kind": "news",
+   "topic": "music",
+   "label": "Music",
+   "lang": "EN",
+   "title": "Los Lobos co-founder Louie Pérez dies aged 73",
+   "desc": "He was the Grammy-winning Californian band's original drummer and principal lyricist The post Los Lobos co-founder Louie Pérez dies aged 73 appeared first on NME .",
+   "source": "NME",
+   "url": "https://www.nme.com/news/music/los-lobos-co-founder-louie-perez-dies-aged-73-3980130",
+   "added": "2027-01-02T17:08:45.766044+00:00",
+   "batch": "2027-01-02T17:08:45.766044+00:00"
+  },
+  {
    "id": "https://www.billboard.com/culture/product-recommendations/2027-pasadena-rose-parade-how-to-watch-free-online-1236414892/",
    "kind": "news",
    "topic": "music",
@@ -768,8 +807,8 @@
    "batch": "2026-12-30T17:19:40.910417+00:00"
   }
  ],
- "batch": "2027-01-02T16:38:36.214692+00:00",
- "updated": "2027-01-02T16:38:36.214692+00:00",
+ "batch": "2027-01-02T17:08:45.766044+00:00",
+ "updated": "2027-01-02T17:08:45.766044+00:00",
  "failed": [
   "It's Nice That"
  ],
